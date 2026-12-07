@@ -6045,6 +6045,132 @@ http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinopokaz_1.m
 http://stream-msk-05.ott.tricolor.tv/dtv/id630_MSKSG-PVR-1--Channel_LIVE3/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NjcyMzE1MiwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTE4MzUyLCJzZXNzaW9uX2lkIjoiZWU2NTdiODVmMzE4MTNiYTMwZmM3YmQ4Nzk1OWU4NTIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.tevgqyTDIePXWeBY89j9iT53QhC90EFnAxyGUQHaFj0
 #EXTINF:-1  group-title="ТриК"  tvg-id="yu" ,Ю ТВ
 http://stream-msk-09.ott.tricolor.tv/dtv/id247_MSKSG-PVR-1--U/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NjcyMzE1MiwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTE4MzUyLCJzZXNzaW9uX2lkIjoiZWU2NTdiODVmMzE4MTNiYTMwZmM3YmQ4Nzk1OWU4NTIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.tevgqyTDIePXWeBY89j9iT53QhC90EFnAxyGUQHaFj0
+#EXTINF:-1 group-title="Смайлик",ПЕРВЫЙ КАНАЛ HD
+http://91.205.196.7:8000/play/a014
+#EXTINF:-1 group-title="Смайлик",НТВ HD
+http://91.205.196.7:8000/play/a015
+#EXTINF:-1 group-title="Смайлик",НТВ СЕРИАЛ
+http://91.205.196.7:8000/play/a02g
+#EXTINF:-1 group-title="Смайлик",НТВ ПРАВО
+http://91.205.196.7:8000/play/a02f
+#EXTINF:-1 group-title="Смайлик",НТВ СТИЛЬ
+http://91.205.196.7:8000/play/a02e
+#EXTINF:-1 group-title="Смайлик",РОССИЯ 24
+http://91.205.196.7:8000/play/a013
+#EXTINF:-1 group-title="Смайлик",РЕН ТВ
+http://91.205.196.7:8000/play/a016
+#EXTINF:-1 group-title="Смайлик",ТНТ4
+http://91.205.196.7:8000/play/a018
+#EXTINF:-1 group-title="Смайлик",ТНТ HD
+http://91.205.196.7:8000/play/a017
+#EXTINF:-1 group-title="Смайлик",РОССИЯ К
+http://91.205.196.7:8000/play/a01j
+#EXTINF:-1 group-title="Смайлик",РТР ПЛАНЕТА
+http://91.205.196.7:8000/play/a00c
+#EXTINF:-1 group-title="Смайлик",NAT GEO WILD HD
+http://91.205.196.7:8000/play/a02a
+#EXTINF:-1 group-title="Смайлик",ANIMAL PLANET HD
+http://91.205.196.7:8000/play/a029
+#EXTINF:-1 group-title="Смайлик",DISCOVERY CHANNEL HD
+http://91.205.196.7:8000/play/a023
+#EXTINF:-1 group-title="Смайлик",NATIONAL GEOGRAPHIC
+http://91.205.196.7:8000/play/a024
+#EXTINF:-1 group-title="Смайлик",Охотник и рыболов HD
+http://91.205.196.7:8000/play/a028
+#EXTINF:-1 group-title="Смайлик",TLC HD
+http://91.205.196.7:8000/play/a027
+#EXTINF:-1 group-title="Смайлик",Пятый international
+http://91.205.196.7:8000/play/a039
+#EXTINF:-1 group-title="Смайлик",Домашний International 
+http://91.205.196.7:8000/play/a037
+#EXTINF:-1 group-title="Смайлик",СТС Kids international
+http://91.205.196.7:8000/play/a03a
+#EXTINF:-1 group-title="Смайлик",СТС international
+http://91.205.196.7:8000/play/a036
+#EXTINF:-1 group-title="Смайлик",Рен ТВ international 
+http://91.205.196.7:8000/play/a038
+#EXTINF:-1 group-title="Смайлик",EURONEWS
+http://91.205.196.7:8000/play/a00x
+#EXTINF:-1 group-title="Смайлик",МИР 24
+http://91.205.196.7:8000/play/a011
+#EXTINF:-1 group-title="Смайлик",РБК
+http://91.205.196.7:8000/play/a010
+#EXTINF:-1 group-title="Смайлик",МИР
+http://91.205.196.7:8000/play/a012
+#EXTINF:-1 group-title="Смайлик",ПЯТНИЦА
+http://91.205.196.7:8000/play/a01a
+#EXTINF:-1 group-title="Смайлик",СТС
+http://91.205.196.7:8000/play/a019
+#EXTINF:-1 group-title="Смайлик",Пятый канал
+http://91.205.196.7:8000/play/a01c
+#EXTINF:-1 group-title="Смайлик",ДОМАШНИЙ
+http://91.205.196.7:8000/play/a01b
+#EXTINF:-1 group-title="Смайлик",ТВЦ
+http://91.205.196.7:8000/play/a01g
+#EXTINF:-1 group-title="Смайлик",ЗВЕЗДА
+http://91.205.196.7:8000/play/a01h
+#EXTINF:-1 group-title="Смайлик",АВТО ПЛЮС
+http://91.205.196.7:8000/play/a026
+#EXTINF:-1 group-title="Смайлик",ТЕЛЕКАФЕ
+http://91.205.196.7:8000/play/a02d
+#EXTINF:-1 group-title="Смайлик",КУХНЯ ТВ
+http://91.205.196.7:8000/play/a02b
+#EXTINF:-1 group-title="Смайлик",TV1000 HD
+http://91.205.196.7:8000/play/a02j
+#EXTINF:-1 group-title="Смайлик",КИНОМИКС HD
+http://91.205.196.7:8000/play/a02k
+#EXTINF:-1 group-title="Смайлик",КИНОПРЕМЬЕРА HD
+http://91.205.196.7:8000/play/a02m
+#EXTINF:-1 group-title="Смайлик",МУЖСКОЕ КИНО HD
+http://91.205.196.7:8000/play/a02n
+#EXTINF:-1 group-title="Смайлик",Наше Новое кино
+http://91.205.196.7:8000/play/a03k
+#EXTINF:-1 group-title="Смайлик",ИНДИЙСКОЕ КИНО
+http://91.205.196.7:8000/play/a02q
+#EXTINF:-1 group-title="Смайлик",ИНДИЯ
+http://91.205.196.7:8000/play/a02r
+#EXTINF:-1 group-title="Смайлик",ТВ3
+http://91.205.196.7:8000/play/a02p
+#EXTINF:-1 group-title="Смайлик",ЕВРОКИНО HD
+http://91.205.196.7:8000/play/a02o
+#EXTINF:-1 group-title="Смайлик",Delta Music
+http://91.205.196.7:8000/play/a035
+#EXTINF:-1 group-title="Смайлик",Romance
+http://91.205.196.7:8000/play/a03j
+#EXTINF:-1 group-title="Смайлик",СТС KIDS
+http://91.205.196.7:8000/play/a01k
+#EXTINF:-1 group-title="Смайлик",BABY TV
+http://91.205.196.7:8000/play/a01p
+#EXTINF:-1 group-title="Смайлик",КАРУСЕЛЬ
+http://91.205.196.7:8000/play/a01o
+#EXTINF:-1 group-title="Смайлик",NICK JR
+http://91.205.196.7:8000/play/a01q
+#EXTINF:-1 group-title="Смайлик",NICKELODEON HD
+http://91.205.196.7:8000/play/a01r
+#EXTINF:-1 group-title="Смайлик",SONG TV Russia HD
+http://91.205.196.7:8000/play/a01x
+#EXTINF:-1 group-title="Смайлик",Музыка первого HD
+http://91.205.196.7:8000/play/a01y
+#EXTINF:-1 group-title="Смайлик",Шансон ТВ
+http://91.205.196.7:8000/play/a01w
+#EXTINF:-1 group-title="Смайлик",МАТЧ! БОЕЦ
+http://91.205.196.7:8000/play/a02s
+#EXTINF:-1 group-title="Смайлик",FAST SPORT HD
+http://91.205.196.7:8000/play/a02t
+#EXTINF:-1 group-title="Смайлик",EUROSPORT 1 HD
+http://91.205.196.7:8000/play/a02v
+#EXTINF:-1 group-title="Смайлик",EUROSPORT 2 HD
+http://91.205.196.7:8000/play/a02w
+#EXTINF:-1 group-title="Смайлик",МАТЧ! ПЛАНЕТА
+http://91.205.196.7:8000/play/a02u
+#EXTINF:-1 group-title="Смайлик",МАТЧ! ФУТБОЛ 1 HD
+http://91.205.196.7:8000/play/a02z
+#EXTINF:-1 group-title="Смайлик",МАТЧ! ФУТБОЛ 2 HD
+http://91.205.196.7:8000/play/a030
+#EXTINF:-1 group-title="Смайлик",Матч Премьер
+http://91.205.196.7:8000/play/a03l
+#EXTINF:-1 group-title="Смайлик",Viasat Sport
+http://91.205.196.7:8000/play/a02y
 #EXTINF:-1  group-title="Чебурашка"  tvg-logo="https://i.ibb.co/VY4CZdJT/image-4.png" ,Чебур ТВ -Ritsa Чебурица
 http://185.221.213.254:8080/Mafia2/index.m3u8
 #EXTINF:-1  group-title="Чебурашка"  tvg-logo="https://ttvrun.one/uploads/nxdrAg5qsdfmxR9E7YKdjFTciKCjHs.png" ,Чебур ТВ - Комедии
