@@ -6276,6 +6276,293 @@ http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinopokaz_1.m
 http://stream-msk-05.ott.tricolor.tv/dtv/id630_MSKSG-PVR-1--Channel_LIVE3/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NzMzNjE3MSwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMzcxLCJzZXNzaW9uX2lkIjoiYzhlYmJhM2VkNDcxZmM0ZTkyNzhkYzBjMWJiYzkwNmYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.eMHZKZepmodo3M2B2mJUk0Vm5j5Ho9w2sMgPMXkj6pw
 #EXTINF:-1  group-title="ТриК" ,Ю ТВ
 http://stream-msk-09.ott.tricolor.tv/dtv/id247_MSKSG-PVR-1--U/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5NzMzNjE3MSwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMzcxLCJzZXNzaW9uX2lkIjoiYzhlYmJhM2VkNDcxZmM0ZTkyNzhkYzBjMWJiYzkwNmYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.eMHZKZepmodo3M2B2mJUk0Vm5j5Ho9w2sMgPMXkj6pw
+#EXTINF:-1 group-title="Крым",Россия 1
+http://tv.ttk.mx:9001
+#EXTINF:-1 tvg-name="Матч ТВ" group-title="Крым",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1 group-title="Крым",НТВ
+http://tv.ttk.mx:9003
+#EXTINF:-1 tvg-name="Пятый канал" group-title="Крым",Пятый канал
+http://tv.ttk.mx:9004
+#EXTINF:-1 tvg-name="Россия Культура" group-title="Крым",Россия Культура
+http://tv.ttk.mx:9005
+#EXTINF:-1 group-title="Крым",Россия 24
+http://tv.ttk.mx:9006
+#EXTINF:-1 tvg-name="Карусель" group-title="Крым",Карусель
+http://tv.ttk.mx:9007
+#EXTINF:-1 tvg-name="ОТР" group-title="Крым",ОТР
+http://tv.ttk.mx:9008
+#EXTINF:-1 tvg-name="ТВЦ" group-title="Крым",ТВЦ
+http://tv.ttk.mx:9009
+#EXTINF:-1 tvg-name="РЕН ТВ" group-title="Крым",РЕН ТВ
+http://tv.ttk.mx:9010
+#EXTINF:-1 group-title="Крым",Спас ТВ
+http://tv.ttk.mx:9011
+#EXTINF:-1 tvg-name="СТС" group-title="Крым",СТС
+http://tv.ttk.mx:9012
+#EXTINF:-1 tvg-name="Домашний" group-title="Крым",Домашний
+http://tv.ttk.mx:9013
+#EXTINF:-1 tvg-name="ТВ-3" group-title="Крым",ТВ-3
+http://tv.ttk.mx:9014
+#EXTINF:-1 tvg-name="Пятница" group-title="Крым",Пятница
+http://tv.ttk.mx:9015
+#EXTINF:-1 group-title="Крым",Звезда
+http://tv.ttk.mx:9016
+#EXTINF:-1 tvg-name="Мир" group-title="Крым",Мир
+http://tv.ttk.mx:9017
+#EXTINF:-1 group-title="Крым",ТНТ
+http://tv.ttk.mx:9018
+#EXTINF:-1 group-title="Крым",Муз-ТВ
+http://tv.ttk.mx:9019
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png" group-title="Крым",Крым 24
+http://tv.ttk.mx:9024
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png" group-title="Крым",Крым 1
+http://tv.ttk.mx:9132
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png" group-title="Крым",Евпатория 24
+http://tv.ttk.mx:9177
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/555.png" group-title="Крым",555 Алушта
+http://tv.ttk.mx:9148
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/23.png" group-title="Крым",Миллет
+http://tv.ttk.mx:9021
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png" group-title="Крым",Симферополь 24
+http://tv.ttk.mx:9180
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png" group-title="Крым",Легендарный 24
+http://tv.ttk.mx:9179
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png" group-title="Крым",ТВ Черноморское
+http://tv.ttk.mx:9175
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/48.png" group-title="Крым",Уникум
+http://tv.ttk.mx:9026
+#EXTINF:-1 group-title="Крым",Мульт
+http://tv.ttk.mx:9054
+#EXTINF:-1 group-title="Крым",Детский мир
+http://tv.ttk.mx:9063
+#EXTINF:-1 group-title="Крым",Ani
+http://tv.ttk.mx:9049
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/50.png" group-title="Крым",Мульт и музыка
+http://tv.ttk.mx:9045
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png" group-title="Крым",Viasat DaVinci
+http://tv.ttk.mx:9188
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/супергерои100х100-1.png" group-title="Крым",Супергерои
+http://tv.ttk.mx:9194
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/42.png" group-title="Крым",Мосфильм. Золотая коллекция
+http://tv.ttk.mx:9169
+#EXTINF:-1 group-title="Крым",Комедия
+http://tv.ttk.mx:9050
+#EXTINF:-1 group-title="Крым",Русский детектив
+http://tv.ttk.mx:9051
+#EXTINF:-1 group-title="Крым",Кино ТВ
+http://tv.ttk.mx:9046
+#EXTINF:-1 group-title="Крым",Кинопоказ
+http://tv.ttk.mx:9150
+#EXTINF:-1 group-title="Крым",Русский иллюзион
+http://tv.ttk.mx:9027
+#EXTINF:-1 group-title="Крым",Иллюзион+
+http://tv.ttk.mx:9028
+#EXTINF:-1 group-title="Крым",Еврокино
+http://tv.ttk.mx:9030
+#EXTINF:-1 group-title="Крым",Русский бестселлер
+http://tv.ttk.mx:9043
+#EXTINF:-1 group-title="Крым",Русский роман
+http://tv.ttk.mx:9042
+#EXTINF:-1 group-title="Крым",Настоящее страшное телевидение
+http://tv.ttk.mx:9057
+#EXTINF:-1 group-title="Крым",TV XXI
+http://tv.ttk.mx:9067
+#EXTINF:-1 group-title="Крым",Cinema
+http://tv.ttk.mx:9053
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/35.png" group-title="Крым",Победа
+http://tv.ttk.mx:9149
+#EXTINF:-1 group-title="Крым",Киносемья
+http://tv.ttk.mx:9161
+#EXTINF:-1 group-title="Крым",Кинопремьера
+http://tv.ttk.mx:9162
+#EXTINF:-1 group-title="Крым",Кинохит
+http://tv.ttk.mx:9163
+#EXTINF:-1 group-title="Крым",Киносвидание
+http://tv.ttk.mx:9164
+#EXTINF:-1 group-title="Крым",Мужское кино
+http://tv.ttk.mx:9165
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/киноужас100х100-2-1.png" group-title="Крым",Киноужас
+http://tv.ttk.mx:9193
+#EXTINF:-1 group-title="Крым",Киномикс
+http://tv.ttk.mx:9199
+#EXTINF:-1 group-title="Крым",А1
+http://tv.ttk.mx:9155
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png" group-title="Крым",А2
+http://tv.ttk.mx:9156
+#EXTINF:-1 group-title="Крым",TV1000
+http://tv.ttk.mx:9181
+#EXTINF:-1 group-title="Крым",TV1000 Action
+http://tv.ttk.mx:9182
+#EXTINF:-1 group-title="Крым",TV1000 Русское Кино
+http://tv.ttk.mx:9183
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png" group-title="Крым",НТВ-хит
+http://tv.ttk.mx:9173
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png" group-title="Крым",Театр
+http://tv.ttk.mx:9061
+#EXTINF:-1 group-title="Крым",RU.TV
+http://tv.ttk.mx:9089
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79.png" group-title="Крым",ТНТ-Музыка
+http://tv.ttk.mx:9023
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png" group-title="Крым",О!2
+http://tv.ttk.mx:9059
+#EXTINF:-1 group-title="Крым",Шансон
+http://tv.ttk.mx:9062
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/80.png" group-title="Крым",Восток ТВ
+http://tv.ttk.mx:9064
+#EXTINF:-1 group-title="Крым",Viasat Nature
+http://tv.ttk.mx:9186
+#EXTINF:-1 group-title="Крым",Viasat History
+http://tv.ttk.mx:9185
+#EXTINF:-1 group-title="Крым",Viasat Explorer
+http://tv.ttk.mx:9184
+#EXTINF:-1 group-title="Крым",Охота и рыбалка
+http://tv.ttk.mx:9034
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/58.png" group-title="Крым",Зоо Парк
+http://tv.ttk.mx:9029
+#EXTINF:-1 group-title="Крым",Домашние животные
+http://tv.ttk.mx:9035
+#EXTINF:-1 group-title="Крым",Авто 24
+http://tv.ttk.mx:9031
+#EXTINF:-1 group-title="Крым",Драйв
+http://tv.ttk.mx:9039
+#EXTINF:-1 group-title="Крым",Ретро
+http://tv.ttk.mx:9032
+#EXTINF:-1 group-title="Крым",Психология 21
+http://tv.ttk.mx:9033
+#EXTINF:-1 group-title="Крым",Здоровое ТВ
+http://tv.ttk.mx:9036
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/57.png" group-title="Крым",Доктор
+http://tv.ttk.mx:9058
+#EXTINF:-1 group-title="Крым",Вопросы и ответы
+http://tv.ttk.mx:9038
+#EXTINF:-1 group-title="Крым",Наука 2.0
+http://tv.ttk.mx:9041
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-24-29-964.png" group-title="Крым",Звезда плюс
+http://tv.ttk.mx:9192
+#EXTINF:-1 group-title="Крым",История
+http://tv.ttk.mx:9048
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png" group-title="Крым",Ратник
+http://tv.ttk.mx:9106
+#EXTINF:-1 group-title="Крым",Мама
+http://tv.ttk.mx:9055
+#EXTINF:-1 group-title="Крым",Техно 24
+http://tv.ttk.mx:9056
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/59.png" group-title="Крым",Тайны галактики
+http://tv.ttk.mx:9071
+#EXTINF:-1 group-title="Крым",Загородная жизнь
+http://tv.ttk.mx:9157
+#EXTINF:-1 group-title="Крым",Усадьба ТВ
+http://tv.ttk.mx:9037
+#EXTINF:-1 group-title="Крым",Моя планета
+http://tv.ttk.mx:9040
+#EXTINF:-1 group-title="Крым",Беларусь 24
+http://tv.ttk.mx:9090
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/109.png" group-title="Крым",Белрос
+http://tv.ttk.mx:9139
+#EXTINF:-1 group-title="Крым",Москва Доверие
+http://tv.ttk.mx:9091
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/89.png" group-title="Крым",Большая Азия
+http://tv.ttk.mx:9146
+#EXTINF:-1 group-title="Крым",Москва-24
+http://tv.ttk.mx:9097
+#EXTINF:-1 group-title="Крым",ЛДПР-ТВ
+http://tv.ttk.mx:9101
+#EXTINF:-1 group-title="Крым",ВМЕСТЕ.РФ
+http://tv.ttk.mx:9103
+#EXTINF:-1 group-title="Крым",Красная линия
+http://tv.ttk.mx:9102
+#EXTINF:-1 group-title="Крым",Ностальгия
+http://tv.ttk.mx:9195
+#EXTINF:-1 group-title="Крым",Сарафан
+http://tv.ttk.mx:9044
+#EXTINF:-1 group-title="Крым",Ю
+http://tv.ttk.mx:9072
+#EXTINF:-1 group-title="Крым",СТС Love
+http://tv.ttk.mx:9104
+#EXTINF:-1 group-title="Крым",ТНТ4
+http://tv.ttk.mx:9098
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/5-1.png" group-title="Крым",Суббота
+http://tv.ttk.mx:9105
+#EXTINF:-1 group-title="Крым",Че
+http://tv.ttk.mx:9141
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/62.png" group-title="Крым",Точка отрыва
+http://tv.ttk.mx:9151
+#EXTINF:-1 group-title="Крым",Точка ТВ
+http://tv.ttk.mx:9073
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="Крым",Подмосковье 360
+http://tv.ttk.mx:9052
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/88.png" group-title="Крым",Мир24
+http://tv.ttk.mx:9025
+#EXTINF:-1 group-title="Крым",РБК
+http://tv.ttk.mx:9096
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/108.png" group-title="Крым",Канал 8
+http://tv.ttk.mx:9134
+#EXTINF:-1 group-title="Крым",Russia Today
+http://tv.ttk.mx:9130
+#EXTINF:-1 group-title="Крым",7 ТВ
+http://tv.ttk.mx:9172
+#EXTINF:-1 group-title="Крым",Открытый мир
+http://tv.ttk.mx:9191
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/kalei.png" group-title="Крым",Калейдоскоп
+http://tv.ttk.mx:9076
+#EXTINF:-1 group-title="Крым",Боец
+http://tv.ttk.mx:9107
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png" group-title="Крым",ММА
+http://tv.ttk.mx:9196
+#EXTINF:-1 group-title="Крым",Футбол
+http://tv.ttk.mx:9065
+#EXTINF:-1 group-title="Крым",Матч ИГРА
+http://tv.ttk.mx:9152
+#EXTINF:-1 group-title="Крым",Матч АРЕНА
+http://tv.ttk.mx:9153
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png" group-title="Крым",Матч СТРАНА
+http://tv.ttk.mx:9154
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="Крым",Матч футбол1 SD
+http://tv.ttk.mx:9108
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="Крым",Матч футбол2 SD
+http://tv.ttk.mx:9111
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="Крым",Матч футбол3 SD
+http://tv.ttk.mx:9112
+#EXTINF:-1 group-title="Крым",Viasat Sport
+http://tv.ttk.mx:9187
+#EXTINF:-1 group-title="Крым",Первый HD
+http://tv.ttk.mx:9093
+#EXTINF:-1 group-title="Крым",Россия-1 HD
+http://tv.ttk.mx:9075
+#EXTINF:-1 group-title="Крым",Матч ТВ HD
+http://tv.ttk.mx:9094
+#EXTINF:-1 group-title="Крым",НТВ HD
+http://tv.ttk.mx:9127
+#EXTINF:-1 group-title="Крым",ТНТ HD
+http://tv.ttk.mx:9128
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="Крым",360 HD
+http://tv.ttk.mx:9088
+#EXTINF:-1 group-title="Крым",Русский экстрим HD
+http://tv.ttk.mx:9095
+#EXTINF:-1 group-title="Крым",Мульт HD
+http://tv.ttk.mx:9086
+#EXTINF:-1 group-title="Крым",Кино ТВ HD
+http://tv.ttk.mx:9113
+#EXTINF:-1 group-title="Крым",Русский роман HD
+http://tv.ttk.mx:9085
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/90.png" group-title="Крым",Живая природа HD
+http://tv.ttk.mx:9066
+#EXTINF:-1 group-title="Крым",Планета HD
+http://tv.ttk.mx:9087
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/101.png" group-title="Крым",РТ ДОК HD
+http://tv.ttk.mx:9100
+#EXTINF:-1 group-title="Крым",МИР HD
+http://tv.ttk.mx:9140
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="Крым",Матч футбол1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="Крым",Матч футбол2 HD
+http://tv.ttk.mx:9115
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="Крым",Матч футбол3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png" group-title="Крым",Матч Премьер
+http://tv.ttk.mx:10000
+
 #EXTINF:-1  group-title="Армения" ,ПЕРВЫЙ MIR
 http://91.205.196.7:8000/play/a03c
 #EXTINF:-1  group-title="Армения"  tvg-id="ntv-mir" ,НТВ МИР
