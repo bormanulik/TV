@@ -4787,242 +4787,163 @@ http://iptv.prosto.tv:7000/ch336/video.m3u8
 http://iptv.prosto.tv:7000/ch306/video.m3u8
 #EXTINF:-1  group-title="Релакс"  tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00307.jpg" ,Relaxon
 http://iptv.prosto.tv:7000/ch317/video.m3u8
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2026-01-23/7f/a0/7fa054982af0926bf046828356cf612f.jpg", 4K UHD релакс
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2026-01-23/7f/a0/7fa054982af0926bf046828356cf612f.jpg" , 4K UHD релакс
 https://river-4-451.rtbcdn.ru/hls-vod/odHD5INRh9tASk2iHbfRbQ/1797573826/3554/0x5000c500fad6b32c/11f5bc786dcf44b78243cfe33fb891ae.mp4.m3u8?i=3840x2160_30861&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-31/16/b4/16b466e289f38aedbd6088284fe8def6.jpg", Завораживающие пейзажи мира
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-08-31/16/b4/16b466e289f38aedbd6088284fe8def6.jpg" , Завораживающие пейзажи мира
 https://river-4-455.rtbcdn.ru/hls-vod/DQF4wfLuQ7m9x_atAOGk2Q/1797573827/1780/0x5000c500dc5d5c75/0e11c0a92a8b47bcae4bdb5c7fa184f7.mp4.m3u8?i=2560x1440_17757&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/4f/f0/4ff007bdfd060d5fa3e1719822a1954a.jpg", Земля без слов 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/4f/f0/4ff007bdfd060d5fa3e1719822a1954a.jpg" , Земля без слов 4K
 https://river-4-436.rtbcdn.ru/hls-vod/I3JZVE43dyyKaf5Ll9ZnSA/1797573826/2520/0x5000039ce869a19d/ca3c0ee693564a7ab67f62467123ddf3.mp4.m3u8?i=3840x2160_20896&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-27/4b/62/4b6266f15229d4e552126e0082dbacec.jpg", 4K красота: закаты леса и мегаполисы
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-08-27/4b/62/4b6266f15229d4e552126e0082dbacec.jpg" , 4K красота: закаты леса и мегаполисы
 https://river-4-425.rtbcdn.ru/hls-vod/YkdQgXci-ijwpbc357fGew/1797573827/2474/0x5000c500e883a2b6/b6d409e4e0d94fd4aa77677c9299d645.mp4.m3u8?i=2560x1440_18930&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/ec/3d/ec3d950ca1dbeac9c8017df68179aa35.jpg", Камин
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/ec/3d/ec3d950ca1dbeac9c8017df68179aa35.jpg" , Камин
 https://river-4-421.rtbcdn.ru/hls-vod/vV1xUOIOOw55wRXRVIGwMw/1797573828/1899/0x5000c500e511570c/8311ad94048f47808d4e72cc32aa7238.mp4.m3u8?i=3840x2160_6480&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-11/93/1c/931c2e26c7cf0c9cd46994dd45f5fdd0.jpg", 4K Video ULTRA HD 60 FPS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-11/93/1c/931c2e26c7cf0c9cd46994dd45f5fdd0.jpg" , 4K Video ULTRA HD 60 FPS
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/mqBegnFH6_fgx0eDjFNbrA/1797573829/3310/0x5000c50074475c42/ad4bc68202d64fecb39ff4fdf05f3bfe.mp4.m3u8?i=3840x2160_18272&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/78/e6/78e6107c83f9930a03e48fd0240859a1.jpg", DOLBY VISION OLED Test Video (2024)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/78/e6/78e6107c83f9930a03e48fd0240859a1.jpg" , DOLBY VISION OLED Test Video (2024)
 https://river-3-346.rtbcdn.ru/hls-vod/wFAEo5uuZnxKOFgg4jxKaw/1797573829/2183/0x5000c500e6f0b871/a64c9366549b468689cbd47702889ec8.mp4.m3u8?i=3840x2160_19668&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/34/f6/34f6507b30ae4a747b11821304e6f1f0.jpg", 4K ULTRA HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/34/f6/34f6507b30ae4a747b11821304e6f1f0.jpg" , 4K ULTRA HD
 https://river-4-422.rtbcdn.ru/hls-vod/B5S4hRWyYhskMBc1PZ5Ojg/1797573830/3380/0x5000c500fa77bca6/8baceb688d3548c0a29a40f3980bceea.mp4.m3u8?i=3840x2160_24688&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/0d/56/0d56e874bcbea5a47faaf78fbd97c6e1.jpg", COLORFUL WORLD ANIMALS - ANIMALS SOUNDS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/0d/56/0d56e874bcbea5a47faaf78fbd97c6e1.jpg" , COLORFUL WORLD ANIMALS - ANIMALS SOUNDS
 https://river-4-440.rtbcdn.ru/hls-vod/k-ftxceHaGfCW77ZRIRqpw/1797573831/2602/0x5000039ce86865d1/ce40366bbe4e400bad9e69ba72ea21af.mp4.m3u8?i=3840x2160_19145&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/6b/dc/6bdc4cfedb4f634e840ac2f5c808022f.jpg", 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/6b/dc/6bdc4cfedb4f634e840ac2f5c808022f.jpg" , 4K 60fps
 https://river-4-469.rtbcdn.ru/hls-vod/KBeJfIa3wFA_6yED3uQR8g/1797573831/1802/0x5000c500db111d72/fc85c4ba867d442f8c3161a0ff3045fe.mp4.m3u8?i=3840x2160_20911&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/ec/62/ec62a116bb2e1320fbd89fb433eea909.jpg", 4K 60fps COLORFUL WORLD - TRUE CINEMATIC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/ec/62/ec62a116bb2e1320fbd89fb433eea909.jpg" , 4K 60fps COLORFUL WORLD - TRUE CINEMATIC
 https://river-4-453.rtbcdn.ru/hls-vod/lG3kyVeHFL-H8byhtEqxjA/1797573833/2520/0x5000039ce8697ff9/faab509f8cc443a5a9677823f8d38df9.mp4.m3u8?i=3840x2160_16577&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/d8/14/d8145d9a9bbcd2c426c6ca2b3a5a7b87.jpg", 4K Удивительные животные
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/d8/14/d8145d9a9bbcd2c426c6ca2b3a5a7b87.jpg" , 4K Удивительные животные
 https://river-6-606.rtbcdn.ru/hls-vod/hH956o0MRv0Y3rJ1b8VYLg/1797573837/3304/0x5000c500e9d36635/80e76c2d86c74a98a6d49b3d3f5abf97.mp4.m3u8?i=3840x2160_11616&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/39/b8/39b8682bf458aa9a88963f0de920b505.jpg", THE MOST BEAUTIFUL 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/39/b8/39b8682bf458aa9a88963f0de920b505.jpg" , THE MOST BEAUTIFUL 4K 60fps
 https://river-4-453.rtbcdn.ru/hls-vod/RkpFp2P80Rj-ziL0fRUiiw/1797573841/2708/0x5000039ce8380695/d1161bd4d16d4ca1b492d440494f597e.mp4.m3u8?i=3840x2160_17738&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/d0/e6/d0e61eaaf75c5de99cce846c6fc6d9ba.jpg", Razer Sharp 60 fps 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/d0/e6/d0e61eaaf75c5de99cce846c6fc6d9ba.jpg" , Razer Sharp 60 fps 4K
 https://river-4-438.rtbcdn.ru/hls-vod/wb_vW4EOqKidztGKE_SpzQ/1797573838/2652/0x5000039ce8703151/0e29af94ffe3489d83504c1f5a3d12fc.mp4.m3u8?i=3840x2160_14068&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-09-29/28/29/2829eb8fb8255f87880c22269840dbd4.jpg", 100 000 ЗАХВАТЫВАЮЩИХ ПЕЙЗАЖЕЙ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-09-29/28/29/2829eb8fb8255f87880c22269840dbd4.jpg" , 100 000 ЗАХВАТЫВАЮЩИХ ПЕЙЗАЖЕЙ
 https://river-4-412.rtbcdn.ru/hls-vod/Hw2XMOqeqvThK4-B8K9qrg/1797573839/1897/0x5000c500e4a15fac/15684d4035e5453dac85c2650f8e6dbd.mp4.m3u8?i=3840x2160_32513&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/71/55/7155f0d06e9a06e5fa2201512ef5a21b.jpg", World of Animals 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/71/55/7155f0d06e9a06e5fa2201512ef5a21b.jpg" , World of Animals 4K
 https://river-4-411.rtbcdn.ru/hls-vod/zmgTo8o18KPuBhX7HFiBiQ/1797573840/1780/0x5000c500c3527c11/cad2b76eaaa84797b8543b7cae4ac2f1.mp4.m3u8?i=3840x2160_26198&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/61/19/6119d30ed9bd99327dfabed39633b97e.jpg", РАЙСКИЕ МЕСТА НА ЗЕМЛЕ 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/61/19/6119d30ed9bd99327dfabed39633b97e.jpg" , РАЙСКИЕ МЕСТА НА ЗЕМЛЕ 4K 60fps
 https://river-4-437.rtbcdn.ru/hls-vod/zpWd14LiuygXbFo2sw2z8w/1797573841/3270/0x5000c500744761a5/ce1ba50a90b24925a689493496d705d4.mp4.m3u8?i=3840x2160_12559&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/0b/90/0b904394c6e39bb08155fe4e5dfbc868.jpg", Высококачественное видео
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/0b/90/0b904394c6e39bb08155fe4e5dfbc868.jpg" , Высококачественное видео
 https://river-4-454.rtbcdn.ru/hls-vod/v2_7Agpf3lCnMirl8tZaHw/1797573842/3314/0x5000c500e9c56efe/6f56967b122f447096b17b390a342bb9.mp4.m3u8?i=3840x2160_22125&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/73/f5/73f5b3cfdc98158045f76038a018b75b.jpg", PARADISE ON EARTH Best Travel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/73/f5/73f5b3cfdc98158045f76038a018b75b.jpg" , PARADISE ON EARTH Best Travel
 https://river-4-425.rtbcdn.ru/hls-vod/cgqUZnekNMisjScnsWjEJg/1797573843/2508/0x5000039ce8686d6d/9a66fdbba8824627bbef6ad970ea7274.mp4.m3u8?i=2560x1440_17635&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/fe/10/fe10124b6dd01bbd556c4c9e0d096e8b.jpg", FLYING OVER SEYCHELLES
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/fe/10/fe10124b6dd01bbd556c4c9e0d096e8b.jpg" , FLYING OVER SEYCHELLES
 https://river-4-481.rtbcdn.ru/hls-vod/QZdT7N5SYKG5Mt0ZWJ_UOA/1797573843/2706/0x5000039ce8635efd/c648587aa98147a3a5f9d4f98d8592e0.mp4.m3u8?i=3840x2160_19507&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/04/bd/04bd807775ac8cef2b6b91c8563efc3a.jpg", Невероятная Красота 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/04/bd/04bd807775ac8cef2b6b91c8563efc3a.jpg" , Невероятная Красота 4K
 https://river-6-604.rtbcdn.ru/hls-vod/FKcuisg0ZJu22JcKRszdiA/1797573844/2676/0x5000039ce8401a35/556a1a55f7d541ac9aecbe8f1378f025.mp4.m3u8?i=3840x2160_17089&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/06/6b/066be4b119e215d35bdbd80894090b2b.jpg", Птицы 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/06/6b/066be4b119e215d35bdbd80894090b2b.jpg" , Птицы 4K
 https://river-4-437.rtbcdn.ru/hls-vod/v5gSGWcRJhRNgWLSAY2Fsw/1797573844/1780/0x5000c500c8e66220/9b3049d858f744bb9212feff045bc341.mp4.m3u8?i=3840x2160_24383&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/08/d0/08d0485c5371f760f1f46986054dde80.jpg", Breathtaking landscape 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/08/d0/08d0485c5371f760f1f46986054dde80.jpg" , Breathtaking landscape 4K
 https://river-4-484.rtbcdn.ru/hls-vod/1RWLaTvkb8SsKcNbrxlOzw/1797573845/3350/0x5000c500e9ee0171/abada6c634ff488db2e1b0dd9a2b9b3e.mp4.m3u8?i=3840x2160_24551&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/10/17/1017237de47e769c39708710bb89d188.jpg", Mind Blowing 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/10/17/1017237de47e769c39708710bb89d188.jpg" , Mind Blowing 4K
 https://river-4-472.rtbcdn.ru/hls-vod/_Dmyyh8Wd8uo38sZWuhD0A/1797573845/1774/0x5000c500dc5d11c3/f677cdd74de344c7ad26a748f42e912f.mp4.m3u8?i=3840x2160_22813&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-09-29/1e/99/1e99ee863752854d4a29ee44a1dc2a16.jpg", Швейцария Железная дорога Кур–Ароза
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-09-29/1e/99/1e99ee863752854d4a29ee44a1dc2a16.jpg" , Швейцария Железная дорога Кур–Ароза
 https://river-4-474.rtbcdn.ru/hls-vod/qnEa4gzDlEVaCLZ0XgSXJQ/1797573846/2470/0x5000c500e8840cd6/e236a89398014141b0076380d02f05a4.mp4.m3u8?i=2560x1440_46799&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/66/ab/66ab4b28270aef4dcc7fec431ab8bb38.jpg", Каттегат в 4К С Музыкой Викингов
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/66/ab/66ab4b28270aef4dcc7fec431ab8bb38.jpg" , Каттегат в 4К С Музыкой Викингов
 https://river-4-456.rtbcdn.ru/hls-vod/MxoJV7GDVnFfdnbLeMdBDA/1797573847/3298/0x5000c500e9ce2371/2b992c6cdb9d4df1ab6935813e352b05.mp4.m3u8?i=3840x2160_16049&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/d0/db/d0db857627ef06a159f2f42d90476a73.jpg", Коста Рика 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/d0/db/d0db857627ef06a159f2f42d90476a73.jpg" , Коста Рика 4K 60fps
 https://river-4-428.rtbcdn.ru/hls-vod/ebzoU6ohGoo686GB7rPIqQ/1797573847/3372/0x5000c500fa775ff7/ba01d890ec944bdcb082cffe9bbdf1b2.mp4.m3u8?i=3840x2160_27042&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/31/21/312151af4084655231da8e85a78d379a.jpg", Пакистан в 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/31/21/312151af4084655231da8e85a78d379a.jpg" , Пакистан в 4К
 https://river-4-421.rtbcdn.ru/hls-vod/EEuIQVdm8NQ9Akw9IkYunA/1797573848/1891/0x5000c500e539c97b/d2deee2b1e68476daa2645ef36da01db.mp4.m3u8?i=3840x2160_16056&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/7d/e0/7de0c641a0e47a2fc645444ba8c1b114.jpg", Аляска 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/7d/e0/7de0c641a0e47a2fc645444ba8c1b114.jpg" , Аляска 4K 60fps
 https://river-4-481.rtbcdn.ru/hls-vod/TPdVWaKOaGpB25auSXovAQ/1797573849/1889/0x5000c500e538249f/4b2f01657cbb48109f10291e30b69f10.mp4.m3u8?i=3840x2160_26582&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/0f/c5/0fc5980685a33c9259252135090c2a7a.jpg", Антарктика В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/0f/c5/0fc5980685a33c9259252135090c2a7a.jpg" , Антарктика В 4К
 https://river-4-427.rtbcdn.ru/hls-vod/xpBNET31FPzy4jn8845gTQ/1797573850/1770/0x5000c500c8b71440/43d466c1d81b44f895cad3ca5ea028e9.mp4.m3u8?i=3840x2160_10515&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/32/0b/320b1080d4ee71d56a021c5d39dc4fd0.jpg", Греция 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/32/0b/320b1080d4ee71d56a021c5d39dc4fd0.jpg" , Греция 4K
 https://river-4-484.rtbcdn.ru/hls-vod/MdXSmweFfQFlNTYACL99LA/1797573850/1776/0x5000c500c750a96f/47ee63aaebd54d10aa7f9b7c0dadfe83.mp4.m3u8?i=3840x2160_10503&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/19/d5/19d547d9f665a02f80f31cacb2238e7c.jpg", Италия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/19/d5/19d547d9f665a02f80f31cacb2238e7c.jpg" , Италия 4K
 https://river-4-473.rtbcdn.ru/hls-vod/6b5EkNflWD3EvIMBMWPm2A/1797573851/2564/0x5000039ce8638861/c8aafbc7b0b34bebb6650b10f718c8db.mp4.m3u8?i=3840x2160_35524&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/a3/3a/a33a36b9be68bc6b4ad150808171b434.jpg", Украина 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/a3/3a/a33a36b9be68bc6b4ad150808171b434.jpg" , Украина 4K
 https://river-4-475.rtbcdn.ru/hls-vod/QFtxkySgi9IqDG8GUkZ2tg/1797573851/1889/0x5000c500e4dc0b83/08414c457fec4d4a9cb5a38cacd30aee.mp4.m3u8?i=3840x2160_19592&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-06/9d/4d/9d4db32c1fccd887099050905e6ca7a2.jpg", Ирландия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-06/9d/4d/9d4db32c1fccd887099050905e6ca7a2.jpg" , Ирландия 4K
 https://river-4-472.rtbcdn.ru/hls-vod/nlIShvLE9-rD5rQ7Xm1xDw/1797573853/3306/0x5000c50074476884/d0a3235fff734ba2952b3bcdff9941be.mp4.m3u8?i=3840x2160_17488&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/89/8c/898c76f0adc25c6f485396fbc5fa22fa.jpg", Казахстан 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/89/8c/898c76f0adc25c6f485396fbc5fa22fa.jpg" , Казахстан 4K
 https://river-4-456.rtbcdn.ru/hls-vod/S_LPujCb6FL1ZNfs6qvQFA/1797573855/3310/0x5000c500e9be79f9/1286e9b3e6064e11a141cb8d5289ce62.mp4.m3u8?i=3840x2160_21172&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-15/6e/b5/6eb5c51090f81936e9b71f491e77cf2a.jpg", Камчатка 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-01-15/6e/b5/6eb5c51090f81936e9b71f491e77cf2a.jpg" , Камчатка 4K
 https://river-4-438.rtbcdn.ru/hls-vod/Cnz1xNTZiDHLx6Wiqwk7Bg/1797573856/2464/0x5000c500e883f3df/afaaf25369594e2984734f9089fccfb3.mp4.m3u8?i=3840x2160_16810&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2d/8a/2d8a8c907dbb73073599001bc8c9b4d8.jpg", Венгрия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2d/8a/2d8a8c907dbb73073599001bc8c9b4d8.jpg" , Венгрия 4K
 https://river-4-414.rtbcdn.ru/hls-vod/LrjqwuQx1BC_db-5CCkEoA/1797573858/2610/0x5000039ce86a07dd/6a4ea26149e747f4a80ddf49368ebbdd.mp4.m3u8?i=3840x2160_25368&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/ae/c0/aec0da30c96e0bd6eb5ec073e7a2f036.jpg", Чехия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/ae/c0/aec0da30c96e0bd6eb5ec073e7a2f036.jpg" , Чехия 4K
 https://river-4-452.rtbcdn.ru/hls-vod/Xz2ocGJN5T24ytxV_MO29w/1797573858/2652/0x5000039ce869848d/3588f69c0914469bbb3caeb52dea8be9.mp4.m3u8?i=3840x2160_20107&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/1e/8c/1e8cc4315000c9ae63907a6d01350f77.jpg", Румыния 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/1e/8c/1e8cc4315000c9ae63907a6d01350f77.jpg" , Румыния 4K
 https://river-4-436.rtbcdn.ru/hls-vod/gSOpUIgM1uwo65KU8_TDgA/1797573861/2708/0x5000039ce83804ad/a8ccfe5450874c30a42ecfc0c4268e81.mp4.m3u8?i=3840x2160_18063&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-12/fe/a6/fea6b41f1c8ad248d14982a661552d77.jpg", Грузия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-01-12/fe/a6/fea6b41f1c8ad248d14982a661552d77.jpg" , Грузия 4K
 https://river-4-473.rtbcdn.ru/hls-vod/vNJCzTWgR5vS7g616vIKZQ/1797573860/2508/0x5000039ce8635539/a30d636080c5491aa3422713c2bf4340.mp4.m3u8?i=3840x2160_17848&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/90/e1/90e191cb901b8961de586066649cd350.jpg", Фарерские острова 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/90/e1/90e191cb901b8961de586066649cd350.jpg" , Фарерские острова 4K
 https://river-4-424.rtbcdn.ru/hls-vod/Pu_JKjwjb0WAyjf61xf-vg/1797573861/2652/0x5000039ce869a575/b34267622ec64886ab7e78784ea04111.mp4.m3u8?i=3840x2160_17447&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-28/fb/74/fb744c28b33c79356992f1786aaf2ea7.jpg", Сардиния 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-28/fb/74/fb744c28b33c79356992f1786aaf2ea7.jpg" , Сардиния 4K
 https://river-4-483.rtbcdn.ru/hls-vod/N-I3IXDx5i0Ho1iZDLHswg/1797573862/2213/0x5000c5007446881b/5324006e624c4589bc28514b1a15dcbb.mp4.m3u8?i=3840x2160_18188&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-28/a4/57/a457ea5ab440ca9e7ce055a775fee5f5.jpg", Арабские Эмираты 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-28/a4/57/a457ea5ab440ca9e7ce055a775fee5f5.jpg" , Арабские Эмираты 4K
 https://river-4-481.rtbcdn.ru/hls-vod/nleS4yE-bzD50i-rKIYU8A/1797573863/2644/0x5000039ce838cfa5/35bbc97c1fe748ad802c0535daf1ed39.mp4.m3u8?i=3840x2160_12948&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/59/2b/592b894cccb625aabb60742d9a9b3113.jpg", Фиджи 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/59/2b/592b894cccb625aabb60742d9a9b3113.jpg" , Фиджи 4K
 https://river-4-451.rtbcdn.ru/hls-vod/VFYd3ZPLGsh1vkCdpmUsSA/1797573864/2652/0x5000039ce869a495/943af4170c804868a4d741eb4a3ffd01.mp4.m3u8?i=3840x2160_18902&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/1a/fa/1afaefabdaa0b6180082adac8e6e2efb.jpg", Австралия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/1a/fa/1afaefabdaa0b6180082adac8e6e2efb.jpg" , Австралия 4K
 https://river-4-477.rtbcdn.ru/hls-vod/9kbu3YK59kJo2GgwNPFUHA/1797573864/2604/0x5000039ce868e555/fd00b5fa081f43589134c7b1a96faa03.mp4.m3u8?i=3840x2160_16689&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/a7/a6/a7a6d6f4175f21e601515ee4a6cfcabf.jpg", Чили: Остров Пасхи 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/a7/a6/a7a6d6f4175f21e601515ee4a6cfcabf.jpg" , Чили: Остров Пасхи 4K
 https://river-4-484.rtbcdn.ru/hls-vod/XAQW6eJ25apuhuw5y1YuNg/1797573865/3334/0x5000c500e9dac121/64184e96d67f44c9b81953b97cdd1411.mp4.m3u8?i=3840x2160_21114&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/f2/0b/f20b8f54d768f10587229cd15d6bebc4.jpg", Мексика 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/f2/0b/f20b8f54d768f10587229cd15d6bebc4.jpg" , Мексика 4K
 https://river-4-477.rtbcdn.ru/hls-vod/Ua3xuXurHuHZL0vA68idvw/1797573867/2219/0x5000c5007446b335/db1a2f0db22346818f392e3da16ab8dd.mp4.m3u8?i=3840x2160_16741&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/ea/71/ea714d2edce2ec512ec1f9625241b333.jpg", Египет 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/ea/71/ea714d2edce2ec512ec1f9625241b333.jpg" , Египет 4K
 https://river-4-475.rtbcdn.ru/hls-vod/RJrb0MmQzBuSBAzqs5HBJw/1797573868/3270/0x5000c500e9cc3272/e0fb7a3a4e194e77b0d5c66ae1cfc363.mp4.m3u8?i=3840x2160_15659&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/af/3d/af3d36495c374850f3c4ec5794985847.jpg", Греция 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-24/af/3d/af3d36495c374850f3c4ec5794985847.jpg" , Греция 4K
 https://river-4-473.rtbcdn.ru/hls-vod/5S3m1DMi5OOp8nEevxhYQg/1797573868/2604/0x5000039ce863fb05/de0b9c989c4647a9ae665eb02c797dd8.mp4.m3u8?i=3840x2160_15900&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-04/08/3f/083fbbc3700afb477d888c2c542f67b1.jpg", Гватемала 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-02-04/08/3f/083fbbc3700afb477d888c2c542f67b1.jpg" , Гватемала 4K
 https://river-6-606.rtbcdn.ru/hls-vod/O2SYV77BKDVvo_IyYmzmkQ/1797573868/3578/0x5000c500e9d35e2c/b1ef0dec64764a28b2eda1a9891ae6cd.mp4.m3u8?i=3840x2160_15565&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-25/58/f5/58f5e23c31bd842373baf0acef107819.jpg", Молдова 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-25/58/f5/58f5e23c31bd842373baf0acef107819.jpg" , Молдова 4K
 https://river-4-475.rtbcdn.ru/hls-vod/KbsKQet_mHy3RRV97-4uDA/1797573869/3308/0x5000c500e9d37d9c/1de0eaa62f294d15a84e057c4d3ab77d.mp4.m3u8?i=3840x2160_15962&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/3c/e3/3ce3c4358d71c935124cac5d2e11e79a.jpg", Природа Аргентины 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/3c/e3/3ce3c4358d71c935124cac5d2e11e79a.jpg" , Природа Аргентины 4K
 https://river-4-438.rtbcdn.ru/hls-vod/gJKFmqDEgC2joSzJVA14eA/1797573870/1780/0x5000c500db164266/c52a030a1c2044ffa66f78445eefa6ce.mp4.m3u8?i=3840x2160_21330&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/4e/15/4e15955f338e9fcfd1167c9feed9c052.jpg", Гималаи 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/4e/15/4e15955f338e9fcfd1167c9feed9c052.jpg" , Гималаи 4K
 https://river-4-424.rtbcdn.ru/hls-vod/hMHWu7sOOjZwjYzBwtvw7w/1797573875/3302/0x5000c500e9ebb99a/9d841ed1950a49368c4420b771e2cdb3.mp4.m3u8?i=3840x2160_16227&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2026-01-16/87/de/87dec66bcd8f25305859854a2ea48ebe.jpg", Москва 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2026-01-16/87/de/87dec66bcd8f25305859854a2ea48ebe.jpg" , Москва 4K
 https://river-4-427.rtbcdn.ru/hls-vod/ZFk2cbXWkc91YsjaXytxwQ/1797573874/1895/0x5000c500e539508b/cf49bab452b0423e94330844a86f95d6.mp4.m3u8?i=3840x2024_25835&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-03-09/86/9f/869f4ee057924413cf40143f4aefd766.jpg", Ливия 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-03-09/86/9f/869f4ee057924413cf40143f4aefd766.jpg" , Ливия 4K
 https://river-6-604.rtbcdn.ru/hls-vod/pUz-ozS8rkQSP7H2e0tRbg/1797573875/3498/0x5000c500e9cf14d9/4f0aedf12adf48afad30bcc0ae1fbccc.mp4.m3u8?i=3840x2160_10620&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-09/c3/4e/c34e7e095b3c96b405148a6686b86edb.jpg", Киргизстан 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-02-09/c3/4e/c34e7e095b3c96b405148a6686b86edb.jpg" , Киргизстан 4K
 https://river-4-435.rtbcdn.ru/hls-vod/ESa2aRIkTPv2ki-MwmixBQ/1797573876/3306/0x5000c5007447610a/17236c39c63241ada18adb7a57bb6622.mp4.m3u8?i=3840x2160_17619&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-02/a0/35/a0357779a326f76f03311d5064a752bf.jpg", Узбекистан 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-01-02/a0/35/a0357779a326f76f03311d5064a752bf.jpg" , Узбекистан 4K
 https://river-6-606.rtbcdn.ru/hls-vod/10BjMSJw8yFBQNWrvTyTRg/1797573876/3510/0x5000c500fa915f5c/22c69726f20b43069bf4793004fa3c27.mp4.m3u8?i=3840x2160_21010&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-26/eb/db/ebdb900076c03be283ae82873d52c589.jpg", Эквадор 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2025-02-26/eb/db/ebdb900076c03be283ae82873d52c589.jpg" , Эквадор 4K
 https://river-4-475.rtbcdn.ru/hls-vod/xDS_xOPbsc11IPT1OPutXQ/1797573876/3546/0x5000c500faed2739/c13a85d615f641e39510e04883a12555.mp4.m3u8?i=3840x2160_14857&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/87/0e/870e1a12792d3f8cf8aa189898c0e482.jpg", Турция в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/87/0e/870e1a12792d3f8cf8aa189898c0e482.jpg" , Турция в 4K
 https://river-4-455.rtbcdn.ru/hls-vod/TBx2w3cbcPI8Yq9f28aR9Q/1797573878/1848/0x5000cca2842313e4/1295d7750d224feba3eede8e73f16f7a.mp4.m3u8?i=3840x2160_25103&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/74/6d/746d5d1ba9c1c3a1259d166b73dec7a9.jpg", Вьетнам в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/74/6d/746d5d1ba9c1c3a1259d166b73dec7a9.jpg" , Вьетнам в 4K
 https://river-4-437.rtbcdn.ru/hls-vod/IXvA7ex080MYkGrQXrwetw/1797573878/2654/0x5000039ce82b7c05/dcb94c9494274ecb81255e3756514e78.mp4.m3u8?i=3840x2160_36518&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/15/53/15532340cc15ab3f3bf363f040896708.jpg", Индия в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/2024-11-26/15/53/15532340cc15ab3f3bf363f040896708.jpg" , Индия в 4K
 https://river-4-438.rtbcdn.ru/hls-vod/AtWNeY9DUQbCc7P8VuKxIA/1797573878/2474/0x5000c500e883f57f/1967303e52a0455c9cc392e2ae1b0f0e.mp4.m3u8?i=3840x2160_17069&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/b3/3d/b33db6df61ad9fc77e54f98f03d8fc9d.jpg", Манила в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/b3/3d/b33db6df61ad9fc77e54f98f03d8fc9d.jpg" , Манила в 4K
 https://river-4-418.rtbcdn.ru/hls-vod/Y6V2dZGZAmrLYgxDP2rSuQ/1797573879/3316/0x5000c500e9cfc31c/c541fdacbbda415fb50a782ad5d1fcf9.mp4.m3u8?i=3840x2160_20784&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/a7/13/a7139249b7fe0bf2b2ddffbbaba6a913.jpg", Болгария 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/a7/13/a7139249b7fe0bf2b2ddffbbaba6a913.jpg" , Болгария 4K
 https://river-4-419.rtbcdn.ru/hls-vod/WA6WdBXAy1P4xpqmk-cTgg/1797573880/1895/0x5000c500e53979ec/b527c6a1a6084c1ba9202bb8b607f90d.mp4.m3u8?i=3840x2160_25379&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/5a/89/5a894e03615d859ca15497ca636e79e2.jpg", Перу 4K 60fps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/5a/89/5a894e03615d859ca15497ca636e79e2.jpg" , Перу 4K 60fps
 https://river-4-441.rtbcdn.ru/hls-vod/BMx7iciwIMg7B--NdR0erw/1797573881/1893/0x5000c500e539c5d1/30b0c3590b9e4880a6a00ac6fea26165.mp4.m3u8?i=3840x2160_26231&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/ec/6e/ec6eb7f0891bcf8f4ad9699fcfbdb205.jpg", Кения В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/ec/6e/ec6eb7f0891bcf8f4ad9699fcfbdb205.jpg" , Кения В 4К
 https://river-4-411.rtbcdn.ru/hls-vod/nSTElYvi6wg9ZZGkVNGVUA/1797573881/2658/0x5000039ce8401b5d/378db7d4f4ad4aafbb4535e9125ce221.mp4.m3u8?i=3840x2160_15323&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/bf/63/bf63ccc22cd2bacdefb8b27571dff50b.jpg", Бора-Бора в 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/bf/63/bf63ccc22cd2bacdefb8b27571dff50b.jpg" , Бора-Бора в 4К
 https://river-4-455.rtbcdn.ru/hls-vod/oX3kiUMe9yJSoaF3E9xrdQ/1797573882/1887/0x5000c500e53a12cf/2421863b9a0e4c9ea67de9fe0855f530.mp4.m3u8?i=3840x2160_17254&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/29/31/29318086e00da1c865da25131f866d4f.jpg", Карибы в 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/29/31/29318086e00da1c865da25131f866d4f.jpg" , Карибы в 4К
 https://river-4-418.rtbcdn.ru/hls-vod/fthUExwWEUVnXm-Rw65W0A/1797573882/1772/0x5000c500d6d78c87/c002696df2d3474e95bf422d74a10427.mp4.m3u8?i=3840x2160_11480&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/51/f3/51f330a0fe798c746cda323431220662.jpg", Намибия в 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/51/f3/51f330a0fe798c746cda323431220662.jpg" , Намибия в 4К
 https://river-4-472.rtbcdn.ru/hls-vod/g9j-_9uyLoYN0FOmZ0zKog/1797573883/2462/0x5000c500e88261c4/881a26935b1f4adb927b518c0b77d489.mp4.m3u8?i=3840x2160_11828&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/b7/fc/b7fc29123ab95b0ad408e42280ad1b71.jpg", Китай В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/b7/fc/b7fc29123ab95b0ad408e42280ad1b71.jpg" , Китай В 4К
 https://river-4-418.rtbcdn.ru/hls-vod/gVZnyjIHPkBmyVsbAbJDwA/1797573884/1899/0x5000c500e51127eb/c978b1e2beaa4b8f92c50918c7ecc933.mp4.m3u8?i=3840x2160_12530&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/72/6a/726a9243184bbfe47c42763b374a1f25.jpg", Мальдивы в 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/72/6a/726a9243184bbfe47c42763b374a1f25.jpg" , Мальдивы в 4К
 https://river-4-414.rtbcdn.ru/hls-vod/q-CwCpgbp7X5Blxjq-hyyA/1797573884/1848/0x5000cca28420b4e4/344cdc5a75cd406a9c81daa62c025492.mp4.m3u8?i=3840x2160_23873&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/5e/5a/5e5a9cb6a10424f8ede9adc9848680c8.jpg", Дубай в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/5e/5a/5e5a9cb6a10424f8ede9adc9848680c8.jpg" , Дубай в 4K
 https://river-4-451.rtbcdn.ru/hls-vod/LDpZn1Mq6CK88rXUcZZ1SQ/1797573886/2462/0x5000c500e8828a7e/63d24580fb304a30a0daa941446ffe7d.mp4.m3u8?i=3840x2160_23768&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/14/98/14988617a7aed21381889ab5ceb7b1d9.jpg", Германия в 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/14/98/14988617a7aed21381889ab5ceb7b1d9.jpg" , Германия в 4K
 https://river-4-403.rtbcdn.ru/hls-vod/c5CJM1Jb8wg8LY4caXGTRw/1797573885/1776/0x5000c500c92079c7/b46cf235dbb14ddcbabe81d4f63a9fd4.mp4.m3u8?i=3840x2160_9532&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/1d/b4/1db4116552339ca6a936c366f7582b38.jpg", Россия В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/1d/b4/1db4116552339ca6a936c366f7582b38.jpg" , Россия В 4К
 https://river-4-451.rtbcdn.ru/hls-vod/pzod9dfdPApZ32B4VA7S6g/1797573886/1776/0x5000c500c3920f7f/9195d28dad90489aac2cb7c6dd6725aa.mp4.m3u8?i=3840x2160_15878&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/7b/88/7b881e1b446bd5519251f5a89b197144.jpg", Подводный Мир В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/7b/88/7b881e1b446bd5519251f5a89b197144.jpg" , Подводный Мир В 4К
 https://river-6-601.rtbcdn.ru/hls-vod/jrlycfGFJrjpS9v7uHd-Mg/1797573887/1877/0x5000c500e53bc570/8a19e5ed6a9840349280d2cba180870a.mp4.m3u8?i=3840x2160_16302&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/c7/4c/c74ce2aa0d060a142070e9724fde3bef.jpg", Детеныши Животных В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/c7/4c/c74ce2aa0d060a142070e9724fde3bef.jpg" , Детеныши Животных В 4К
 https://river-4-480.rtbcdn.ru/hls-vod/-9tf86GUhaHnekDucqdmPg/1797573887/1897/0x5000c500e4a02f9a/5481e2c1a8e5473c804cfbc908dd7899.mp4.m3u8?i=3840x2160_15516&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/10/9e/109e637b8250d8471f1c1b6fd7d8e290.jpg", Животные Австралии В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/10/9e/109e637b8250d8471f1c1b6fd7d8e290.jpg" , Животные Австралии В 4К
 https://river-4-452.rtbcdn.ru/hls-vod/FcSRXMyTBJTy5d3WRIj5Rg/1797573888/2211/0x5000c500e661f8f6/bec395a0100c42a1b52bec53605116a4.mp4.m3u8?i=3840x2160_16020&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/91/3e/913e20d0e2711442e9b835ade3a86737.jpg", Повседневные Вещи В Макро Съемке
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/91/3e/913e20d0e2711442e9b835ade3a86737.jpg" , Повседневные Вещи В Макро Съемке
 https://river-4-441.rtbcdn.ru/hls-vod/mxpajkEZtJE6vhT1lA5NUA/1797573890/1790/0x5000c500d6c05d87/7ea3d827b7234257abffc94e1cce193e.mp4.m3u8?i=3840x2160_11802&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/ce/01/ce01d4f2b1984d8dc9468e192f5816e9.jpg", Океан В 4К Релакс
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/ce/01/ce01d4f2b1984d8dc9468e192f5816e9.jpg" , Океан В 4К Релакс
 https://river-3-343.rtbcdn.ru/hls-vod/KbjYN5RQ-fg6dZuprnjfdw/1797573891/1899/0x5000c500e53c9041/954d4f0b6c9640eea3b9d0daff375899.mp4.m3u8?i=3840x2160_12765&streams=v1a1
-#EXTINF:-1 group-title="Релакс" tvg-logo="https://pic.rtbcdn.ru/video/8a/8f/8a8fb71bed7423746a80654fc5ba541e.jpg", Лес В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+#EXTINF:-1  group-title="Релакс"  tvg-logo="https://pic.rtbcdn.ru/video/8a/8f/8a8fb71bed7423746a80654fc5ba541e.jpg" , Лес В 4К
 https://river-4-453.rtbcdn.ru/hls-vod/GF__Kax9o_savqN50jaJxQ/1797573891/2656/0x5000039ce83bb529/3a14e22cc0b24da0b4c9994cfbbfff0a.mp4.m3u8?i=3840x2160_15561&streams=v1a1
 #EXTINF:-1  group-title="Региональные"  tvg-id="reportior-73"  tvg-logo="https://app.playlistbox.com/icon/l5gOW7dpJq9LRZAX9lMEkNQX2Bn6V1bA.png"   catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="Репортер 73", Репортер 73
 http://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
@@ -5964,293 +5885,292 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные плюс"  tvg-id="yu-pl7"  tvg-logo="https://app.playlistbox.com/icon/mGYXlVJ1Da0RjxXJaLZzy8dek2wvP5gW.png"   catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="Ю (+7)", Ю (+7)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-#EXTINF:-1 group-title="Крым",Россия 1
+#EXTINF:-1  group-title="Крым" ,Россия 1
 http://tv.ttk.mx:9001
-#EXTINF:-1 tvg-name="Матч ТВ" group-title="Крым",Матч ТВ
+#EXTINF:-1  group-title="Крым"   tvg-name="Матч ТВ",Матч ТВ
 http://tv.ttk.mx:9002
-#EXTINF:-1 group-title="Крым",НТВ
+#EXTINF:-1  group-title="Крым" ,НТВ
 http://tv.ttk.mx:9003
-#EXTINF:-1 tvg-name="Пятый канал" group-title="Крым",Пятый канал
+#EXTINF:-1  group-title="Крым"   tvg-name="Пятый канал",Пятый канал
 http://tv.ttk.mx:9004
-#EXTINF:-1 tvg-name="Россия Культура" group-title="Крым",Россия Культура
+#EXTINF:-1  group-title="Крым"   tvg-name="Россия Культура",Россия Культура
 http://tv.ttk.mx:9005
-#EXTINF:-1 group-title="Крым",Россия 24
+#EXTINF:-1  group-title="Крым" ,Россия 24
 http://tv.ttk.mx:9006
-#EXTINF:-1 tvg-name="Карусель" group-title="Крым",Карусель
+#EXTINF:-1  group-title="Крым"   tvg-name="Карусель",Карусель
 http://tv.ttk.mx:9007
-#EXTINF:-1 tvg-name="ОТР" group-title="Крым",ОТР
+#EXTINF:-1  group-title="Крым"   tvg-name="ОТР",ОТР
 http://tv.ttk.mx:9008
-#EXTINF:-1 tvg-name="ТВЦ" group-title="Крым",ТВЦ
+#EXTINF:-1  group-title="Крым"   tvg-name="ТВЦ",ТВЦ
 http://tv.ttk.mx:9009
-#EXTINF:-1 tvg-name="РЕН ТВ" group-title="Крым",РЕН ТВ
+#EXTINF:-1  group-title="Крым"   tvg-name="РЕН ТВ",РЕН ТВ
 http://tv.ttk.mx:9010
-#EXTINF:-1 group-title="Крым",Спас ТВ
+#EXTINF:-1  group-title="Крым" ,Спас ТВ
 http://tv.ttk.mx:9011
-#EXTINF:-1 tvg-name="СТС" group-title="Крым",СТС
+#EXTINF:-1  group-title="Крым"   tvg-name="СТС",СТС
 http://tv.ttk.mx:9012
-#EXTINF:-1 tvg-name="Домашний" group-title="Крым",Домашний
+#EXTINF:-1  group-title="Крым"   tvg-name="Домашний",Домашний
 http://tv.ttk.mx:9013
-#EXTINF:-1 tvg-name="ТВ-3" group-title="Крым",ТВ-3
+#EXTINF:-1  group-title="Крым"   tvg-name="ТВ-3",ТВ-3
 http://tv.ttk.mx:9014
-#EXTINF:-1 tvg-name="Пятница" group-title="Крым",Пятница
+#EXTINF:-1  group-title="Крым"   tvg-name="Пятница",Пятница
 http://tv.ttk.mx:9015
-#EXTINF:-1 group-title="Крым",Звезда
+#EXTINF:-1  group-title="Крым" ,Звезда
 http://tv.ttk.mx:9016
-#EXTINF:-1 tvg-name="Мир" group-title="Крым",Мир
+#EXTINF:-1  group-title="Крым"   tvg-name="Мир",Мир
 http://tv.ttk.mx:9017
-#EXTINF:-1 group-title="Крым",ТНТ
+#EXTINF:-1  group-title="Крым" ,ТНТ
 http://tv.ttk.mx:9018
-#EXTINF:-1 group-title="Крым",Муз-ТВ
+#EXTINF:-1  group-title="Крым" ,Муз-ТВ
 http://tv.ttk.mx:9019
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png" group-title="Крым",Крым 24
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png" ,Крым 24
 http://tv.ttk.mx:9024
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png" group-title="Крым",Крым 1
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png" ,Крым 1
 http://tv.ttk.mx:9132
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png" group-title="Крым",Евпатория 24
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png" ,Евпатория 24
 http://tv.ttk.mx:9177
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/555.png" group-title="Крым",555 Алушта
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/555.png" ,555 Алушта
 http://tv.ttk.mx:9148
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/23.png" group-title="Крым",Миллет
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/23.png" ,Миллет
 http://tv.ttk.mx:9021
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png" group-title="Крым",Симферополь 24
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png" ,Симферополь 24
 http://tv.ttk.mx:9180
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png" group-title="Крым",Легендарный 24
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png" ,Легендарный 24
 http://tv.ttk.mx:9179
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png" group-title="Крым",ТВ Черноморское
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png" ,ТВ Черноморское
 http://tv.ttk.mx:9175
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/48.png" group-title="Крым",Уникум
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/48.png" ,Уникум
 http://tv.ttk.mx:9026
-#EXTINF:-1 group-title="Крым",Мульт
+#EXTINF:-1  group-title="Крым" ,Мульт
 http://tv.ttk.mx:9054
-#EXTINF:-1 group-title="Крым",Детский мир
+#EXTINF:-1  group-title="Крым" ,Детский мир
 http://tv.ttk.mx:9063
-#EXTINF:-1 group-title="Крым",Ani
+#EXTINF:-1  group-title="Крым" ,Ani
 http://tv.ttk.mx:9049
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/50.png" group-title="Крым",Мульт и музыка
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/50.png" ,Мульт и музыка
 http://tv.ttk.mx:9045
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png" group-title="Крым",Viasat DaVinci
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png" ,Viasat DaVinci
 http://tv.ttk.mx:9188
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/супергерои100х100-1.png" group-title="Крым",Супергерои
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/супергерои100х100-1.png" ,Супергерои
 http://tv.ttk.mx:9194
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/42.png" group-title="Крым",Мосфильм. Золотая коллекция
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/42.png" ,Мосфильм. Золотая коллекция
 http://tv.ttk.mx:9169
-#EXTINF:-1 group-title="Крым",Комедия
+#EXTINF:-1  group-title="Крым" ,Комедия
 http://tv.ttk.mx:9050
-#EXTINF:-1 group-title="Крым",Русский детектив
+#EXTINF:-1  group-title="Крым" ,Русский детектив
 http://tv.ttk.mx:9051
-#EXTINF:-1 group-title="Крым",Кино ТВ
+#EXTINF:-1  group-title="Крым" ,Кино ТВ
 http://tv.ttk.mx:9046
-#EXTINF:-1 group-title="Крым",Кинопоказ
+#EXTINF:-1  group-title="Крым" ,Кинопоказ
 http://tv.ttk.mx:9150
-#EXTINF:-1 group-title="Крым",Русский иллюзион
+#EXTINF:-1  group-title="Крым" ,Русский иллюзион
 http://tv.ttk.mx:9027
-#EXTINF:-1 group-title="Крым",Иллюзион+
+#EXTINF:-1  group-title="Крым" ,Иллюзион+
 http://tv.ttk.mx:9028
-#EXTINF:-1 group-title="Крым",Еврокино
+#EXTINF:-1  group-title="Крым" ,Еврокино
 http://tv.ttk.mx:9030
-#EXTINF:-1 group-title="Крым",Русский бестселлер
+#EXTINF:-1  group-title="Крым" ,Русский бестселлер
 http://tv.ttk.mx:9043
-#EXTINF:-1 group-title="Крым",Русский роман
+#EXTINF:-1  group-title="Крым" ,Русский роман
 http://tv.ttk.mx:9042
-#EXTINF:-1 group-title="Крым",Настоящее страшное телевидение
+#EXTINF:-1  group-title="Крым" ,Настоящее страшное телевидение
 http://tv.ttk.mx:9057
-#EXTINF:-1 group-title="Крым",TV XXI
+#EXTINF:-1  group-title="Крым" ,TV XXI
 http://tv.ttk.mx:9067
-#EXTINF:-1 group-title="Крым",Cinema
+#EXTINF:-1  group-title="Крым" ,Cinema
 http://tv.ttk.mx:9053
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/35.png" group-title="Крым",Победа
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/35.png" ,Победа
 http://tv.ttk.mx:9149
-#EXTINF:-1 group-title="Крым",Киносемья
+#EXTINF:-1  group-title="Крым" ,Киносемья
 http://tv.ttk.mx:9161
-#EXTINF:-1 group-title="Крым",Кинопремьера
+#EXTINF:-1  group-title="Крым" ,Кинопремьера
 http://tv.ttk.mx:9162
-#EXTINF:-1 group-title="Крым",Кинохит
+#EXTINF:-1  group-title="Крым" ,Кинохит
 http://tv.ttk.mx:9163
-#EXTINF:-1 group-title="Крым",Киносвидание
+#EXTINF:-1  group-title="Крым" ,Киносвидание
 http://tv.ttk.mx:9164
-#EXTINF:-1 group-title="Крым",Мужское кино
+#EXTINF:-1  group-title="Крым" ,Мужское кино
 http://tv.ttk.mx:9165
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/киноужас100х100-2-1.png" group-title="Крым",Киноужас
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/киноужас100х100-2-1.png" ,Киноужас
 http://tv.ttk.mx:9193
-#EXTINF:-1 group-title="Крым",Киномикс
+#EXTINF:-1  group-title="Крым" ,Киномикс
 http://tv.ttk.mx:9199
-#EXTINF:-1 group-title="Крым",А1
+#EXTINF:-1  group-title="Крым" ,А1
 http://tv.ttk.mx:9155
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png" group-title="Крым",А2
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png" ,А2
 http://tv.ttk.mx:9156
-#EXTINF:-1 group-title="Крым",TV1000
+#EXTINF:-1  group-title="Крым" ,TV1000
 http://tv.ttk.mx:9181
-#EXTINF:-1 group-title="Крым",TV1000 Action
+#EXTINF:-1  group-title="Крым" ,TV1000 Action
 http://tv.ttk.mx:9182
-#EXTINF:-1 group-title="Крым",TV1000 Русское Кино
+#EXTINF:-1  group-title="Крым" ,TV1000 Русское Кино
 http://tv.ttk.mx:9183
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png" group-title="Крым",НТВ-хит
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png" ,НТВ-хит
 http://tv.ttk.mx:9173
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png" group-title="Крым",Театр
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png" ,Театр
 http://tv.ttk.mx:9061
-#EXTINF:-1 group-title="Крым",RU.TV
+#EXTINF:-1  group-title="Крым" ,RU.TV
 http://tv.ttk.mx:9089
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79.png" group-title="Крым",ТНТ-Музыка
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79.png" ,ТНТ-Музыка
 http://tv.ttk.mx:9023
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png" group-title="Крым",О!2
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png" ,О!2
 http://tv.ttk.mx:9059
-#EXTINF:-1 group-title="Крым",Шансон
+#EXTINF:-1  group-title="Крым" ,Шансон
 http://tv.ttk.mx:9062
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/80.png" group-title="Крым",Восток ТВ
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/80.png" ,Восток ТВ
 http://tv.ttk.mx:9064
-#EXTINF:-1 group-title="Крым",Viasat Nature
+#EXTINF:-1  group-title="Крым" ,Viasat Nature
 http://tv.ttk.mx:9186
-#EXTINF:-1 group-title="Крым",Viasat History
+#EXTINF:-1  group-title="Крым" ,Viasat History
 http://tv.ttk.mx:9185
-#EXTINF:-1 group-title="Крым",Viasat Explorer
+#EXTINF:-1  group-title="Крым" ,Viasat Explorer
 http://tv.ttk.mx:9184
-#EXTINF:-1 group-title="Крым",Охота и рыбалка
+#EXTINF:-1  group-title="Крым" ,Охота и рыбалка
 http://tv.ttk.mx:9034
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/58.png" group-title="Крым",Зоо Парк
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/58.png" ,Зоо Парк
 http://tv.ttk.mx:9029
-#EXTINF:-1 group-title="Крым",Домашние животные
+#EXTINF:-1  group-title="Крым" ,Домашние животные
 http://tv.ttk.mx:9035
-#EXTINF:-1 group-title="Крым",Авто 24
+#EXTINF:-1  group-title="Крым" ,Авто 24
 http://tv.ttk.mx:9031
-#EXTINF:-1 group-title="Крым",Драйв
+#EXTINF:-1  group-title="Крым" ,Драйв
 http://tv.ttk.mx:9039
-#EXTINF:-1 group-title="Крым",Ретро
+#EXTINF:-1  group-title="Крым" ,Ретро
 http://tv.ttk.mx:9032
-#EXTINF:-1 group-title="Крым",Психология 21
+#EXTINF:-1  group-title="Крым" ,Психология 21
 http://tv.ttk.mx:9033
-#EXTINF:-1 group-title="Крым",Здоровое ТВ
+#EXTINF:-1  group-title="Крым" ,Здоровое ТВ
 http://tv.ttk.mx:9036
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/57.png" group-title="Крым",Доктор
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/57.png" ,Доктор
 http://tv.ttk.mx:9058
-#EXTINF:-1 group-title="Крым",Вопросы и ответы
+#EXTINF:-1  group-title="Крым" ,Вопросы и ответы
 http://tv.ttk.mx:9038
-#EXTINF:-1 group-title="Крым",Наука 2.0
+#EXTINF:-1  group-title="Крым" ,Наука 2.0
 http://tv.ttk.mx:9041
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-24-29-964.png" group-title="Крым",Звезда плюс
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-24-29-964.png" ,Звезда плюс
 http://tv.ttk.mx:9192
-#EXTINF:-1 group-title="Крым",История
+#EXTINF:-1  group-title="Крым" ,История
 http://tv.ttk.mx:9048
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png" group-title="Крым",Ратник
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png" ,Ратник
 http://tv.ttk.mx:9106
-#EXTINF:-1 group-title="Крым",Мама
+#EXTINF:-1  group-title="Крым" ,Мама
 http://tv.ttk.mx:9055
-#EXTINF:-1 group-title="Крым",Техно 24
+#EXTINF:-1  group-title="Крым" ,Техно 24
 http://tv.ttk.mx:9056
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/59.png" group-title="Крым",Тайны галактики
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/59.png" ,Тайны галактики
 http://tv.ttk.mx:9071
-#EXTINF:-1 group-title="Крым",Загородная жизнь
+#EXTINF:-1  group-title="Крым" ,Загородная жизнь
 http://tv.ttk.mx:9157
-#EXTINF:-1 group-title="Крым",Усадьба ТВ
+#EXTINF:-1  group-title="Крым" ,Усадьба ТВ
 http://tv.ttk.mx:9037
-#EXTINF:-1 group-title="Крым",Моя планета
+#EXTINF:-1  group-title="Крым" ,Моя планета
 http://tv.ttk.mx:9040
-#EXTINF:-1 group-title="Крым",Беларусь 24
+#EXTINF:-1  group-title="Крым" ,Беларусь 24
 http://tv.ttk.mx:9090
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/109.png" group-title="Крым",Белрос
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/109.png" ,Белрос
 http://tv.ttk.mx:9139
-#EXTINF:-1 group-title="Крым",Москва Доверие
+#EXTINF:-1  group-title="Крым" ,Москва Доверие
 http://tv.ttk.mx:9091
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/89.png" group-title="Крым",Большая Азия
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/89.png" ,Большая Азия
 http://tv.ttk.mx:9146
-#EXTINF:-1 group-title="Крым",Москва-24
+#EXTINF:-1  group-title="Крым" ,Москва-24
 http://tv.ttk.mx:9097
-#EXTINF:-1 group-title="Крым",ЛДПР-ТВ
+#EXTINF:-1  group-title="Крым" ,ЛДПР-ТВ
 http://tv.ttk.mx:9101
-#EXTINF:-1 group-title="Крым",ВМЕСТЕ.РФ
+#EXTINF:-1  group-title="Крым" ,ВМЕСТЕ.РФ
 http://tv.ttk.mx:9103
-#EXTINF:-1 group-title="Крым",Красная линия
+#EXTINF:-1  group-title="Крым" ,Красная линия
 http://tv.ttk.mx:9102
-#EXTINF:-1 group-title="Крым",Ностальгия
+#EXTINF:-1  group-title="Крым" ,Ностальгия
 http://tv.ttk.mx:9195
-#EXTINF:-1 group-title="Крым",Сарафан
+#EXTINF:-1  group-title="Крым" ,Сарафан
 http://tv.ttk.mx:9044
-#EXTINF:-1 group-title="Крым",Ю
+#EXTINF:-1  group-title="Крым" ,Ю
 http://tv.ttk.mx:9072
-#EXTINF:-1 group-title="Крым",СТС Love
+#EXTINF:-1  group-title="Крым" ,СТС Love
 http://tv.ttk.mx:9104
-#EXTINF:-1 group-title="Крым",ТНТ4
+#EXTINF:-1  group-title="Крым" ,ТНТ4
 http://tv.ttk.mx:9098
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/5-1.png" group-title="Крым",Суббота
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/5-1.png" ,Суббота
 http://tv.ttk.mx:9105
-#EXTINF:-1 group-title="Крым",Че
+#EXTINF:-1  group-title="Крым" ,Че
 http://tv.ttk.mx:9141
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/62.png" group-title="Крым",Точка отрыва
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/62.png" ,Точка отрыва
 http://tv.ttk.mx:9151
-#EXTINF:-1 group-title="Крым",Точка ТВ
+#EXTINF:-1  group-title="Крым" ,Точка ТВ
 http://tv.ttk.mx:9073
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="Крым",Подмосковье 360
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" ,Подмосковье 360
 http://tv.ttk.mx:9052
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/88.png" group-title="Крым",Мир24
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/88.png" ,Мир24
 http://tv.ttk.mx:9025
-#EXTINF:-1 group-title="Крым",РБК
+#EXTINF:-1  group-title="Крым" ,РБК
 http://tv.ttk.mx:9096
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/108.png" group-title="Крым",Канал 8
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/108.png" ,Канал 8
 http://tv.ttk.mx:9134
-#EXTINF:-1 group-title="Крым",Russia Today
+#EXTINF:-1  group-title="Крым" ,Russia Today
 http://tv.ttk.mx:9130
-#EXTINF:-1 group-title="Крым",7 ТВ
+#EXTINF:-1  group-title="Крым" ,7 ТВ
 http://tv.ttk.mx:9172
-#EXTINF:-1 group-title="Крым",Открытый мир
+#EXTINF:-1  group-title="Крым" ,Открытый мир
 http://tv.ttk.mx:9191
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/kalei.png" group-title="Крым",Калейдоскоп
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/kalei.png" ,Калейдоскоп
 http://tv.ttk.mx:9076
-#EXTINF:-1 group-title="Крым",Боец
+#EXTINF:-1  group-title="Крым" ,Боец
 http://tv.ttk.mx:9107
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png" group-title="Крым",ММА
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png" ,ММА
 http://tv.ttk.mx:9196
-#EXTINF:-1 group-title="Крым",Футбол
+#EXTINF:-1  group-title="Крым" ,Футбол
 http://tv.ttk.mx:9065
-#EXTINF:-1 group-title="Крым",Матч ИГРА
+#EXTINF:-1  group-title="Крым" ,Матч ИГРА
 http://tv.ttk.mx:9152
-#EXTINF:-1 group-title="Крым",Матч АРЕНА
+#EXTINF:-1  group-title="Крым" ,Матч АРЕНА
 http://tv.ttk.mx:9153
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png" group-title="Крым",Матч СТРАНА
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png" ,Матч СТРАНА
 http://tv.ttk.mx:9154
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="Крым",Матч футбол1 SD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" ,Матч футбол1 SD
 http://tv.ttk.mx:9108
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="Крым",Матч футбол2 SD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" ,Матч футбол2 SD
 http://tv.ttk.mx:9111
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="Крым",Матч футбол3 SD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" ,Матч футбол3 SD
 http://tv.ttk.mx:9112
-#EXTINF:-1 group-title="Крым",Viasat Sport
+#EXTINF:-1  group-title="Крым" ,Viasat Sport
 http://tv.ttk.mx:9187
-#EXTINF:-1 group-title="Крым",Первый HD
+#EXTINF:-1  group-title="Крым" ,Первый HD
 http://tv.ttk.mx:9093
-#EXTINF:-1 group-title="Крым",Россия-1 HD
+#EXTINF:-1  group-title="Крым" ,Россия-1 HD
 http://tv.ttk.mx:9075
-#EXTINF:-1 group-title="Крым",Матч ТВ HD
+#EXTINF:-1  group-title="Крым" ,Матч ТВ HD
 http://tv.ttk.mx:9094
-#EXTINF:-1 group-title="Крым",НТВ HD
+#EXTINF:-1  group-title="Крым" ,НТВ HD
 http://tv.ttk.mx:9127
-#EXTINF:-1 group-title="Крым",ТНТ HD
+#EXTINF:-1  group-title="Крым" ,ТНТ HD
 http://tv.ttk.mx:9128
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="Крым",360 HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" ,360 HD
 http://tv.ttk.mx:9088
-#EXTINF:-1 group-title="Крым",Русский экстрим HD
+#EXTINF:-1  group-title="Крым" ,Русский экстрим HD
 http://tv.ttk.mx:9095
-#EXTINF:-1 group-title="Крым",Мульт HD
+#EXTINF:-1  group-title="Крым" ,Мульт HD
 http://tv.ttk.mx:9086
-#EXTINF:-1 group-title="Крым",Кино ТВ HD
+#EXTINF:-1  group-title="Крым" ,Кино ТВ HD
 http://tv.ttk.mx:9113
-#EXTINF:-1 group-title="Крым",Русский роман HD
+#EXTINF:-1  group-title="Крым" ,Русский роман HD
 http://tv.ttk.mx:9085
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/90.png" group-title="Крым",Живая природа HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/90.png" ,Живая природа HD
 http://tv.ttk.mx:9066
-#EXTINF:-1 group-title="Крым",Планета HD
+#EXTINF:-1  group-title="Крым" ,Планета HD
 http://tv.ttk.mx:9087
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/101.png" group-title="Крым",РТ ДОК HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/101.png" ,РТ ДОК HD
 http://tv.ttk.mx:9100
-#EXTINF:-1 group-title="Крым",МИР HD
+#EXTINF:-1  group-title="Крым" ,МИР HD
 http://tv.ttk.mx:9140
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="Крым",Матч футбол1 HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" ,Матч футбол1 HD
 http://tv.ttk.mx:9114
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="Крым",Матч футбол2 HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" ,Матч футбол2 HD
 http://tv.ttk.mx:9115
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="Крым",Матч футбол3 HD
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" ,Матч футбол3 HD
 http://tv.ttk.mx:9116
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png" group-title="Крым",Матч Премьер
+#EXTINF:-1  group-title="Крым"  tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png" ,Матч Премьер
 http://tv.ttk.mx:10000
-
 #EXTINF:-1  group-title="Армения" ,ПЕРВЫЙ MIR
 http://91.205.196.7:8000/play/a03c
 #EXTINF:-1  group-title="Армения"  tvg-id="ntv-mir" ,НТВ МИР
@@ -6529,30 +6449,6 @@ http://217.113.25.19:6333/play/a03u/index.m3u8
 http://217.113.25.19:6333/play/a02g/index.m3u8
 #EXTINF:-1  group-title="Армения" ,44_Տունտունիկ
 http://217.113.25.19:6333/play/a001/index.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus1" ,Беларусь 1 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS1.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus1" ,Беларусь 1 HD 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS1HD.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus2" ,Беларусь 2 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS2.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus2" ,Беларусь 2 HD
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS2HD.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus3" ,Беларусь 3 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS3.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus3" ,Беларусь 3 HD
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS3HD.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus5" ,Беларусь 5 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS5.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus5" ,Беларусь 5 HD 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS5HD.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus24" ,Беларусь 24 
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS24.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="belarus24" ,Беларусь 24 HD
-http://dmitry-tv.ddns.net/hls/blrus/CH_BELARUS24HD.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="pervy-info-by" ,Первый информационный
-http://dmitry-tv.ddns.net/hls/blrus/CH_1INFORMATSYONNY.m3u8
-#EXTINF:-1  group-title="Беларусь"  tvg-id="pervy-info-by" ,Первый информационный HD 
-http://dmitry-tv.ddns.net/hls/blrus/CH_1INFORMATSYONNYHD.m3u8
 #EXTINF:-1  group-title="Беларусь"  tvg-id="stv-by" ,СТВ HD
 http://dmitry-tv.ddns.net/hls/blrus/CH_CTBHD720.m3u8
 #EXTINF:-1  group-title="Беларусь"  tvg-id="pervy-pl9" ,Первый канал (+9)
@@ -6809,6 +6705,352 @@ http://176.113.48.221:8986/42
 http://176.113.48.221:8986/63
 #EXTINF:-1  group-title="Интер"  tvg-id="extreme-sports" ,Extreme Sports
 http://176.113.48.221:8986/27
+#EXTINF:-1  group-title="Крыша"  tvg-id="pervy" ,ПЕРВЫЙ КАНАЛ
+http://line.krishkaz.com:80/peterwanke/5F92DC/38225
+#EXTINF:-1  group-title="Крыша"  tvg-id="pervy" ,ПЕРВЫЙ КАНАЛ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/73244
+#EXTINF:-1  group-title="Крыша"  tvg-id="rossia1" ,РОССИЯ 1
+http://line.krishkaz.com:80/peterwanke/5F92DC/38226
+#EXTINF:-1  group-title="Крыша"  tvg-id="rossia1" ,РОССИЯ 1 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478580
+#EXTINF:-1  group-title="Крыша" ,РОССИЯ РТР
+http://line.krishkaz.com:80/peterwanke/5F92DC/38196
+#EXTINF:-1  group-title="Крыша"  tvg-id="rossia-24" ,РОССИЯ 24
+http://line.krishkaz.com:80/peterwanke/5F92DC/98665
+#EXTINF:-1  group-title="Крыша"  tvg-id="kultura" ,РОССИЯ К
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478581
+#EXTINF:-1  group-title="Крыша"  tvg-id="5kanal-ru" ,5 КАНАЛ
+http://line.krishkaz.com:80/peterwanke/5F92DC/569663
+#EXTINF:-1  group-title="Крыша"  tvg-id="tvcentr" ,ТВЦ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295388
+#EXTINF:-1  group-title="Крыша"  tvg-id="tvcentr" ,ТВЦ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478592
+#EXTINF:-1  group-title="Крыша"  tvg-id="mir" ,МИР HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478589
+#EXTINF:-1  group-title="Крыша"  tvg-id="mir-24" ,МИР 24 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478590
+#EXTINF:-1  group-title="Крыша"  tvg-id="otr" ,ОТР HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478596
+#EXTINF:-1  group-title="Крыша"  tvg-id="rentv" ,РЕН ТВ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/61665
+#EXTINF:-1  group-title="Крыша"  tvg-id="tnt" ,ТНТ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38222
+#EXTINF:-1  group-title="Крыша"  tvg-id="tnt4" ,ТНТ4
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478582
+#EXTINF:-1  group-title="Крыша"  tvg-id="tv3-ru" ,ТВ3
+http://line.krishkaz.com:80/peterwanke/5F92DC/38221
+#EXTINF:-1  group-title="Крыша"  tvg-id="sts-love" ,СТС LOVE
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478586
+#EXTINF:-1  group-title="Крыша"  tvg-id="sts-int" ,СТС INTERNATIONAL
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478587
+#EXTINF:-1  group-title="Крыша"  tvg-id="perec-int" ,ПЕРЕЦ INTERNATIONAL
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478584
+#EXTINF:-1  group-title="Крыша"  tvg-id="che" ,ЧЕ!
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478583
+#EXTINF:-1  group-title="Крыша"  tvg-id="piatnica" ,ПЯТНИЦА! HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478591
+#EXTINF:-1  group-title="Крыша"  tvg-id="yu" ,Ю
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478499
+#EXTINF:-1  group-title="Крыша"  tvg-id="moskva-24" ,МОСКВА 24
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478593
+#EXTINF:-1  group-title="Крыша"  tvg-id="360-podmoskovie" ,360.RU HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478594
+#EXTINF:-1  group-title="Крыша"  tvg-id="stv-by" ,СТВ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/735409
+#EXTINF:-1  group-title="Крыша"  tvg-id="ege-tv" ,ЕГЭ ТВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478622
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-tv" ,МАТЧ! HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38223
+#EXTINF:-1  group-title="Крыша"  tvg-id="jimjam" ,JIM JAM
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478508
+#EXTINF:-1  group-title="Крыша"  tvg-id="vremia" ,ВРЕМЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295393
+#EXTINF:-1  group-title="Крыша"  tvg-id="curiosity-stream" ,Curiosity Stream HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478588
+#EXTINF:-1  group-title="Крыша"  tvg-id="8kanal-ru" ,8 КАНАЛ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478595
+#EXTINF:-1  group-title="Крыша"  tvg-id="hd-life" ,Точка.РФ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478599
+#EXTINF:-1  group-title="Крыша"  tvg-id="id-xtra-ru" ,ID XTRA HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478600
+#EXTINF:-1  group-title="Крыша"  tvg-id="viasat-explore" ,VIASAT EXPLORE
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478601
+#EXTINF:-1  group-title="Крыша"  tvg-id="eureka-hd" ,Первый Космический HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478602
+#EXTINF:-1  group-title="Крыша"  tvg-id="travel-adventure" ,TRAVEL+ ADVENTURE
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478603
+#EXTINF:-1  group-title="Крыша"  tvg-id="prikluchenia-hd" ,ПРИКЛЮЧЕНИЯ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478604
+#EXTINF:-1  group-title="Крыша"  tvg-id="teleputeshestvia" ,ТЕЛЕПУТЕШЕСТВИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478605
+#EXTINF:-1  group-title="Крыша"  tvg-id="eda-hd" ,ЕДА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478606
+#EXTINF:-1  group-title="Крыша"  tvg-id="kuxnia-tv" ,Кухня HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478607
+#EXTINF:-1  group-title="Крыша"  tvg-id="zhivi" ,Живи!
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478609
+#EXTINF:-1  group-title="Крыша"  tvg-id="kto-est-kto" ,КТО ЕСТЬ КТО
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478610
+#EXTINF:-1  group-title="Крыша"  tvg-id="voprosy-i-otvety" ,ВОПРОСЫ И ОТВЕТЫ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478611
+#EXTINF:-1  group-title="Крыша"  tvg-id="oruzhie"  tvg-logo="http://s1.hostingkartinok.com/uploads/images/2022/03/1d97b0e8800ae1e840fae7b3fa1c3be1.png" ,ОРУЖИЕ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478612
+#EXTINF:-1  group-title="Крыша"  tvg-id="da-vinci" ,DA VINCI
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478613
+#EXTINF:-1  group-title="Крыша"  tvg-id="doktor" ,Доктор
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478614
+#EXTINF:-1  group-title="Крыша"  tvg-id="nano-hd" ,NANO HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478615
+#EXTINF:-1  group-title="Крыша"  tvg-id="mama" ,МАМА
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478616
+#EXTINF:-1  group-title="Крыша" ,ТБВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478617
+#EXTINF:-1  group-title="Крыша"  tvg-id="english-class" ,English Class HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478618
+#EXTINF:-1  group-title="Крыша"  tvg-id="soyuz" ,СОЮЗ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478619
+#EXTINF:-1  group-title="Крыша"  tvg-id="usadba" ,УСАДЬБА
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478620
+#EXTINF:-1  group-title="Крыша"  tvg-id="retro-tv" ,РЕТРО
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478621
+#EXTINF:-1  group-title="Крыша"  tvg-id="drive" ,ДРАЙВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478623
+#EXTINF:-1  group-title="Крыша"  tvg-id="tochka-tv" ,Точка ТВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478624
+#EXTINF:-1  group-title="Крыша"  tvg-id="tvmchannel" ,TVM CHANNEL
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478626
+#EXTINF:-1  group-title="Крыша"  tvg-id="360-podmoskovie" ,360.RU
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478627
+#EXTINF:-1  group-title="Крыша"  tvg-id="rt-news" ,RT ENGLISH
+http://line.krishkaz.com:80/peterwanke/5F92DC/38203
+#EXTINF:-1  group-title="Крыша"  tvg-id="rbk" ,РБК HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295389
+#EXTINF:-1  group-title="Крыша"  tvg-id="euronews" ,ЕВРОНОВОСТИ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478558
+#EXTINF:-1  group-title="Крыша"  tvg-id="nhk-world" ,NHK WORLD HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478562
+#EXTINF:-1  group-title="Крыша"  tvg-id="belarus24" ,БЕЛАРУСЬ 24
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478563
+#EXTINF:-1  group-title="Крыша"  tvg-id="rtvi" ,RTVI
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478564
+#EXTINF:-1  group-title="Крыша"  tvg-id="uspex" ,УСПЕХ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478565
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-arena" ,МАТЧ! АРЕНА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38193
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-premier" ,MАТЧ! ПРЕМЬЕР HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/468168
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-igra" ,МАТЧ! ИГРА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478570
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-nash-sport" ,МАТЧ! СТРАНА
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478571
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-boets" ,МАТЧ! БОЕЦ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478578
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-premier" ,МАТЧ! ПРЕМЬЕР HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478572
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-football1" ,МАТЧ! ФУТБОЛ 1 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38191
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-football2" ,МАТЧ! ФУТБОЛ 2 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38190
+#EXTINF:-1  group-title="Крыша"  tvg-id="match-football3" ,МАТЧ! ФУТБОЛ 3 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38189
+#EXTINF:-1  group-title="Крыша"  tvg-id="eurosport1" ,EUROSPORT 1 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38187
+#EXTINF:-1  group-title="Крыша"  tvg-id="eurosport2" ,EUROSPORT 2 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38186
+#EXTINF:-1  group-title="Крыша"  tvg-id="viasat-sport" ,VIASAT SPORT HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478573
+#EXTINF:-1  group-title="Крыша"  tvg-id="extreme-sports-ru" ,EXTREME SPORTS
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478574
+#EXTINF:-1  group-title="Крыша"  tvg-id="avto-plus" ,AВТО ПЛЮС HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478577
+#EXTINF:-1  group-title="Крыша"  tvg-id="tlc" ,TLC HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38170
+#EXTINF:-1  group-title="Крыша"  tvg-id="fashion-tv" ,FASHION TV HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478503
+#EXTINF:-1  group-title="Крыша"  tvg-id="foxlife" ,FOX LIFE HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38174
+#EXTINF:-1  group-title="Крыша"  tvg-id="fox" ,FOX HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38175
+#EXTINF:-1  group-title="Крыша"  tvg-id="kvn-tv" ,КВН ТВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/38195
+#EXTINF:-1  group-title="Крыша"  tvg-id="kxl" ,KHL
+http://line.krishkaz.com:80/peterwanke/5F92DC/98669
+#EXTINF:-1  group-title="Крыша"  tvg-id="home-4k" ,Home HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98678
+#EXTINF:-1  group-title="Крыша"  tvg-id="box-tv" ,БОКС TB
+http://line.krishkaz.com:80/peterwanke/5F92DC/295395
+#EXTINF:-1  group-title="Крыша"  tvg-id="sarafan" ,САРАФАН
+http://line.krishkaz.com:80/peterwanke/5F92DC/295396
+#EXTINF:-1  group-title="Крыша"  tvg-id="telekafe" ,ТЕЛЕКАФЕ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478501
+#EXTINF:-1  group-title="Крыша"  tvg-id="world-fashion-channel" ,World Fashion Channel HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478502
+#EXTINF:-1  group-title="Крыша"  tvg-id="zdorovoe-tv" ,ЗДОРОВОЕ ТВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295410
+#EXTINF:-1  group-title="Крыша"  tvg-id="nickelodeon-ru" ,NICKELODEON HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38171
+#EXTINF:-1  group-title="Крыша"  tvg-id="ginger-hd" ,КАПИТАН ФАНТАСТИКА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478516
+#EXTINF:-1  group-title="Крыша"  tvg-id="detsky-mir" ,Детский Мир
+http://line.krishkaz.com:80/peterwanke/5F92DC/98674
+#EXTINF:-1  group-title="Крыша"  tvg-id="solnce" ,СОЛНЦЕ
+http://line.krishkaz.com:80/peterwanke/5F92DC/787678
+#EXTINF:-1  group-title="Крыша"  tvg-id="karusel" ,КАРУСЕЛЬ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478505
+#EXTINF:-1  group-title="Крыша"  tvg-id="tiji" ,TIJI
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478506
+#EXTINF:-1  group-title="Крыша"  tvg-id="gulli-girl" ,Gulli Girl
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478507
+#EXTINF:-1  group-title="Крыша"  tvg-id="cartoon-network" ,CARTOON NETWORK
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478509
+#EXTINF:-1  group-title="Крыша"  tvg-id="detsky" ,Детский HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478510
+#EXTINF:-1  group-title="Крыша"  tvg-id="2na2" ,2X2
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478511
+#EXTINF:-1  group-title="Крыша"  tvg-id="multimania" ,МУЛЬТИЛАНДИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478512
+#EXTINF:-1  group-title="Крыша"  tvg-id="mult" ,МУЛЬТ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478513
+#EXTINF:-1  group-title="Крыша"  tvg-id="radost-moya" ,РАДОСТЬ МОЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478514
+#EXTINF:-1  group-title="Крыша"  tvg-id="boomerang" ,Cartoonito
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478515
+#EXTINF:-1  group-title="Крыша"  tvg-id="kino-tv" ,КИНО ТВ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478525
+#EXTINF:-1  group-title="Крыша"  tvg-id="sony-turbo" ,.black
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478542
+#EXTINF:-1  group-title="Крыша"  tvg-id="sony-scifi" ,.sci-fi
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478541
+#EXTINF:-1  group-title="Крыша"  tvg-id="sony-tv" ,.red HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478540
+#EXTINF:-1  group-title="Крыша"  tvg-id="indiyskoe-kino" ,ИНДИЙСКОЕ КИНО
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478539
+#EXTINF:-1  group-title="Крыша"  tvg-id="nst" ,НСТ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478537
+#EXTINF:-1  group-title="Крыша"  tvg-id="tvxxi" ,ТВ 21
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478536
+#EXTINF:-1  group-title="Крыша"  tvg-id="illuzion-plus" ,ИЛЛЮЗИОН+ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478535
+#EXTINF:-1  group-title="Крыша"  tvg-id="evrokino" ,ЕВРОКИНО HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478534
+#EXTINF:-1  group-title="Крыша"  tvg-id="nashehd" ,НАШЕ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478533
+#EXTINF:-1  group-title="Крыша"  tvg-id="ostrosiuzhetnoe-hd" ,ОСТРОСЮЖЕТНОЕ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478531
+#EXTINF:-1  group-title="Крыша"  tvg-id="komedijnoe-hd" ,КОМЕДИЙНОЕ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478530
+#EXTINF:-1  group-title="Крыша"  tvg-id="russkaya-komedia" ,КОМЕДИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478526
+#EXTINF:-1  group-title="Крыша"  tvg-id="amedia1" ,AMEDIA 1 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38208
+#EXTINF:-1  group-title="Крыша"  tvg-id="amedia2" ,AMEDIA 2
+http://line.krishkaz.com:80/peterwanke/5F92DC/38207
+#EXTINF:-1  group-title="Крыша"  tvg-id="amedia-hit" ,AMEDIA HIT HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38206
+#EXTINF:-1  group-title="Крыша"  tvg-id="amedia-premium" ,AMEDIA PREMIUM HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38205
+#EXTINF:-1  group-title="Крыша"  tvg-id="tv1000" ,TV 1000 HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38200
+#EXTINF:-1  group-title="Крыша"  tvg-id="tv1000-action" ,TV1000 Action HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98682
+#EXTINF:-1  group-title="Крыша"  tvg-id="tv1000-russkoe-kino" ,TV1000 РУССКОЕ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98681
+#EXTINF:-1  group-title="Крыша"  tvg-id="tv1000-russkoe-kino" ,TV1000 РУССКОЕ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478518
+#EXTINF:-1  group-title="Крыша"  tvg-id="pobeda" ,ПОБЕДА
+http://line.krishkaz.com:80/peterwanke/5F92DC/38199
+#EXTINF:-1  group-title="Крыша"  tvg-id="russky-ekstrim" ,Русский Экстрим HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98660
+#EXTINF:-1  group-title="Крыша"  tvg-id="russky-roman" ,РУССКИЙ РОМАН HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98661
+#EXTINF:-1  group-title="Крыша"  tvg-id="russky-illuzion" ,РУССКИЙ ИЛЛЮЗИОН HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98662
+#EXTINF:-1  group-title="Крыша"  tvg-id="russky-detektiv" ,РУССКИЙ ДЕТЕКТИВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/98663
+#EXTINF:-1  group-title="Крыша"  tvg-id="russky-bestseller" ,РУССКИЙ БЕСТСЕЛЛЕР
+http://line.krishkaz.com:80/peterwanke/5F92DC/98664
+#EXTINF:-1  group-title="Крыша"  tvg-id="arsenaltv" ,АРСЕНАЛ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98667
+#EXTINF:-1  group-title="Крыша"  tvg-id="evrokino" ,EВРОКИНО
+http://line.krishkaz.com:80/peterwanke/5F92DC/98671
+#EXTINF:-1  group-title="Крыша"  tvg-id="domkino-premium" ,ДОМ КИНО ПРЕМИУМ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/98672
+#EXTINF:-1  group-title="Крыша"  tvg-id="domkino" ,ДОМ КИНО
+http://line.krishkaz.com:80/peterwanke/5F92DC/98673
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinoseria" ,КИНОСЕРИЯ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38209
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinoseria" ,КИНОСЕРИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/38217
+#EXTINF:-1  group-title="Крыша"  tvg-id="nashe-novoe-kino" ,НАШЕ НОВОЕ КИНО
+http://line.krishkaz.com:80/peterwanke/5F92DC/98666
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinoxit" ,КИНОХИТ
+http://line.krishkaz.com:80/peterwanke/5F92DC/98670
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinomiks" ,КИНОМИКС
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478520
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinosvidanie" ,КИНОСВИДАНИЕ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478521
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinokomedia" ,КИНОКОМЕДИЯ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478522
+#EXTINF:-1  group-title="Крыша"  tvg-id="muzhskoe-kino" ,МУЖСКОЕ КИНО HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478523
+#EXTINF:-1  group-title="Крыша"  tvg-id="kinosemiya" ,КИНОСЕМЬЯ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478524
+#EXTINF:-1  group-title="Крыша"  tvg-id="la-minor" ,Live Музыка
+http://line.krishkaz.com:80/peterwanke/5F92DC/38204
+#EXTINF:-1  group-title="Крыша"  tvg-id="muzyka-pervogo" ,МУЗЫКА ПЕРВОГО
+http://line.krishkaz.com:80/peterwanke/5F92DC/98668
+#EXTINF:-1  group-title="Крыша"  tvg-id="mezzo" ,MEZZO
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478549
+#EXTINF:-1  group-title="Крыша"  tvg-id="1hd" ,1HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478551
+#EXTINF:-1  group-title="Крыша"  tvg-id="shanson-tv" ,ШАНСОН ТВ
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478555
+#EXTINF:-1  group-title="Крыша"  tvg-id="bridge-tv-dance" ,Bridge Hits
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478556
+#EXTINF:-1  group-title="Крыша"  tvg-id="nat-geo-wild" ,NAT GEO WILD HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38176
+#EXTINF:-1  group-title="Крыша"  tvg-id="moya-planeta" ,МОЯ ПЛАНЕТА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478568
+#EXTINF:-1  group-title="Крыша"  tvg-id="viasat-history" ,VIASAT HISTORY
+http://line.krishkaz.com:80/peterwanke/5F92DC/38173
+#EXTINF:-1  group-title="Крыша"  tvg-id="viasat-nature" ,VIASAT NATURE HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38179
+#EXTINF:-1  group-title="Крыша"  tvg-id="animal-planet-eu" ,ANIMAL PLANET HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/38177
+#EXTINF:-1  group-title="Крыша"  tvg-id="travel-channel" ,Travel Channel HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295394
+#EXTINF:-1  group-title="Крыша"  tvg-id="history-ru" ,HISTORY HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295407
+#EXTINF:-1  group-title="Крыша"  tvg-id="zhivaya-priroda" ,Живая Природа HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295391
+#EXTINF:-1  group-title="Крыша"  tvg-id="zhivaya-planeta" ,ЖИВАЯ ПЛАНЕТА
+http://line.krishkaz.com:80/peterwanke/5F92DC/295392
+#EXTINF:-1  group-title="Крыша"  tvg-id="sovsek" ,TOP Secret
+http://line.krishkaz.com:80/peterwanke/5F92DC/295397
+#EXTINF:-1  group-title="Крыша"  tvg-id="oxota-i-rybalka" ,ОХОТА И РЫБАЛКА
+http://line.krishkaz.com:80/peterwanke/5F92DC/295399
+#EXTINF:-1  group-title="Крыша"  tvg-id="oxotnik-i-rybolov-hd" ,ОХОТНИК И РЫБОЛОВ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295400
+#EXTINF:-1  group-title="Крыша"  tvg-id="dikaya-rybalka-hd" ,Дикая рыбалка HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295402
+#EXTINF:-1  group-title="Крыша"  tvg-id="ocean-tv" ,OCEAN HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295403
+#EXTINF:-1  group-title="Крыша"  tvg-id="nostalgia" ,НОСТАЛЬГИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295404
+#EXTINF:-1  group-title="Крыша"  tvg-id="nauka-20" ,НАУКА 2.0
+http://line.krishkaz.com:80/peterwanke/5F92DC/295405
+#EXTINF:-1  group-title="Крыша"  tvg-id="istoria" ,ИСТОРИЯ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295406
+#EXTINF:-1  group-title="Крыша"  tvg-id="glazami-turista" ,ГЛАЗАМИ ТУРИСТА HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/295408
+#EXTINF:-1  group-title="Крыша"  tvg-id="365-dnej" ,365 ДНЕЙ
+http://line.krishkaz.com:80/peterwanke/5F92DC/295409
+#EXTINF:-1  group-title="Крыша"  tvg-id="v-mire-zhivotnyx-hd" ,В МИРЕ ЖИВОТНЫХ HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478566
+#EXTINF:-1  group-title="Крыша"  tvg-id="domashnie-zhivotnye" ,Домашние Животные
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478567
+#EXTINF:-1  group-title="Крыша"  tvg-id="8kanal-by" ,ВосьМой HD
+http://line.krishkaz.com:80/peterwanke/5F92DC/735391
 #EXTINF:-1  group-title="Тестовые"  tvg-id="kinohit"  tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png"   tvg-name="ANTENNA Кинохит",ЧЕБУР ТВ - Кинохит
 https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
 #EXTINF:-1  group-title="Тестовые"  tvg-id="fantastika"  tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fantastika/picon.png"   tvg-name="ANTENNA Фантастика",ЧЕБУР ТВ - Фантастика
@@ -7121,4 +7363,788 @@ https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
 https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
 #EXTINF:-1  group-title="Тестовые"  tvg-id="kadr-mir"  tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png"   tvg-name="КАДР Мир",ЧЕБУР ТВ - Мир
 https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="bcu-premiere" ,BCU PREMIERE
+http://cdn.iptvcinema.ru/bcu_premiere_1/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,BCU PREMİERE ULTRA
+http://cdn.iptvcinema.ru/bcu_premiere_ultra/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="bcu-kids-plus" ,BCU KİDS+
+http://cdn.iptvcinema.ru/bcu_kidsplus/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="bcu-little" ,BCU LİTTLE
+http://cdn.iptvcinema.ru/bcu_little/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="bcu-multserial" ,BCU Мультсериал
+http://cdn.iptvcinema.ru/bcu_multserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-voronin" ,MM Воронины HD
+http://cdn.iptvcinema.ru/minimax_voronini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-zatmenie" ,MM Затмение HD
+http://cdn.iptvcinema.ru/minimax_zatmenie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-otkrytiya" ,MM Открытия HD
+http://cdn.iptvcinema.ru/minimax_otkrutie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Эксперимент HD
+http://cdn.iptvcinema.ru/minimax_experiment_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-western" ,MM Вестерн HD
+http://cdn.iptvcinema.ru/minimax_western/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-makromir" ,MM Макромир HD
+http://cdn.iptvcinema.ru/minimax_makromir_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-boevik" ,MM Боевик HD
+http://cdn.iptvcinema.ru/minimax_boevik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-newfilm1" ,MM NewFilm 1 HD
+http://cdn.iptvcinema.ru/minimax_newfilm1/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-newfilm2" ,MM NewFilm 2 HD
+http://cdn.iptvcinema.ru/minimax_newfilm2/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-newfilm3" ,MM Newfilm 3 HD
+http://cdn.iptvcinema.ru/minimax_newfilm3/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-megamir" ,MM Мегамир HD
+http://cdn.iptvcinema.ru/minimax_megamir_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-ufo" ,MM UFO HD
+http://cdn.iptvcinema.ru/minimax_ufo_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM 1941-1945 USSR HD
+http://cdn.iptvcinema.ru/minimax_ussr_1941_1945_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM КОМЕДИЯ USSR HD
+http://cdn.iptvcinema.ru/minimax_ussr_comediya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Драма СССР
+http://cdn.iptvcinema.ru/minimax_ussr_dramma_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-boevikclassic" ,MM Боевик Classic HD
+http://cdn.iptvcinema.ru/minimax_boevik_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-agatakristi" ,MM Агата Кристи HD
+http://cdn.iptvcinema.ru/minimax_agata_kristi_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-graindhaus" ,MM Грайндхаус HD
+http://cdn.iptvcinema.ru/minimax_gerindhauz_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-katastrofa" ,MM Катастрофа HD
+http://cdn.iptvcinema.ru/minimax_catastrophe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-stivenking" ,MM Стивен Кинг HD
+http://cdn.iptvcinema.ru/minimax_stiven_king_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Классическая комедия HD
+http://cdn.iptvcinema.ru/minimax_comedyclassic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-semejny2" ,MM Семейный 2 HD
+http://cdn.iptvcinema.ru/minimax_semeiniy_2_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-komedia" ,MM Комедия HD
+http://cdn.iptvcinema.ru/minimax_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-kriminal" ,MM Криминал HD
+http://cdn.iptvcinema.ru/minimax_criminal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Крутые 90е HD
+http://cdn.iptvcinema.ru/minimax_krutye_90e_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-kungfu" ,MM Кунг-фу HD
+http://cdn.iptvcinema.ru/minimax_kung_fu_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-mifologia" ,MM Мифология HD
+http://cdn.iptvcinema.ru/minimax_mifologija_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-nuar" ,MM Нуар HD
+http://cdn.iptvcinema.ru/minimax_nuar_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-sitkom20" ,MM Ситком 2.0 HD
+http://cdn.iptvcinema.ru/minimax_sitkom_2_0_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-pogruzhenie" ,MM Погружение HD
+http://cdn.iptvcinema.ru/minimax_pogrujenie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-prikluchenia" ,MM Приключения HD
+http://cdn.iptvcinema.ru/minimax_priklucheniya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-policejskisrubl" ,MM Полицейский с рублёвки HD
+http://cdn.iptvcinema.ru/minimax_police_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-roskino" ,MM Роскино HD
+http://cdn.iptvcinema.ru/minimax_roskino_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-svaty" ,MM Сваты HD
+http://cdn.iptvcinema.ru/minimax_svati/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-sitkom" ,MM Ситком HD
+http://cdn.iptvcinema.ru/minimax_sitcom/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-fantastika" ,MM Фантастика HD
+http://cdn.iptvcinema.ru/minimax_fantastic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-sport" ,MM Спорт HD
+http://cdn.iptvcinema.ru/minimax_sport_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-kiberpank" ,MM Киберпанк HD
+http://cdn.iptvcinema.ru/minimax_kiberpunk_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-cinematograf" ,MM Синематограф HD
+http://cdn.iptvcinema.ru/minimax_sinematograph_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-flip" ,MM Flip UHD
+http://cdn.iptvcinema.ru/minimax_flip_uhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Мировой Хит HD
+http://cdn.iptvcinema.ru/minimax_world_hits_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-uzhastik" ,MM Ужастик HD
+http://cdn.iptvcinema.ru/minimax_uzhastik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Приключения СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_prikluchenija_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-uzhasy" ,MM Ужасы HD
+http://cdn.iptvcinema.ru/minimax_uzhasi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="minimax-kinofestival" ,MM Кинофестиваль HD
+http://cdn.iptvcinema.ru/minimax_kinifestival_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Детектив СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_detektiv_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-oldschool" ,MM OldSchool HD
+http://cdn.iptvcinema.ru/minimax_oldschool_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Классические ужасы HD
+http://cdn.iptvcinema.ru/minimax_uzhasy_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Семейный HD
+http://cdn.iptvcinema.ru/minimax_semeiniy_1_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-supergeroi" ,MM Супергерои HD
+http://cdn.iptvcinema.ru/minimax_supergeroi_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="mm-honey" ,MM Honey HD
+http://cdn.iptvcinema.ru/minimax_honey_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM СКАЗКИ СССР
+http://cdn.iptvcinema.ru/minimax_ussr_skazki_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MM Мультфильм СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_mult_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Magic
+http://cdn.iptvcinema.ru/ms_magic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Prisons
+http://cdn.iptvcinema.ru/ms_prisons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Crime
+http://cdn.iptvcinema.ru/ms_crime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Animated
+http://cdn.iptvcinema.ru/ms_animated/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Toons
+http://cdn.iptvcinema.ru/ms_toons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,MS Young Blood
+http://cdn.iptvcinema.ru/ms_youngblood/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-miniseries" ,Cineman Miniseries
+http://cdn.iptvcinema.ru/lb0/cineman_miniseries/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-skorpom" ,Cineman Скорая помощь
+http://cdn.iptvcinema.ru/lb0/cineman_skoraya_pomosh/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-pes" ,Cineman Пёс
+http://cdn.iptvcinema.ru/lb0/cineman_pes_lihach/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-musw" ,Cineman Ментовские войны
+http://cdn.iptvcinema.ru/lb0/cineman_mentovskie_vojny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-svaty" ,Cineman Сваты
+http://cdn.iptvcinema.ru/lb0/cineman_svaty/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-vhs" ,Cineman VHS
+http://cdn.iptvcinema.ru/lb0/cineman_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-comedy" ,Cineman Комедия
+http://cdn.iptvcinema.ru/lb0/cineman_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-uzhasy" ,Cineman Ужасы
+http://cdn.iptvcinema.ru/lb0/cineman_uzhasy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-marvel" ,Cineman Marvel
+http://cdn.iptvcinema.ru/lb0/cineman_marvel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-katastrofy" ,Cineman Катастрофы
+http://cdn.iptvcinema.ru/lb0/cineman_katastrofy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-thriller" ,Cineman Thriller
+http://cdn.iptvcinema.ru/lb0/cineman_thriller/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-lesnik" ,Cineman Лесник
+http://cdn.iptvcinema.ru/lb0/cineman_lesnik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-rukino" ,Cineman РуКино
+http://cdn.iptvcinema.ru/lb0/cineman_rukino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-top" ,Cineman Top
+http://cdn.iptvcinema.ru/lb0/cineman_top/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-premium" ,CineMan Premium
+http://cdn.iptvcinema.ru/lb0/cineman_premium/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman" ,Cineman
+http://cdn.iptvcinema.ru/lb0/cineman/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="cineman-simps" ,Cineman Симпсоны
+http://cdn.iptvcinema.ru/lb0/cineman_simpsons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Cineman cartoon big
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_big/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Cineman cartoon shot
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_short/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Cineman Cartoons 90
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_90/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-bbc" ,Liberty ВВС
+http://cdn.iptvcinema.ru/liberty_bbc_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-semejny" ,Liberty Семейный
+http://cdn.iptvcinema.ru/liberty_semejny_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-dc" ,Liberty Dc
+http://cdn.iptvcinema.ru/liberty_dc_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Короткометражка
+http://cdn.iptvcinema.ru/liberty_korotkometrazhki_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-melodramy" ,Liberty Мелодрамы
+http://cdn.iptvcinema.ru/liberty_melodramy_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-boeviki" ,Liberty Боевики
+http://cdn.iptvcinema.ru/liberty_boeviki_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-avanpost" ,Liberty Аванпост
+http://cdn.iptvcinema.ru/liberty_avanpost_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-svaty" ,Liberty Сваты
+http://cdn.iptvcinema.ru/liberty_svaty_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-komedii" ,Liberty Комедии
+http://cdn.iptvcinema.ru/liberty_komedii_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-serialy" ,Liberty Сериалы
+http://cdn.iptvcinema.ru/liberty_serialy_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-zanaves" ,Liberty Занавес
+http://cdn.iptvcinema.ru/liberty_zanaves_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-show" ,Liberty Шоу
+http://cdn.iptvcinema.ru/liberty_show_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-plan360" ,Liberty Планета360
+http://cdn.iptvcinema.ru/liberty_planeta360_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-marvel" ,Liberty Marvel
+http://cdn.iptvcinema.ru/liberty_marvel_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-kriminal" ,Liberty Криминал
+http://cdn.iptvcinema.ru/liberty_kriminal_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-dreamworks" ,Liberty Dreamworks
+http://cdn.iptvcinema.ru/liberty_dream_works_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Фантастика
+http://cdn.iptvcinema.ru/liberty_fantastika_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Нетфликс
+http://cdn.iptvcinema.ru/liberty_netflix_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty 20 век
+http://cdn.iptvcinema.ru/liberty_xx_vek_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-legenda" ,Liberty Легенда
+http://cdn.iptvcinema.ru/liberty_legenda_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-soyuz" ,Liberty Союз
+http://cdn.iptvcinema.ru/liberty_soyuz_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-nauka" ,Liberty Наука
+http://cdn.iptvcinema.ru/liberty_nauka_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-turkfilm" ,Liberty ТуркФильм
+http://cdn.iptvcinema.ru/liberty_turk_film_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-avtogir" ,Liberty Автогир
+http://cdn.iptvcinema.ru/liberty_avto_gir_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Rusfilm
+http://cdn.iptvcinema.ru/liberty_rusfilm_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-india" ,Liberty Индия
+http://cdn.iptvcinema.ru/liberty_india_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-simpsons" ,Liberty Симпсоны
+http://cdn.iptvcinema.ru/liberty_simpsons_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Llberty Мульт
+http://cdn.iptvcinema.ru/liberty_mult_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-kub" ,Liberty Куб
+http://cdn.iptvcinema.ru/liberty_kub_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-plankton" ,Liberty Планктон
+http://cdn.iptvcinema.ru/liberty_plankton_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Южный парк
+http://cdn.iptvcinema.ru/liberty_yuzhny_park_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Anime
+http://cdn.iptvcinema.ru/liberty_anime_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Маша и Медведь
+http://cdn.iptvcinema.ru/liberty_mim_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Liberty Baby
+http://cdn.iptvcinema.ru/liberty_bebimult_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-disney" ,Liberty Disney
+http://cdn.iptvcinema.ru/liberty_disney_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="liberty-pixar" ,Liberty Pixar
+http://cdn.iptvcinema.ru/liberty_piksar_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Счастливы вместе
+http://cdn.iptvcinema.ru/ditv_schastlivi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Игра престолов
+http://cdn.iptvcinema.ru/ditv_gameofthrones/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Классика Индийского кино
+http://cdn.iptvcinema.ru/ditv_classicindia/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Патриот
+http://cdn.iptvcinema.ru/ditv_patriot/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Пятницкий
+http://cdn.iptvcinema.ru/ditv_pyatnicki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Зачарованные
+http://cdn.iptvcinema.ru/ditv_zacharovannie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Воронины
+http://cdn.iptvcinema.ru/ditv_voronini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV VHS
+http://cdn.iptvcinema.ru/ditv_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Комедии 90
+http://cdn.iptvcinema.ru/ditv_comedy90/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Комедии СССР
+http://cdn.iptvcinema.ru/ditv_comedyussr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Маски шоу
+http://cdn.iptvcinema.ru/ditv_maskishow/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Кулинария
+http://cdn.iptvcinema.ru/ditv_kulinaria/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Удивительные странствия Геракла
+http://cdn.iptvcinema.ru/ditv_udivitelnie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Детективы
+http://cdn.iptvcinema.ru/ditv_detective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Комедии
+http://cdn.iptvcinema.ru/ditv_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Фантастика
+http://cdn.iptvcinema.ru/ditv_fantastica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Альянс вольных переводчиков
+http://cdn.iptvcinema.ru/ditv_alyans/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Джеки Чан
+http://cdn.iptvcinema.ru/ditv_jekychan/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Папины дочки
+http://cdn.iptvcinema.ru/ditv_papinidochki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Осторожно модерн
+http://cdn.iptvcinema.ru/ditv_ostorozhnomodern/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Индиана Джонс
+http://cdn.iptvcinema.ru/ditv_indianajones/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Детективные сериалы
+http://cdn.iptvcinema.ru/ditv_detectiveserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Dıtv НТВ СЕРИАЛЫ
+http://cdn.iptvcinema.ru/ditv_ntvseriali/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Очень странные дела
+http://cdn.iptvcinema.ru/ditv_ochenstranniesila/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Стивен Кинг
+http://cdn.iptvcinema.ru/ditv_stevenking/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Ивановы-Ивановы
+http://cdn.iptvcinema.ru/ditv_ivanovi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Гости из прошлого
+http://cdn.iptvcinema.ru/ditv_gostiizproshlovo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Домашний арест
+http://cdn.iptvcinema.ru/ditv_domashniarest/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Невский
+http://cdn.iptvcinema.ru/ditv_nevskiy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Киножурнал фитиль
+http://cdn.iptvcinema.ru/ditv_kinozhurnal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Бим
+http://cdn.iptvcinema.ru/ditv_bim/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Ходячие мертвецы
+http://cdn.iptvcinema.ru/ditv_mertveci/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Первый отдел
+http://cdn.iptvcinema.ru/ditv_perviyotdel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Братаны
+http://cdn.iptvcinema.ru/ditv_bratani/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Жуки
+http://cdn.iptvcinema.ru/ditv_serialzhuki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Учитель в законе
+http://cdn.iptvcinema.ru/ditv_uchitel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Шварцнегер
+http://cdn.iptvcinema.ru/ditv_arnold/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Зло
+http://cdn.iptvcinema.ru/ditv_zlo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Юмористические телешоу
+http://cdn.iptvcinema.ru/ditv_humor/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Новогодний кинозал
+http://cdn.iptvcinema.ru/ditv_novogodni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DiTV Каламбур
+http://cdn.iptvcinema.ru/ditv_kalambur/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Крик
+http://cdn.iptvcinema.ru/ditv_krik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Ужасы
+http://cdn.iptvcinema.ru/ditv_uzhas/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Меч
+http://cdn.iptvcinema.ru/ditv_mech/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Боевики
+http://cdn.iptvcinema.ru/ditv_boeviki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Пёс
+http://cdn.iptvcinema.ru/ditv_pes/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Куба
+http://cdn.iptvcinema.ru/ditv_kuba/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV комедийные сериалы
+http://cdn.iptvcinema.ru/ditv_comedyserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Фильмы
+http://cdn.iptvcinema.ru/ditv_film/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Глухарь
+http://cdn.iptvcinema.ru/ditv_glukhar/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Лихач
+http://cdn.iptvcinema.ru/ditv_likhach/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Про Вампиров
+http://cdn.iptvcinema.ru/ditv_provampirov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Про акул
+http://cdn.iptvcinema.ru/ditv_proakul/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Карпов
+http://cdn.iptvcinema.ru/ditv_karpov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Гарри Поттер
+http://cdn.iptvcinema.ru/ditv_harrypotter/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Ужасы 80
+http://cdn.iptvcinema.ru/ditv_filmiuzhasov80/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Американский комедии 80-90
+http://cdn.iptvcinema.ru/ditv_americancomedy8090/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Союзмультфильм
+http://cdn.iptvcinema.ru/ditv_soyuzmultfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Дисней
+http://cdn.iptvcinema.ru/ditv_waltdisney/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Мультсборник
+http://cdn.iptvcinema.ru/ditv_sbornikmultfilmov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Мультмалыш
+http://cdn.iptvcinema.ru/ditv_multfilmimalishey/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,DITV Детский канал
+http://cdn.iptvcinema.ru/ditv_detskiykino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-scream-fhd" ,Sky High Scream
+http://cdn.iptvcinema.ru/lb0/skyhigh_scream_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-fear-vhs-fhd" ,Sky High Fear VHS
+http://cdn.iptvcinema.ru/lb0/skyhigh_fear_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-redroom-fhd" ,Sky High Redroom
+http://cdn.iptvcinema.ru/lb0/skyhigh_redroom_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-undead-fhd" ,Sky High Undead
+http://cdn.iptvcinema.ru/lb0/skyhigh_undead_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Dust
+http://cdn.iptvcinema.ru/lb0/skyhigh_dust_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Break
+http://cdn.iptvcinema.ru/lb0/skyhigh_brick_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-strike-vhs-fhd" ,Sky High Strike VHS
+http://cdn.iptvcinema.ru/lb0/skyhigh_strike_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-firezone-fhd" ,Sky High FireZone
+http://cdn.iptvcinema.ru/lb0/skyhigh_firezone_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-gunrush-fhd" ,Sky High GunRush
+http://cdn.iptvcinema.ru/lb0/skyhigh_gunrush_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Quant
+http://cdn.iptvcinema.ru/lb0/skyhigh_quant_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-drama-4k-hdr" ,Sky High Drama 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_drama_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Tanos
+http://cdn.iptvcinema.ru/lb0/skyhigh_tanos_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Bat
+http://cdn.iptvcinema.ru/lb0/skyhigh_bat_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Nature hdr
+http://cdn.iptvcinema.ru/lb0/skyhigh_nature_hdr_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Neon
+http://cdn.iptvcinema.ru/lb0/skyhigh_neon_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-future-fhd" ,Sky High Future
+http://cdn.iptvcinema.ru/lb0/skyhigh_future_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Civil
+http://cdn.iptvcinema.ru/lb0/skyhigh_civil_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="skyhigh-doc" ,Sky High Doc
+http://cdn.iptvcinema.ru/lb0/skyhigh_doc_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="skyhigh-brain" ,Sky High Brain
+http://cdn.iptvcinema.ru/lb0/skyhigh_brain_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-nature-fhd" ,Sky High Nature
+http://cdn.iptvcinema.ru/lb0/skyhigh_nature_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-archive-fhd" ,Sky High Archive
+http://cdn.iptvcinema.ru/lb0/skyhigh_archive_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Trace
+http://cdn.iptvcinema.ru/lb0/skyhigh_trace_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Beyonds
+http://cdn.iptvcinema.ru/lb0/skyhigh_beyonds_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Nord
+http://cdn.iptvcinema.ru/lb0/skyhigh_nord_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Votum
+http://cdn.iptvcinema.ru/lb0/skyhigh_votum_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Case
+http://cdn.iptvcinema.ru/lb0/skyhigh_case_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-mono-fhd" ,Sky High Mono
+http://cdn.iptvcinema.ru/lb0/skyhigh_mono_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Zippy
+http://cdn.iptvcinema.ru/lb0/skyhigh_zippy_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Heart
+http://cdn.iptvcinema.ru/lb0/skyhigh_heart_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-joke-fhd" ,Sky High Joke
+http://cdn.iptvcinema.ru/lb0/skyhigh_joke_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Medy
+http://cdn.iptvcinema.ru/lb0/skyhigh_medy_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-romix-fhd" ,Sky High Romix
+http://cdn.iptvcinema.ru/lb0/skyhigh_romix_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-horror-4k-hdr" ,Sky High Horror 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_horror_4k_hdr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-space-4k-hdr" ,Sky High space 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_space_4k_hdr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-woonder-fhd" ,Sky High Woonder
+http://cdn.iptvcinema.ru/lb0/skyhigh_woonder_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-dragon-fhd" ,Sky High Dragon
+http://cdn.iptvcinema.ru/lb0/skyhigh_dragon_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Wizz
+http://cdn.iptvcinema.ru/lb0/skyhigh_wizz_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Ring
+http://cdn.iptvcinema.ru/lb0/skyhigh_ring_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Red
+http://cdn.iptvcinema.ru/lb0/skyhigh_red_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-teen-fhd" ,Sky High Teen
+http://cdn.iptvcinema.ru/lb0/skyhigh_teen_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-boom-fhd" ,Sky High Boom
+http://cdn.iptvcinema.ru/lb0/skyhigh_boom_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Nick
+http://cdn.iptvcinema.ru/lb0/skyhigh_nick_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Sky High Toon
+http://cdn.iptvcinema.ru/lb0/skyhigh_toon_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-jetix-hdr" ,Sky High Jetix
+http://cdn.iptvcinema.ru/lb0/skyhigh_jetix_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-bunny-hd" ,Sky High Bunny
+http://cdn.iptvcinema.ru/lb0/skyhigh_bunny_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="sky-high-junior-fhd" ,Sky High Junior
+http://cdn.iptvcinema.ru/lb0/skyhigh_junior_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Легендарное
+http://cdn.iptvcinema.ru/kbc_legendary/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Кошмарное
+http://cdn.iptvcinema.ru/kbc_koshmarnoe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Видак
+http://cdn.iptvcinema.ru/kbc_vidak/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Драматик
+http://cdn.iptvcinema.ru/kbc_dramatic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС 100500
+http://cdn.iptvcinema.ru/kbc_100500/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Элитные комедии
+http://cdn.iptvcinema.ru/kbc_elitecomedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Русская комедия
+http://cdn.iptvcinema.ru/kbc_russiancomedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС ВОВ
+http://cdn.iptvcinema.ru/kbc_bob/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Страна СССР
+http://cdn.iptvcinema.ru/kbc_stranaussr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Шпионское
+http://cdn.iptvcinema.ru/kbc_shpionskoe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Комиксы
+http://cdn.iptvcinema.ru/kbc_comics/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС History
+http://cdn.iptvcinema.ru/kbc_history/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Гай Риччи и Торантино
+http://cdn.iptvcinema.ru/kbc_gay/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Фантастика
+http://cdn.iptvcinema.ru/kbc_fantastic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Новый фильм
+http://cdn.iptvcinema.ru/kbc_newfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Гоблин
+http://cdn.iptvcinema.ru/kbc_goblin/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Вестерн
+http://cdn.iptvcinema.ru/kbc_western/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС War
+http://cdn.iptvcinema.ru/kbc_war/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Музкино
+http://cdn.iptvcinema.ru/kbc_muskino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Животные
+http://cdn.iptvcinema.ru/kbc_animals/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Спортмикс
+http://cdn.iptvcinema.ru/kbc_sportmix/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Anlme
+http://cdn.iptvcinema.ru/kbc_anime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КBC Семейная Анимация
+http://cdn.iptvcinema.ru/kbc_familyanimation/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Сказочный
+http://cdn.iptvcinema.ru/kbc_skazochni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,КВС Союзмультзал
+http://cdn.iptvcinema.ru/kbc_soyuzmultzal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-action" ,Oasis action
+http://cdn.iptvcinema.ru/lb0/oasis_action_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Alien+predator
+http://cdn.iptvcinema.ru/lb0/oasis_alien_predator_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Best of Dc
+http://cdn.iptvcinema.ru/lb0/oasis_best_of_dc_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Best of Marvel
+http://cdn.iptvcinema.ru/lb0/oasis_best_of_marvel_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-biography" ,Oasis Biography
+http://cdn.iptvcinema.ru/lb0/oasis_biography_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Celentano
+http://cdn.iptvcinema.ru/lb0/oasis_celentano_brando_connery_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-comedy" ,Oasis Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-detective" ,Oasis Detective
+http://cdn.iptvcinema.ru/lb0/oasis_detective_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-drama" ,Oasis Drama
+http://cdn.iptvcinema.ru/lb0/oasis_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-family" ,Oasis Family
+http://cdn.iptvcinema.ru/lb0/oasis_family_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-horror" ,Oasis Horror
+http://cdn.iptvcinema.ru/lb0/oasis_horror_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Horror Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_horror_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-inenglish" ,Oasis In English
+http://cdn.iptvcinema.ru/lb0/oasis_in_english_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-mafia" ,Oasis Mafia
+http://cdn.iptvcinema.ru/lb0/oasis_mafia_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Melodrama
+http://cdn.iptvcinema.ru/lb0/oasis_melodrama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-rusdrama" ,Oasis Rus Драма
+http://cdn.iptvcinema.ru/lb0/oasis_rus_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis РусКомедии
+http://cdn.iptvcinema.ru/lb0/oasis_rus_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Horrors 1970-1995
+http://cdn.iptvcinema.ru/lb0/oasis_horrors_1970_1995_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Руссериалы
+http://cdn.iptvcinema.ru/lb0/oasis_rus_serialy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis РусСериал Драма
+http://cdn.iptvcinema.ru/lb0/oasis_rus_serialy_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Soviet Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_soviet_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis UFOs and Aliens
+http://cdn.iptvcinema.ru/lb0/oasis_ufos_and_aliens_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Великобританские сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_uk_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-doctorkto" ,Oasis Доктор кто
+http://cdn.iptvcinema.ru/lb0/oasis_doctor_who_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-serkanbolat" ,Oasis Serkan Bolat
+http://cdn.iptvcinema.ru/lb0/oasis_serkan_bolat_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-koreanseries" ,Oasis Корейские Сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_korean_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Кухня и Элеон
+http://cdn.iptvcinema.ru/lb0/oasis_kukhnya_eleon_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-latinamerica" ,Oasis Латиноамериканские сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_latin_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis СашаТаня
+http://cdn.iptvcinema.ru/lb0/oasis_sasha_tanya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-fitness" ,Oasis Фитнес
+http://cdn.iptvcinema.ru/lb0/oasis_fitnes_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-learnspanish" ,Oasis Учим Испанский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_ispanskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-learnenglish" ,Oasis Учим Английский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_angliyskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Учим Китайский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_kitayskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Рыбалка
+http://cdn.iptvcinema.ru/lb0/oasis_rybalka_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-ourplanet" ,Oasis Наша планета
+http://cdn.iptvcinema.ru/lb0/oasis_nasha_planeta_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Про животных
+http://cdn.iptvcinema.ru/lb0/oasis_pro_zhivotnyh_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-druz" ,Oasis Друзья Друзя
+http://cdn.iptvcinema.ru/lb0/oasis_druzya_druzya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-survivetogether" ,Oasis Выжить вместе
+http://cdn.iptvcinema.ru/lb0/oasis_vyzhit_vmeste_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-chechnya" ,Oasis Чечня и Афган
+http://cdn.iptvcinema.ru/lb0/oasis_chechnya_afghan_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-fantastika" ,Oasis Фантастика
+http://cdn.iptvcinema.ru/lb0/oasis_fantasy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-smallville" ,Oasis Тайны смолвиля
+http://cdn.iptvcinema.ru/lb0/oasis_smallville_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasls Американский сериал
+http://cdn.iptvcinema.ru/lb0/oasis_usa_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Супергерои.Сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_super_hero_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-survival" ,Oasis Выживание
+http://cdn.iptvcinema.ru/lb0/oasis_vyzhivanie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Cartoons
+http://cdn.iptvcinema.ru/lb0/oasis_cartoons_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-disneyclassic" ,Oasis Disney Classic
+http://cdn.iptvcinema.ru/lb0/oasis_disney_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Мультсериалы
+http://cdn.iptvcinema.ru/lb0/oasis_disney_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Dororo + Demon Slayer HD
+http://cdn.iptvcinema.ru/lb0/oasis_dororo_demon_slayer_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis РусМульт
+http://cdn.iptvcinema.ru/lb0/oasis_rus_mult_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-losyash" ,Oasis Лосяш
+http://cdn.iptvcinema.ru/lb0/oasis_losyash_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-miyadzaki" ,Oasis Миядзаки
+http://cdn.iptvcinema.ru/lb0/oasis_miyazaki_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-squidward" ,Oasis Сквидвард
+http://cdn.iptvcinema.ru/lb0/oasis_squidward_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Oasis Том и Джерри
+http://cdn.iptvcinema.ru/lb0/oasis_tom_and_jerry_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-blocks" ,Oasis Blocks
+http://cdn.iptvcinema.ru/lb0/oasis_blocks_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="oasis-cherepashki" ,Oasis Черепашки Нинзя
+http://cdn.iptvcinema.ru/lb0/oasis_ninja_turtles_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Боевик
+http://cdn.iptvcinema.ru/lb0/gm_boevik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Кунг-фу
+http://cdn.iptvcinema.ru/lb0/gm_kungfu/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Комедия
+http://cdn.iptvcinema.ru/lb0/gm_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Катастрофа
+http://cdn.iptvcinema.ru/lb0/gm_catastrophe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Романтика
+http://cdn.iptvcinema.ru/lb0/gm_romantica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Флора и Фауна
+http://cdn.iptvcinema.ru/lb0/gm_faunaflora/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Советский дубляж
+http://cdn.iptvcinema.ru/lb0/gm_sovietdub/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Советское кино
+http://cdn.iptvcinema.ru/lb0/gm_sovietkino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Советский Детектив
+http://cdn.iptvcinema.ru/lb0/gm_sovietdetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Российский Детектив
+http://cdn.iptvcinema.ru/lb0/gm_rosdetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Женский детектив
+http://cdn.iptvcinema.ru/lb0/gm_zhenskiydetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Мужской детектив
+http://cdn.iptvcinema.ru/lb0/gm_muzhskoydetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Шерлок Холмс
+http://cdn.iptvcinema.ru/lb0/gm_sherlock/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Агата Кристи
+http://cdn.iptvcinema.ru/lb0/gm_agatakristi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Супергерои
+http://cdn.iptvcinema.ru/lb0/gm_supergeroy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Спецагенты
+http://cdn.iptvcinema.ru/lb0/gm_specagent/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Гиганты
+http://cdn.iptvcinema.ru/lb0/gm_giganti/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb НЛО
+http://cdn.iptvcinema.ru/lb0/gm_nlo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Викинги
+http://cdn.iptvcinema.ru/lb0/gm_viking/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Мушкитеры
+http://cdn.iptvcinema.ru/lb0/gm_mushketyor/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Летопись
+http://cdn.iptvcinema.ru/lb0/gm_letopis/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Фэнтези
+http://cdn.iptvcinema.ru/lb0/gm_fantasy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Мистика
+http://cdn.iptvcinema.ru/lb0/gm_mystic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Биография
+http://cdn.iptvcinema.ru/lb0/gm_biography/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Ужасы
+http://cdn.iptvcinema.ru/lb0/gm_uzhasi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Фантастика
+http://cdn.iptvcinema.ru/lb0/gm_fantastica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Gb Мультфильм
+http://cdn.iptvcinema.ru/lb0/gm_multfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,GB Советский мультфильм
+http://cdn.iptvcinema.ru/lb0/gm_sovietmult/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,GB Аниме
+http://cdn.iptvcinema.ru/lb0/gm_anime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Простоквашино
+http://cdn.iptvcinema.ru/lb0/veneratv_prostokvashino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Щенячий патруль
+http://cdn.iptvcinema.ru/lb0/veneratv_shenyachiy_patrul/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Чип и Дейл
+http://cdn.iptvcinema.ru/lb0/veneratv_chip_i_deil/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Чудеса на виражах
+http://cdn.iptvcinema.ru/lb0/veneratv_chudesa_na_virazhah/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Фиксики
+http://cdn.iptvcinema.ru/lb0/veneratv_fiksiki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Утиные истории
+http://cdn.iptvcinema.ru/lb0/veneratv_utinye_istorii/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera 3 Кота
+http://cdn.iptvcinema.ru/lb0/veneratv_tri_kota/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Том и Джерри
+http://cdn.iptvcinema.ru/lb0/veneratv_tom_i_jerry_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Суперкрошки
+http://cdn.iptvcinema.ru/lb0/veneratv_superkroshki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Смурфики
+http://cdn.iptvcinema.ru/lb0/veneratv_smurfiki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Смешарики
+http://cdn.iptvcinema.ru/lb0/veneratv_smeshariki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Симпсоны
+http://cdn.iptvcinema.ru/lb0/veneratv_simpsony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera 101 Долматинец
+http://cdn.iptvcinema.ru/lb0/veneratv_101_dalmatinec/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Алладин
+http://cdn.iptvcinema.ru/lb0/veneratv_aladdin/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Барбоскины
+http://cdn.iptvcinema.ru/lb0/veneratv_barboskiny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Бивис и Батт
+http://cdn.iptvcinema.ru/lb0/veneratv_beavis_i_butt/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Эстрасенсы
+http://cdn.iptvcinema.ru/lb0/veneratv_ekstrasensy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Воскресное утро
+http://cdn.iptvcinema.ru/lb0/veneratv_voskresnoe_utro_90h/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Вспыш и чудо
+http://cdn.iptvcinema.ru/lb0/veneratv_vspysh_i_chudo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Вуди Вудпекер
+http://cdn.iptvcinema.ru/lb0/veneratv_vudi_vudpeker/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Гриффины
+http://cdn.iptvcinema.ru/lb0/veneratv_griffiny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Губка Боб
+http://cdn.iptvcinema.ru/lb0/veneratv_gubka_bob/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Свинка Пеппа
+http://cdn.iptvcinema.ru/lb0/veneratv_svinka_peppa/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Розовая пантера
+http://cdn.iptvcinema.ru/lb0/veneratv_rozovaya_pantera/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Рик и Морти
+http://cdn.iptvcinema.ru/lb0/veneratv_rik_i_morti/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Рапунцель
+http://cdn.iptvcinema.ru/lb0/veneratv_rapuncel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Пчёлка Майя
+http://cdn.iptvcinema.ru/lb0/veneratv_pchelka_mayya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Даша путешественница
+http://cdn.iptvcinema.ru/lb0/veneratv_dasha_puteshestvennica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Детский мир
+http://cdn.iptvcinema.ru/lb0/veneratv_detskiy_mir_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Енотки.Первые Слова
+http://cdn.iptvcinema.ru/lb0/veneratv_enotki_pervye_slova/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Еноты
+http://cdn.iptvcinema.ru/lb0/veneratv_enoty/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Мини
+http://cdn.iptvcinema.ru/lb0/veneratv_mini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Леди Баг
+http://cdn.iptvcinema.ru/lb0/veneratv_lady_bug/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Крепыш и его команда
+http://cdn.iptvcinema.ru/lb0/veneratv_krepysh_i_komanda/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Корги по имени Моко
+http://cdn.iptvcinema.ru/lb0/veneratv_korgi_po_imeni_moko/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Микки Маус
+http://cdn.iptvcinema.ru/lb0/veneratv_mikki_maus/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Маша и Медведь
+http://cdn.iptvcinema.ru/lb0/veneratv_masha_i_medved/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Мишки Гамми
+http://cdn.iptvcinema.ru/lb0/veneratv_mishki_gammi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Подводная Одиссея
+http://cdn.iptvcinema.ru/lb0/veneratv_podvodnaya_odisseya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Панда и Антилопа
+http://cdn.iptvcinema.ru/lb0/veneratv_panda_i_antilopa/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Очень страшные делишки
+http://cdn.iptvcinema.ru/lb0/veneratv_ochen_strannye_delishki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Охотники за привидениями
+http://cdn.iptvcinema.ru/lb0/veneratv_ohotniki_za_privideniyami/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Venera Ну погоди
+http://cdn.iptvcinema.ru/lb0/veneratv_nu_pogodi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Тимон и Пумба
+http://cdn.iptvcinema.ru/lb0/kernel_timonpumba/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Суперкрылья
+http://cdn.iptvcinema.ru/lb0/kernel_superwings/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Черный Плащ
+http://cdn.iptvcinema.ru/lb0/kernel_chyorniplash/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Гравити Фолз
+http://cdn.iptvcinema.ru/lb0/kernel_gravity/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Русалочка
+http://cdn.iptvcinema.ru/lb0/kernel_rusalochka/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Винни
+http://cdn.iptvcinema.ru/lb0/kernel_vinni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Бен10
+http://cdn.iptvcinema.ru/lb0/kernel_benten/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Черепашки Ниндзя
+http://cdn.iptvcinema.ru/lb0/kernel_ninja/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Царевны
+http://cdn.iptvcinema.ru/lb0/kernel_carevny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="kernel-speed" ,Kernel Скорость
+http://cdn.iptvcinema.ru/lb0/kernel_speed/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1"  tvg-id="kernel-robots" ,Kernel Роботы
+http://cdn.iptvcinema.ru/lb0/kernel_robots/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 1" ,Kernel Мой маленький пони
+http://cdn.iptvcinema.ru/lb0/kernel_mylittlepony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXT-X-ENDLIST
