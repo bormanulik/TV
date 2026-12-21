@@ -1,5 +1,5 @@
 #EXTM3U 
-#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 20.12.26
+#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 21.12.26
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 #EXTINF:-1  group-title="Эфирные"  tvg-id="pervy"  tvg-logo="https://krasnovosti.ru/online_tv/img/logo_channels/pervyi-kanal.jpg"   tvg-name="Первый канал", Первый канал
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
@@ -6755,6 +6755,50 @@ http://dmitry-tv.ddns.net/hls/smotrim/CH_360TV_NEWS.m3u8
 http://dmitry-tv.ddns.net/hls/smotrim/CH_360TV_NEWSHD.m3u8
 #EXTINF:-1  group-title="Беларусь"  tvg-id="belarus24" ,БЕЛАРУСЬ 24
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478563
+#EXTINF:-1 group-title="Таджикистан",Охота и рыбалка
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Авто 24
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Дом Кино
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Кинеко
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Киноман
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Киносемья
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Мосфильм. Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",TV1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",TV1000 Русское кино
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Navo
+http://185.121.1.163:8083/Navo/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",МузТВ
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",Safina
+http://185.121.1.163:8083/Safina/index.m3u8
+#EXTINF:-1 group-title="Таджикистан",ТНТ Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1  group-title="Тестовые"  tvg-id="kinohit"  tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png"   tvg-name="ANTENNA Кинохит",ЧЕБУР ТВ - Кинохит
 https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
 #EXTINF:-1  group-title="Тестовые"  tvg-id="fantastika"  tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fantastika/picon.png"   tvg-name="ANTENNA Фантастика",ЧЕБУР ТВ - Фантастика
@@ -7851,148 +7895,4 @@ http://cdn.iptvcinema.ru/lb0/kernel_speed/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5Y
 http://cdn.iptvcinema.ru/lb0/kernel_robots/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1  group-title="Тестовые 1" ,Kernel Мой маленький пони
 http://cdn.iptvcinema.ru/lb0/kernel_mylittlepony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA1PREMIUM.png" , |BH| ARENA 1 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/477
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport6.png" , |BH| ARENA SPORT 3
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/482
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport6.png" , |BH| ARENA SPORT 6
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/485
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/novasport.png" , |BH| NOVA SPORT ᴴᴰ
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/487
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/BULGARIA/MAX%20SPORT1.png" , |HR| MAX SPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/489
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/BULGARIA/MAX%20SPORT1.png" , |HR| MAX SPORT 1 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/490
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport1%20%281%29.png" , |HR| ARENA SPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/492
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport1%20%281%29.png" , |HR| ARENA SPORT 1 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/493
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport2.png" , |HR| ARENA SPORT 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/494
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport2.png" , |HR| ARENA SPORT 2 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/495
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport3.png" , |HR| ARENA SPORT 3
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/496
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport3.png" , |HR| ARENA SPORT 3 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/497
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport4.png" , |HR| ARENA SPORT 4
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/498
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport4.png" , |HR| ARENA SPORT 4  HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/499
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport5.png" , |HR| ARENA SPORT 5
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/500
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport5.png" , |HR| ARENA SPORT 5 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/501
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport6.png" , |HR| ARENA SPORT 6
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/502
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENASPORT7.png" , |HR| ARENA SPORT 7
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/503
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport8.png" , |HR| ARENA SPORT 8
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/504
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport9.png" , |HR| ARENA SPORT 9
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/505
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENASPORT10.png" , |HR| ARENA SPORT 10
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/506
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub1%20%281%29.png" , |HR| SPORT KLUB 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/509
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub1%20%281%29.png" , |HR| SPORT KLUB 1 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/510
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub2%20%281%29.png" , |HR| SPORT KLUB 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91210
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub2%20%281%29.png" , |HR| SPORT KLUB 2 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91211
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub3.png" , |HR| SPORT KLUB 3
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/513
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub3.png" , |HR| SPORT KLUB 3 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/514
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub4.png" , |HR| SPORT KLUB 4
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/515
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub5.png" , |HR| SPORT KLUB 5
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/516
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub6.png" , |HR| SPORT KLUB 6
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91202
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub7.png" , |HR| SPORT KLUB 7
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91203
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub8.png" , |HR| SPORT KLUB 8
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91204
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sportklub9.png" , |HR| SPORT KLUB 9
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91205
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://srkitv.com/LOGO/EXYU/Fullfull/skhd.png" , |HR| SPORT KLUB 10
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91206
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://srkitv.com/LOGO/EXYU/Fullfull/skhd.png" , |HR| SPORT KLUB 11
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91207
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://srkitv.com/LOGO/EXYU/Fullfull/skhd.png" , |HR| SPORT KLUB 12
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91208
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/novo2023/skgolf.png" , |HR| SK GOLF
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/517
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/novo2023/skfight.png" , |HR| SK FIGHT
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/558
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/GENERAL/hajduk.png" ,HAJDUK TV
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/518
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/zvezdatv.png" , ZVEZDA TV HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/250
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/eurosport1.png" , |SR| EURO SPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/520
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/eurosport2.png" , |SR| EURO SPORT 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/521
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA1PREMIUM.png" , |SR| ARENA 1 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/522
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA1PREMIUM.png" , |SR| ARENA 1 PREMIUM HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/523
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA2PREMIUM.png" , |SR| ARENA 2 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/524
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA2PREMIUM.png" , |SR| ARENA 2 PREMIUM HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/525
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA3PREMIUM.png" , |SR| ARENA 3 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/526
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENA3PREMIUM.png" , |SR| ARENA 3 PREMIUM HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/527
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://srkitv.com/LOGO/EXYU/GENERAL/arena4premium.png" , |SR| ARENA 4 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/84610
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/GENERAL/arena5premium.png" , |SR| ARENA 5 PREMIUM
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91209
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport1%20%281%29.png" , |SR| ARENA SPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/528
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport1%20%281%29.png" , |SR| ARENA SPORT 1 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/529
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport2.png" , |SR| ARENA SPORT 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/530
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport2.png" , |SR| ARENA SPORT 2 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/531
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport3.png" , |SR| ARENA SPORT 3
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/532
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport3.png" , |SR| ARENA SPORT 3 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/533
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport4.png" , |SR| ARENA SPORT 4
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/534
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport4.png" , |SR| ARENA SPORT 4 HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/535
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport5.png" , |SR| ARENA SPORT 5
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/536
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport8.png" , |SR| ARENA SPORT 8
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/540
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENAFIGHT.png" , |SR| ARENA FIGHT
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/541
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/arenasport1%20%281%29.png" , |SR| ARENA SPORT 1x2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/542
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/ARENAESPORT.png" , |SR| ARENA E SPORT
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/543
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/fightchannel.png" , |SR| FIGHT BOX
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/562
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sporttv1slovenija.png" , |SI| SPORT TV 1 ᴴᴰ
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/563
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/sporttv2slovenija.png" , |SI| SPORT TV 2 ᴴᴰ
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/564
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/arenasport1.png" , SL: ARENA SPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/568
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/arenasport2.png" , SL: ARENA SPORT 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/569
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/arenasport4.png" , SL: ARENA SPORT 4
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/571
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/eurosport1.png" , SL: EUROSPORT 1
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/566
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://logos.siptvs.com/EXYU/full/eurosport2.png" , SL: EUROSPORT 2
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/567
-#EXTINF:-1  group-title="Тестовые спорт EU"  tvg-logo="https://cordcutting.com/wp-content/uploads/2018/05/nba-tv-logo.png" , USA: NBA TV HD
-http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/604
 #EXT-X-ENDLIST
