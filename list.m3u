@@ -1197,6 +1197,36 @@ http://85.117.61.84/mirseriala/index.m3u8
 http://85.117.61.84/mosfilm/index.m3u8
 #EXTINF:-1  group-title="Кино и сериалы"  tvg-id="russky-roman" ,Русский роман
 http://85.117.61.84/rusroman/index.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="bollywood-hd" ,Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="nst" ,НСТ
+http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
+#EXTINF:-1  group-title="Кино и сериалы" ,ТВ21
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="indiyskoe-kino" ,Индийское Кино
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1  group-title="Кино и сериалы" ,red
+http://176.100.46.245:90/red/index.m3u8
+#EXTINF:-1  group-title="Кино и сериалы" ,sci-fi
+http://mfe01.cliptv.az/dash/Sony_Sci_Fi_SDifz36n.ism/playlist.mpd
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="amedia1" ,Amedia 1
+http://mfe02.cliptv.az/dash/A1_SDoioioi65.ism/playlist.mpd
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="amedia2" ,Amedia 2
+http://mfe01.cliptv.az/dash/Amedia_2_SD_PIgjf67deV.ism/playlist.mpd
+#EXTINF:-1  group-title="Кино и сериалы" ,Amedia Premium SD
+http://mfe02.cliptv.az/dash/Amedia_Premium_HD_PIVghghgh56.ism/playlist.mpd
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="dorama" ,Дорама
+http://109.248.236.51/dorama/video.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="domkino"   tvg-name="Дом Кино",Дом Кино FD
+https://streaming.televizor-24-tochka.ru/live/44.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="pobeda" ,Победа FD
+https://streaming.televizor-24-tochka.ru/live/43.m3u8
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="sov-kinklass"  tvg-logo="https://iptvx.one/picons/sov-kinklass.png" ,Советская Киноклассика
+http://185.184.233.178:5000/udp/225.1.2.119:1234
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="sovkino"  tvg-logo="https://iptvx.one/picons/sovkino.png" ,Советское Кино SD
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
+#EXTINF:-1  group-title="Кино и сериалы"  tvg-id="kinosezon"  tvg-logo="https://iptvx.one/picons/kinosezon.png"   tvg-name="Киносезон",КиноСезонᴴᴰ
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1  group-title="Кино и сериалы"  tvg-id="no_epg_cinema"  tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" , Retrovision Motor
 https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="Кино и сериалы"  tvg-id="no_epg_cinema"  tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" ,Кинозалы  25
@@ -3763,6 +3793,204 @@ https://rpn3.bozztv.com/dvrfl07/ushba-t4/tracks-v1a1/mono.m3u8
 http://85.117.61.84/rutv/index.m3u8
 #EXTINF:-1  group-title="Музыкальные"  tvg-id="shanson-tv" ,Шансон ТВ
 http://85.117.61.84/shanson/index.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,MM TVᴴᴰ
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=kRxjgUVuipEmNG9k_Ii59A&e=2069068473&scheme=https
+#EXTINF:-1  group-title="Музыкальные" ,VIVA Russiaᴴᴰ
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=nFNatjqnT2kdlr0RamCo8w&e=2066519924&scheme=https
+#EXTINF:-1  group-title="Музыкальные" ,VB русский поп 80-90"
+http://kinowalk.hopto.org/vbrusdancepops80_live
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="vostok-tv" ,Восток ТВ
+https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=_KZnG9H0Z9zMPnRbTdVG8w&e=2067776620&scheme=https
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="vostok-tv"  tvg-logo="http://epg.one/img2/2353.png" ,Vostok TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://livemaralik.do.am/icon/velary.png" ,Valeri SD
+http://185.57.68.33/233/mpegts
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://rafail1982.uz/music.png" ,МЕДИА 15 SD
+http://catchup.videoline.ru:8080/media15/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/matur-tv.png" ,Матур ТВᴴᴰ
+http://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="zhar-ptica"  tvg-logo="http://epg.one/img2/2415.png" ,Жар Птица
+https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=mGNew78RgCKpNUyQh6wiPQ&e=2069068472&scheme=https
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://docdog.top/logo/countries/poland/4fundance.png" ,4FUN Dance FD
+http://mains.services/live/0228902066/tc674KJ3du/a8d19b65-7fab-4e48-9b91-46a325ae3adf.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/oxkkWH5.png" ,BALLE BALLE SD
+https://mcncdndigital.com/balleballetv/index.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Bella Radio TV SD
+http://server.bellaradio.it:1935/live/bellaradiotv/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/bet-jams-us.png" ,BET Jams
+http://mains.services/live/0228902066/tc674KJ3du/8c162f20-c30a-4245-8dc5-24d229e58f30.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/bet-soul-us.png" ,BET SOUL
+http://mains.services/live/0228902066/tc674KJ3du/70788fac-6c9b-4019-9673-83c50f62165c.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/ab6p2SW.png" ,Digital Black Musicᴴᴰ
+http://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_RAP_LOGO_RGB-1.png" ,Deluxe Rapᴴᴰ
+http://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/disco-polo-music-pl.png" ,Disco Polo Musicᴴᴰ
+http://mains.services/live/0228902066/tc674KJ3du/1ee3f2e8-ae54-4829-abd5-6fb46101fa1d.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/dstv-bg.png" ,DSTVᴴᴰ
+http://46.249.95.140:8081/hls/data.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Hi Hop TV
+http://k4.usastreams.com/festivatelevision/HiHop/media.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/COSAtLd.png" ,QuaHZ
+https://quahztv.akamaized.net/ch1_abr/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/COSAtLd.png" ,QuaHZ 2
+https://quahztv.akamaized.net/ch2_abr/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/sKj3dgc.png" ,Klape i Tambure HD
+https://stream.cmctv.hr:49998/kit/live.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://epg.one/img2/4653.png" ,Kronehit
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1228000.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/dQJQv1X.png" ,Kronehit SD
+http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_44.png" ,POWER TVᴴᴰ
+http://livetv.powerapp.com.tr/powerTV/powerhd.stream_1080p/chunklist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_2559.png" ,POWER LOVEᴴᴰ
+http://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_35.png" ,POWER TÜRKᴴᴰ
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_35.png" ,POWER TÜRKᴴᴰ
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Radio Aktualᴴᴰ
+http://radio.serv.si/AktualTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/J5N9F7Z.png" ,Radio Frecciaᴴᴰ
+http://streamcdnb2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b3256000.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/XqNhQp6.png" ,Radio Italia
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://s5.uploads.ru/t/j4NJe.jpg" ,Rock TV BRᴴᴰ
+https://video03.logicahost.com.br/tvrockhd/tvrockhd/chunklist_w1624224756.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,San Francisco 1ᴴᴰ
+http://204.199.3.2/.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Supermusica SD
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/1iOAl2j.png" ,TMAᴴᴰ
+http://hls.tmacaraibes.com/live/index.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,TOP MIX HD
+https://video03.logicahost.com.br/aovivo/aovivo/chunklist_w18702497.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/yBQgSMDd/image-26.png" ,TOP MIX TV 2 HD
+https://video03.logicahost.com.br/topmixtv/topmixtv/chunklist_w193935129.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/KVVU9PI.png" ,Urbano TV SD
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/HzGs1Eh.png" ,VoiceOver Radio TV SD
+https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Arm Music SD
+http://livestream.usatv.com/hls/m3u8/ArmMusicHD.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/HimuPPb.png" ,Deluxe Music SD
+http://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.m3u.cl/logo/1234_Urbano_TV.png" ,Urbano TV SD
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i0.wp.com/www.sardunyareklam.org/wp-content/uploads/2018/12/kral-pop-tv-reklam.png?fit=253%2C156&ssl=1" ,KralPop TV SD
+http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
+#EXTINF:-1  group-title="Музыкальные" ,RADIO ZETA HD
+http://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/chunklist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/sdRLtDYy/image-49.png" ,AFRO MUSIC
+http://mains.services/live/0228902066/tc674KJ3du/e4466204-f15f-49ba-bd49-a6ad0c3c4219.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/99BTXw51/image-53.png" ,C9NTV
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/tracks-v2a1/mono.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/Lzv1LQs/LaRock22.jpg" ,LaROCK 22 HD
+http://cootv.cootel.com.ni:8075/channel22/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/0RzUswR.png" ,POWER LOVEᴴᴰ
+http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,San Francisco 1ᴴᴰ
+http://204.199.3.2/.m3u8?PlaylistM3UCL
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://rafail1982.uz/logo/music2.png" ,ZETAᴴᴰ
+http://streamcdnb2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/chunklist_b3256000.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/NgBrDMe.png" ,GENERATION TV SD
+http://edge13.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Hot Rock TV  HD
+http://bozztv.com/gusa/gusa-hotrock/index.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Ritmo Top Latino HD
+https://5ff3d9babae13.streamlock.net/vzzfdajnnf/vzzfdajnnf/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1  group-title="Музыкальные" ,Senzi SD
+http://lb.streaming.sk/senzi/stream/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://picons.cmshulk.com/picons/132551.png" ,SLAM!ᴴᴰ
+http://mains.services/live/0228902066/tc674KJ3du/28d8827c-43dc-424d-84c5-d8092329f6a1.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://w7.pngwing.com/pngs/416/406/png-transparent-remix-music-disc-jockey-song-typo-miscellaneous-music-video-flower-thumbnail.png" ,7X PUNJABI SD
+https://stream.e2is.in/hls/7xMusic.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/M52DMyZ1/image-75.png" ,Balle Balle SD
+https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/sRtZdRQ/resize-65.png" ,La Voz Grupera TV SD
+https://cloudpro.servidoresdestream.com:8081/8026/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/pB3P5hM5/image-73.png" ,Peniel Musical
+https://s.emisoras.tv:8081/penielmusical/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/v4bx1YRD/image-38.png" ,Power Dance HD
+http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/Lzycvv59/image-14.png" ,SOY Plancha TV SD
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/21MwHdRj/image-2025-09-01-T212549-811.png" ,VM Latino SD
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,88 STEREO FM SD
+http://k3.usastreams.com:1935/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Deluxe Dance HD
+http://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1  group-title="Музыкальные" ,Mezzo HD
+http://live-3.otcnet.ru/Mezzo/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/gZvs4F1x/image-17.png" ,Rede Blitz
+https://video01.logicahost.com.br/redeblitz/redeblitz/chunklist_w484849390.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.ibb.co/41chRTK/resize-55.png" ,Company TV SD
+https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png" ,Audiokiss HD
+https://master.tucableip.com/audiokisstv/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" ,Epic Music SD
+https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/N6tKUZv.png" ,Sana Plus HD
+https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.postimg.cc/Z5g4PGKn/tisradiologo250.png" ,TRANCE IS STAR RADIO SD
+https://myradio24.org/tisradio_video.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/clubbing-tv.png" ,Clubbing TVᴴᴰ
+http://46.151.151.250:9201
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/GyxXMDv.png" ,Dance TVᴴᴰ
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://psv4.userapi.com/s/v1/d2/q6IjwkUbf9LPI9cb-5fPb1bjIN6inR15xMmWD8CyEzYQ2a6e678TK4wFkoc5k06Yz_JWCbWp2dvGGfphkj5K8O2wTvRpBsTof6EvHHQifIG-4SWnY166P14IltiHUVsd4fXYVkOzHgHT/Screenshot_1.png" ,DEEP Music SD
+https://glb.bozztv.com/glb/ushba66/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/esK4CBZ.png" ,Miami TV DJᴴᴰ
+https://11c1368ec8294a8d8c7c079248909db4.mediatailor.us-east-2.amazonaws.com/v1/manifest/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-dj/f4b5bb2a-2416-43ba-9e5a-3492f862328b/0.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/esK4CBZ.png" ,Miami TV Modelsᴴᴰ
+https://158c4a71a80948ceb6c3c0696f90f164.mediatailor.us-east-2.amazonaws.com/v1/manifest/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-models/cc6204e2-2821-43d0-a123-b7fc6eb7017d/0.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn.promodj.com/legacy/i/mail/helpers/compression/logo_2x.png" ,PROMO DJ
+http://217.79.184.52/Nostalgia/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://1lot.tv/ch/9887.png" ,RELOAD SD
+http://mains.services/live/0228902066/tc674KJ3du/12c3bc14-2bfc-4c2c-91ba-7ef8c1583b97.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://1lot.tv/ch/8880.png" ,M2O FD
+http://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/chunklist_b1728000.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://cdn2.101.ru/vardata/modules/channel/image/8ab26a6647cd32792886be998822ff59.jpg" ,INFINITY SD
+https://fl1003.bozztv.com/ushba-t2/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="bridge-tv" ,Bridge
+http://194.143.148.28:8080/RT_DOC/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="bridge-tv-dance" ,Bridge Hits
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.postimg.cc/NF1hWNCW/image-15.png" ,Video Tour Channel SD
+http://k4.usastreams.com/videotour/videotour/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/3fA50RJ.png" ,Lobo TV
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfOrDymjyJ732IhWZysHtul2w8oztogD6SEg&s" ,JUGOTON TV SD
+https://stream.cmctv.hr:49998/jugoton/live.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="now70s"  tvg-logo="https://iptvx.one/picons/now70s.png" ,NOW 70s
+http://mains.services/live/0228902066/tc674KJ3du/e6adbe1e-f56c-4d33-b8c2-1c51166bb249.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-id="now80s"  tvg-logo="https://i.ibb.co/QFfF4gXS/image-2025-09-02-T152815-244.png" ,NOW 80s
+http://mains.services/live/0228902066/tc674KJ3du/db374815-34b2-49ed-b0cf-42415612058c.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://m.media-amazon.com/images/I/61--8gptnIL.jpg" ,NOW 90s
+http://mains.services/live/0228902066/tc674KJ3du/c365fe14-2b94-47df-b40b-3c2cd47f8f43.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://vantagetv.ee/vantage_music.png" ,Oldies Hits
+http://video07.logicahost.com.br/oldieshits/oldieshits/chunklist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://logo.pp.ru/storage/images/channels/c48d832020ad44a7ff9a839c1d6b0787.png?d=1713933769" ,RFM TVᴴᴰ
+http://mains.services/live/0228902066/tc674KJ3du/b17e4a68-9ec0-4292-a26d-d1dfb25ddfa7.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://1lot.tv/ch/8874.png" ,That`s ROCKᴴᴰ
+https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=9y8pI3-2W9o4RDnn5o_lkw&e=2070450960&scheme=https
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://i.imgur.com/KImqYnN.jpeg" ,Vintage Music SD
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="http://1lot.tv/ch/10700.png" ,Record Супердискотека 90хᴴᴰ
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=n9iVxFTq6lpjgO9tszRPwg&e=2069025349&scheme=https
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-live-us.png" ,MTV Liveᴴᴰ
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-de.png" ,MTV France SD
+http://mains.services/live/0228902066/tc674KJ3du/410d8740-8490-4fbc-931e-269e693559e7.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-de.png" ,MTVᴴᴰ Polska
+http://mains.services/live/0228902066/tc674KJ3du/f5a18dab-cedb-40c6-80b6-c30f07cedb1e.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-de.png" ,MTVᴴᴰ UK
+http://mains.services/live/0228902066/tc674KJ3du/1d50e7a0-7882-431e-87d9-e8e09f907b09.m3u
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-fr.png" ,MTVᴴᴰ USA
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1  group-title="Музыкальные"  tvg-logo="https://iptvx.one/picons/mtv-u-us.png" ,MTV U
+http://mains.services/live/0228902066/tc674KJ3du/47b72d50-9050-439c-b4c7-81b3564973cb.m3u
 #EXTINF:-1  group-title="Релакс"  tvg-id="lanet-relax" ,Lanet Relax
 http://iptv.prosto.tv:7000/ch314/video.m3u8
 #EXTINF:-1  group-title="Релакс"  tvg-id="lanet-relax" ,Lanet Relax
@@ -6945,4 +7173,288 @@ http://cdn.iptvcinema.ru/lb0/kernel_speed/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5Y
 http://cdn.iptvcinema.ru/lb0/kernel_robots/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1  group-title="Тестовые 1" ,Kernel Мой маленький пони
 http://cdn.iptvcinema.ru/lb0/kernel_mylittlepony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl7" ,Мир +7
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl2" ,Мир +2
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
+#EXTINF:-1  group-title="Халявка" ,TPO
+https://flussonic.mkpnet.ru/tv-1a9f2076ff8cd0f3/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="vmeste-rf" ,Вместе-РФ
+https://flussonic.mkpnet.ru/tv-33b10cf41a3fb597/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="sony-turbo" ,.Black
+https://flussonic.mkpnet.ru/tv-5aad8f3268a56002/video.m3u8
+#EXTINF:-1  group-title="Халявка" ,Armenia Premium 6
+http://185.57.68.33:8091/255/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="extreme-sports" ,Extreme Sports
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="kxl" ,КХЛ
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-arena" ,МАТЧ! Арена
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-premier" ,МАТЧ! Премьер
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-tv" ,МАТЧ!
+https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-igra" ,МАТЧ! Игра
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-nash-sport" ,МАТЧ! Страна
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="dialogi-o-rybalke" ,Диалоги о рыбалке
+https://flussonic.mkpnet.ru/tv-695a246cce5fb820/video.m3u8
+#EXTINF:-1  group-title="Халявка" ,Europa Plus
+https://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-logo="http://1lot.tv/ch/6533.png" ,МИР 24ᴴᴰ
+https://flussonic.mkpnet.ru/tv-d76fe26181666459/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="rossia-24" ,РОССИЯ 24
+https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="krasnaya-linia"  tvg-logo="https://iptvx.one/picons/krasnaya-linia.png" ,КРАСНАЯ ЛИНИЯ
+https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,Большая Азия SD
+https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="moya-planeta" ,Моя Планета
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="nasha-tema" ,Наша Тема
+https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tochka-otryva" ,Точка Отрыва
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,RT Докᴴᴰ
+https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="viasat-explore" ,viju Explore
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="viasat-history" ,viju History
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="gulli-girl" ,Gulli Girl
+https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tiji" ,TiJi
+https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="karusel" ,Карусель
+https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="mult" ,Мульт
+https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,CTC Kids
+https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="solnce" ,Солнце
+https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="malysh" ,СуперГерои
+https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv1000" ,viju TV1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,viju TV1000 Русскоеᴴᴰ
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv1000-action" ,viju TV1000 Action
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,viju+ Comedyᴴᴰ
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,viju+ Megahitᴴᴰ
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка" ,viju+ Premiereᴴᴰ
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-bestseller" ,Русский Бестселлер
+https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-detektiv" ,Русский Детектив
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-roman" ,Русский Роман
+https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="8kanal-ru" ,8 Канал
+https://flussonic.mkpnet.ru/tv-a308d006109b1c1f/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tochka-tv" ,Точка ТВ
+https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tro"  tvg-logo="https://iptvx.one/picons/belros.png" ,Союзный
+https://flussonic.mkpnet.ru/tv-1a9f2076ff8cd0f3/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-logo="http://1lot.tv/ch/6516.png" ,RU.TVᴴᴰ
+https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="muztv" ,Муз ТВ
+https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="europa-plus-tv" ,Europa Plus TV
+https://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="tnt-music" ,FON Music
+https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-logo="http://epg.one/img2/165.png" ,Жара ТВ
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="shanson-tv" ,Шансон ТВ
+https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="bridge-tv" ,Bridge
+https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-tv" ,МАТЧ!
+https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-arena" ,МАТЧ! АРЕНА
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-boets" ,МАТЧ! БОЕЦ
+https://flussonic.mkpnet.ru/tv-7a5f996197077375/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-igra" ,МАТЧ! ИГРА
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-premier" ,МАТЧ! ПРЕМЬЕР
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="match-nash-sport" ,МАТЧ! СТРАНА
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="extreme-sports"  tvg-logo="http://epg.one/img2/2053.png" ,Extreme Sports
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="kxl" ,KHL
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="zhivi-aktivno" ,Живи активно HD
+http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="muzhskoy" ,Мужской
+http://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="nasha-tema" ,Наша тема
+http://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="super" ,Суббота!
+http://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="sony-scifi" ,.Sci-Fi
+http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="vip-comedy" ,viju+ Comedy HD
+http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-bestseller" ,Русский бестселлер
+http://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="kinosat"  tvg-logo="https://iptvx.one/picons/kinosat.png" ,КИНОСАТ
+https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8?token=test
+#EXTINF:-1  group-title="Халявка"  tvg-id="amedia2" ,Amedia 2
+http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="2na2" ,2x2
+http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="amedia-hit" ,Amedia Hit
+http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="bridge-tv" ,Bridge
+http://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
+#EXTINF:-1  group-title="Халявка" ,Europa Plus
+http://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="extreme-sports" ,Extreme Sports
+http://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tiji" ,Tiji
+http://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="viasat-history" ,Viju History
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="viasat-nature" ,Viju Nature
+http://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv1000" ,Viju TV1000
+http://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv1000-action" ,Viju TV1000 Action
+http://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv1000-russkoe-kino" ,Viju TV1000 Русское
+http://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="vip-premiere" ,Viju+ Premiere
+http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="vip-megahit" ,Viju+ Megahit
+http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="avto24" ,Авто 24
+http://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="domashny" ,Домашний
+http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="zhara" ,Жара
+http://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="zagorodnaya-zhizn" ,Загородная Жизнь
+http://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="zdorovoe-tv" ,Здоровое ТВ
+http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="kinosat" ,Киноман
+http://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="muzhskoy" ,Мужской
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="moya-planeta" ,Моя Планета
+http://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="muztv" ,Муз ТВ
+http://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="mult" ,Мульт
+http://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="multimania" ,Мультиландия
+http://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="ntv" ,НТВ
+http://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="otr" ,ОТР
+http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="pervy" ,Первый канал
+http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="piatnica" ,Пятница!
+http://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="5kanal-ru" ,Пятый канал
+http://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="rossia-24" ,Россия 24
+http://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-detektiv" ,Русский Детектив
+http://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="russky-roman" ,Русский Роман
+http://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="che" ,Че!
+http://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="solnce" ,Солнце
+http://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tv3-ru" ,ТВ3
+http://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="sts-love" ,СТС Love
+http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="ru-tv" ,RU.TV HD
+http://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="nash-kinoroman" ,Душевное HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/10042/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="cartoons-90" ,Cartoons 90
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/11001/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Jim Jam
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9185/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Liberty Disney FHD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15093/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="liberty-pixar" ,Liberty Pixar FHD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15092/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Весёлая Карусель HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/11057/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tamyr" ,Тамыр
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9198/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,СмайлТВ SD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9199/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Flix Snip HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/10060/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="fox" ,Fox HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9018/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="liberty-marvel" ,Liberty Marvel
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15090/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Liberty SouthPark FHD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/16053/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Liberty Короткометражное FHD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15091/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Liberty Фан FHD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19403/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="mm-ussrfantastika" ,MM USSR Фантастика HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/13022/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="tvxxi" ,TV XXI
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9130/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="russkaya-komedia" ,Русская Комедия
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9144/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,KHL Prime HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9003/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Live Музыка
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9174/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="kuxnia-tv" ,Кухня ТВ
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9270/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Психология
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9114/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,VF СЕРИАЛЫ ТУРЦИИ HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9123/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Sky Sport Football HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9289/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Flix Snip
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9311/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="h2" ,H2 HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9013/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="history-ru" ,History HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9313/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Инсайт ТВᵁᴴᴰ
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/5000/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="nasha-sibir" ,Наша Сибирь HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15145/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="sovsek" ,Совершенно секретно
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9305/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="romance" ,Romance HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/2034/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="sky-sports-apl" ,Sky Sports Premier League HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9334/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="hd-life" ,Точка.РФ HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/9008/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="ostwest" ,OstWest
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/14021/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Quadro 4К
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/19262/index.m3u8
+#EXTINF:-1  group-title="Халявка" ,Окко.Прайм Спорт HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/20135/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="eurosport1" ,Eurosport 1 HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/20058/index.m3u8
+#EXTINF:-1  group-title="Халявка"  tvg-id="kino-tv" ,Кино ТВ
+http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXT-X-ENDLIST
