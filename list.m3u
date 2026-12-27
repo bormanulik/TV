@@ -5977,6 +5977,582 @@ http://cdn.iptvcinema.ru/lb0/kernel_speed/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5Y
 http://cdn.iptvcinema.ru/lb0/kernel_robots/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1  group-title="Тестовые 1" ,Kernel Мой маленький пони
 http://cdn.iptvcinema.ru/lb0/kernel_mylittlepony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch010"  tvg-logo="http://1usd.tv/images/chIcons/10.png"   tvg-name="ch010" timeshift="7", Киносвидание HD
+http://1.1usd.tv/ch010/mono.m3u8?token=1usdtv_sergeytv2008.v2_bDR1NpqIBAH-Ec6JZTXbbTl_ToS0XHzk2rr11TDWxLa5QtH7M3N9nsUtL0KgzV04pt02j_HAqUptfQG41jQgnF1X4w
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch054"  tvg-logo="http://1usd.tv/images/chIcons/54.png"   tvg-name="ch054" timeshift="7", Кинопремьера HD
+http://1.1usd.tv/ch054/mono.m3u8?token=1usdtv_sergeytv2008.v2_3XfZko11VUnrOtTTRHvD-KyWVGwGidCqPqFRuy5u3Ny4_YbS7liWFd5UGXI2qyAj8XTgngEMPy8FTiU_URDj2r4rUA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch116"  tvg-logo="http://1usd.tv/images/chIcons/116.png"   tvg-name="ch116" timeshift="7", Родное кино
+http://1.1usd.tv/ch116/mono.m3u8?token=1usdtv_sergeytv2008.v2_4LYz0LFrOthf3yElrdv9ycbZlDpFTVHTE15SRUyaqMig94hYj10mrEjDIt0xipS42MzAPb7yGRzCPRFnj0LRprVTKEo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch461"  tvg-logo="http://1usd.tv/images/chIcons/461.png"   tvg-name="ch461" timeshift="7", Индийское кино
+http://1.1usd.tv/ch461/mono.m3u8?token=1usdtv_sergeytv2008.v2_uyXGoDjfbuywmV47zJ-VJssxUXS9-SaBYqZEMWKjuPEE_aBl-J5yowf_ddYQrGhbl2ERUF7jD13hNepc9JK9kvTRqG0
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch495"  tvg-logo="http://1usd.tv/images/chIcons/495.png"   tvg-name="ch495" timeshift="7", Start World HD
+http://1.1usd.tv/ch495/mono.m3u8?token=1usdtv_sergeytv2008.v2_nQebEV0rn8wvnA7zj4dIKC3LB8KWdD6brN1ZT6v15m6uRf5R36UVTHsZrSu7SFWyUMd5UPv6xFhJvquioQQjEoD3TBM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch058"  tvg-logo="http://1usd.tv/images/chIcons/58.png"   tvg-name="ch058" timeshift="7", Viju+ Comedy HD
+http://1.1usd.tv/ch058/mono.m3u8?token=1usdtv_sergeytv2008.v2_1wZY8QEOdFszkhUG0q1sDwo5ikoUewEhGfZLHhOUputlGTLbubp2AghxhdE1vRyWrDv5a0joHe1nMILdwPMlZvMhVA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch060"  tvg-logo="http://1usd.tv/images/chIcons/60.png"   tvg-name="ch060" timeshift="7", Viju+ Premiere HD
+http://1.1usd.tv/ch060/mono.m3u8?token=1usdtv_sergeytv2008.v2_S0MYgmj2Pr1yRuMZBu9XbCKnYL62Ozvzi8y7ENnY6LSHJYsKC2Sf5PpeLXXK25peQ_CdOxS3r-z1MImIsvNB6Ws6Dw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch059"  tvg-logo="http://1usd.tv/images/chIcons/59.png"   tvg-name="ch059" timeshift="7", Viju+ Megahit HD
+http://1.1usd.tv/ch059/mono.m3u8?token=1usdtv_sergeytv2008.v2_ccxV1eo0bp3usBQwxJhF0EzFk-PvyxODtjEUvXQC0sPxfLTXehgkKJ5vGS5otA401TclqaiB0YvpztIEZViKmpP9SQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch032"  tvg-logo="http://1usd.tv/images/chIcons/32.png"   tvg-name="ch032" timeshift="7", Amedia Hit HD
+http://1.1usd.tv/ch032/mono.m3u8?token=1usdtv_sergeytv2008.v2_oln_7ZdhPqQRmJ0Asatn30XvIvp1k4qgxLTUKkyneFoM68t1EJuQ46Wz5OZSluP4hBJpXcXnsR4Ii1rFd3L3zqrVdA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch065"  tvg-logo="http://1usd.tv/images/chIcons/65.png"   tvg-name="ch065" timeshift="7", Amedia Premium HD
+http://1.1usd.tv/ch065/mono.m3u8?token=1usdtv_sergeytv2008.v2_e9WLgYlvWgOQhfS9hYJNnibCOPJjmT8L4r_nEHj8ld6UGWVh2m3jhi3n8MIhVph272x45cn6sIaVldUJIeW4sdWcKw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch117"  tvg-logo="http://1usd.tv/images/chIcons/117.png"   tvg-name="ch117" timeshift="7", НСТ
+http://1.1usd.tv/ch117/mono.m3u8?token=1usdtv_sergeytv2008.v2_wSnxmWkwH9zC1FLFBjIRQBj6uUMlRRryzcDv58UeJ2RB32Ny-VzGjuxP7HzGFQMKcaZVJrFmcItq0bSPsM7QH6oIVt8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch072"  tvg-logo="http://1usd.tv/images/chIcons/72.png"   tvg-name="ch072" timeshift="7", Остросюжетное HD
+http://1.1usd.tv/ch072/mono.m3u8?token=1usdtv_sergeytv2008.v2_nHZTFae-AauF0L23Sg_V5jMaCx8UO80sSl4NGtT9XbHh3Q5KmI0pXuNg_nQJKXLnaLyYDq7xf_oslqWoZONfT-TGQA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch078"  tvg-logo="http://1usd.tv/images/chIcons/78.png"   tvg-name="ch078" timeshift="7", Дом Кино HD
+http://1.1usd.tv/ch078/mono.m3u8?token=1usdtv_sergeytv2008.v2_tNjweNMxPNQEMUVfbX6qM9EPwrTNLIPA1axIzHKGDVoaq8ahIZVME1U_LeLuaBiOOtROxr0netLEGI7WgNtWHg4OqA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch080"  tvg-logo="http://1usd.tv/images/chIcons/80.png"   tvg-name="ch080" timeshift="7", Дом Кино Премиум HD
+http://1.1usd.tv/ch080/mono.m3u8?token=1usdtv_sergeytv2008.v2_M09sDyb9V-jG9kSDLoerA6NFYfyP30zCnq-5kI_B2qRqRZL-NfYVxWQGn4Nr8AL8NUeXH_tlwDjeC1icroGyf9y3cQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch033"  tvg-logo="http://1usd.tv/images/chIcons/33.png"   tvg-name="ch033" timeshift="7", ЕвроКино HD
+http://1.1usd.tv/ch033/mono.m3u8?token=1usdtv_sergeytv2008.v2_Y8F3twG5hj9BCaLgIvI04-g9Dy2aBV0VkvZQotvBK3PrkrA2feu1J9hrgRVI_urKZ0WggWfkOGrqV-n29Bxdbkyvig
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch024"  tvg-logo="http://1usd.tv/images/chIcons/24.png"   tvg-name="ch024" timeshift="7", ТВ 3 HD
+http://1.1usd.tv/ch024/mono.m3u8?token=1usdtv_sergeytv2008.v2_96FeJVLOHKpRgMM_J3IEHj69ZRJBZGNKDY-DAw-K0vGOe6Gi7VDeojix2WrVLqLoZzuBwAj8WP2U_1UaGgdDcSwyqw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch410"  tvg-logo="http://1usd.tv/images/chIcons/410.png"   tvg-name="ch410" timeshift="7", ТВ 3 +4
+http://1.1usd.tv/ch410/mono.m3u8?token=1usdtv_sergeytv2008.v2_kMjbTi_S2sSnodQ2mcCNkF6PB66TuVnCZI5qzh_27CLTthmDLu_nKqaeadSHQN0jJEhvJ3RrRfa429MIog3s788onkE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch103"  tvg-logo="http://1usd.tv/images/chIcons/103.png"   tvg-name="ch103" timeshift="7", FX HD
+http://1.1usd.tv/ch103/mono.m3u8?token=1usdtv_sergeytv2008.v2_ertKbpi6UCU3xcgNnboCR2hLgqSZK0DewTOIlUgW-9zxCitv8Pltm2kZHvZFaVCPG80bLzpqzYXpflgbJ_meYfOdFE8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch104"  tvg-logo="http://1usd.tv/images/chIcons/104.png"   tvg-name="ch104" timeshift="7", FX Life HD
+http://1.1usd.tv/ch104/mono.m3u8?token=1usdtv_sergeytv2008.v2_wCGWaPw0L5xWUpFr0PJxhONLuNxuoxsRiuAwqCyPdsDiXIWlpLZXU5P-LIc5daCiTcIXf57gzO60mzD1r-UMbjC2fdM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch098"  tvg-logo="http://1usd.tv/images/chIcons/98.png"   tvg-name="ch098" timeshift="7", Романтичное HD
+http://1.1usd.tv/ch098/mono.m3u8?token=1usdtv_sergeytv2008.v2_zlIxeEfd7XyHJ-XOCggplxM6Sc3-WVXQkKlFWMswN6QdZIKAxAc7cT3IWUXl-daIc7NSvCkn4wDVmKnb4rGqDpB-Ew
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch114"  tvg-logo="http://1usd.tv/images/chIcons/114.png"   tvg-name="ch114" timeshift="7", Иллюзион+ HD
+http://1.1usd.tv/ch114/mono.m3u8?token=1usdtv_sergeytv2008.v2_b0N0BnCsKFZKEdQrv-yL-uWuXAB3cq46W__XA3Lubfg9ygXNwhfCA0Qb8UHXP-iDWvmyUCgbjm59wASvFwCo_AeQBr4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch115"  tvg-logo="http://1usd.tv/images/chIcons/115.png"   tvg-name="ch115" timeshift="7", Русский бестселлер
+http://1.1usd.tv/ch115/mono.m3u8?token=1usdtv_sergeytv2008.v2_W8_qiDHRfU6sXObPh6SQLV-t-2a6hAEs9ZUepidLKnM908kALccG2nqiWqOeL2PN2zBDnxEfS-h4UVvR70A2vSGEztY
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch101"  tvg-logo="http://1usd.tv/images/chIcons/101.png"   tvg-name="ch101" timeshift="7", Русский Иллюзион HD
+http://1.1usd.tv/ch101/mono.m3u8?token=1usdtv_sergeytv2008.v2_V4aVf_XO_SLlGV_1CHseYXBcCz6P6tCVshR_qKLO34w0PhEyIIIQ5WsVSLuYKo6Y_h7Je74gB7V8zOIkSCTaTZwXqrw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch132"  tvg-logo="http://1usd.tv/images/chIcons/132.png"   tvg-name="ch132" timeshift="7", Русский роман HD
+http://1.1usd.tv/ch132/mono.m3u8?token=1usdtv_sergeytv2008.v2_PANTBgt0wnboVQUOqhAqdZM3bwZXueU61fhWVc1Jh1NECfQs93CO-Z2sXooYyBV78ztlnQ7z6K_GRwZAHzsIDB2iNfM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch105"  tvg-logo="http://1usd.tv/images/chIcons/105.png"   tvg-name="ch105" timeshift="7", Русская комедия
+http://1.1usd.tv/ch105/mono.m3u8?token=1usdtv_sergeytv2008.v2_aLtBv1exOkUu6lK9PEH6XBwhwjZ2LRyhDRleFl33M-UD4OGt4fVmcUj-rimbQP05qNyr8k27DAq9T0vcB5x1cOnc6FQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch134"  tvg-logo="http://1usd.tv/images/chIcons/134.png"   tvg-name="ch134" timeshift="7", Шокирующее HD
+http://1.1usd.tv/ch134/mono.m3u8?token=1usdtv_sergeytv2008.v2_giM1TV1PptrX3V1CxqQvFBbtCnfKRJS6SUAyKVh_JC0PLF8bPgyB-vuHVeYxAGKsNXgVI9QoySlY6k113YUasT49vzw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch131"  tvg-logo="http://1usd.tv/images/chIcons/131.png"   tvg-name="ch131" timeshift="7", Наше HD
+http://1.1usd.tv/ch131/mono.m3u8?token=1usdtv_sergeytv2008.v2__06SFn_ByZ6yRajdNcvhZPdqTKkB3zAfgUGMR_qgvEm73xgNspcdJbFIAmN4YZ3CiTC9cu7KR_3cl9rddMJJmUSHhCk
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch139"  tvg-logo="http://1usd.tv/images/chIcons/139.png"   tvg-name="ch139" timeshift="7", Наше любимое HD
+http://1.1usd.tv/ch139/mono.m3u8?token=1usdtv_sergeytv2008.v2_sbDLhshnsruLBRBeI94qHXiFgJeTdreZSHiXHQmHoIutvASQ3-gI2jE_fWEXnXmF2xe5H9DMY4XKxylEHzmwmspdMlA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch140"  tvg-logo="http://1usd.tv/images/chIcons/140.png"   tvg-name="ch140" timeshift="7", Душевное HD
+http://1.1usd.tv/ch140/mono.m3u8?token=1usdtv_sergeytv2008.v2_HoZLMPdF3Lb6Xzz-aA7tEOwpSMxi9FcFeq0iE9vWSvvcRZBoibYExPQXR2CSaHOsey4zrcgm6h0cbb2G1ziQrC5dH1g
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch070"  tvg-logo="http://1usd.tv/images/chIcons/70.png"   tvg-name="ch070" timeshift="7", .Red HD
+http://1.1usd.tv/ch070/mono.m3u8?token=1usdtv_sergeytv2008.v2_d1yLabnT2sW7SBCFk0BGxuWCR71Ntp8rrzc2hwVK7ToSshmpLsmWPLI5ytKrNeNvEmZ2qOl3fguEbHLyYCngStulOQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch508"  tvg-logo="http://1usd.tv/images/chIcons/508.png"   tvg-name="ch508" timeshift="7", Ретро
+http://1.1usd.tv/ch508/mono.m3u8?token=1usdtv_sergeytv2008.v2_n1O2dDYFl-9ih1M0IvhYKs32wb858zEo4JUQP7Vi3MhtGXpac8f8gIgtRB9vEsrIa234khq29qq7JfSA12bkMSjXPIM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch525"  tvg-logo="http://1usd.tv/images/chIcons/525.png"   tvg-name="ch525" timeshift="7", Hollywood HD
+http://1.1usd.tv/ch525/mono.m3u8?token=1usdtv_sergeytv2008.v2_Fqd_GTvXfKcbRKVyIgM3lpZA-d-BgTQramhbG5dCJXl0hUxI3l-lkDTL_WLrpsmgLizmiaMd_4KmV8GyBjAt8XqLzNE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch535"  tvg-logo="http://1usd.tv/images/chIcons/535.png"   tvg-name="ch535" timeshift="7", Дорама HD
+http://1.1usd.tv/ch535/mono.m3u8?token=1usdtv_sergeytv2008.v2_DaAdLIZsHf2uqyWB3tRg4vMydn0UtFk-HSEB2ocBkRxwFsRz6Xi2VLsEtdiX_oIxhLI_On7SBqh9uYWx0isZmft0VSI
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch712"  tvg-logo="http://1usd.tv/images/chIcons/712.png"   tvg-name="ch712" timeshift="7", Shot TV HD
+http://1.1usd.tv/ch712/mono.m3u8?token=1usdtv_sergeytv2008.v2_gTSwNUbNu_daFMSE7T2_mGy6Ekt350T3y3pP6W43DoTx3NjUwgOZhfDZ4tp-UeTVtT60hg_L9ftcIC4VbqbxYzCnSKY
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2069"  tvg-logo="http://1usd.tv/images/chIcons/2069.png"   tvg-name="ch2069" timeshift="7", Киноливинг HD
+http://1.1usd.tv/ch2069/mono.m3u8?token=1usdtv_sergeytv2008.v2_cjl1OQajlBRhAlBpWR6sbu6-Rj-kO-3_2QuHNZcMdtuIbR0vzEsfsg3mTrocjQahlcx52FxaorzJiLwDyXy20uXOGnog
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch008"  tvg-logo="http://1usd.tv/images/chIcons/8.png"   tvg-name="ch008" timeshift="7", Киносемья HD
+http://1.1usd.tv/ch008/mono.m3u8?token=1usdtv_klmnop.v2_-_D1yp9zXW_Xj3Nsdi3YsYdypxiCDWkB9xAZbkODShW9_TAtaF6N5IejtMsv1EWZN97tpk8sjbo7f0eb
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch009"  tvg-logo="http://1usd.tv/images/chIcons/9.png"   tvg-name="ch009" timeshift="7", Кинохит HD
+http://1.1usd.tv/ch009/mono.m3u8?token=1usdtv_klmnop.v2_TokJRaNpvV8-l1bShjzpahuOi6tZd80Zg9VlxmfAPBihp594Ug0WgpuFJnoMw_2xhmV5EfFjgbTYif-F
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch010"  tvg-logo="http://1usd.tv/images/chIcons/10.png"   tvg-name="ch010" timeshift="7", Киносвидание HD
+http://1.1usd.tv/ch010/mono.m3u8?token=1usdtv_klmnop.v2_CdbM_wEmTNNG4mvcbTI5r_ylPoToibNpMzsOKaYw8xVFIXPbGp5x-HMwcCKH3_QZ0QRXdwyDy9hYve1pLA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch015"  tvg-logo="http://1usd.tv/images/chIcons/15.png"   tvg-name="ch015" timeshift="7", Наше новое кино HD
+http://1.1usd.tv/ch015/mono.m3u8?token=1usdtv_klmnop.v2_GSJCaWSjQ1NObplBGlPqyF2b2SX4MbHsomAKDV-yvbcm7sw5usVuzzpyLQNwRPNUfZGPRRwxyqXpAcsQLg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch079"  tvg-logo="http://1usd.tv/images/chIcons/79.png"   tvg-name="ch079" timeshift="7", Киномикс HD
+http://1.1usd.tv/ch079/mono.m3u8?token=1usdtv_klmnop.v2_o1KDpqKJY5NQsd_T1xcHwH4nLXY6XqHtlqp68jO98HmIyO4hXw_r5Y6xGtwRItx00GIbCxRMGErLl9Kpig
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch054"  tvg-logo="http://1usd.tv/images/chIcons/54.png"   tvg-name="ch054" timeshift="7", Кинопремьера HD
+http://1.1usd.tv/ch054/mono.m3u8?token=1usdtv_klmnop.v2_nxdePPeAcirSZYey8BKz9FUdAaLJdQXg0KeakOJr2RsY17eHptmaSqfaFrGS_1Hco3cBn7d1rw__YVA6hg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch668"  tvg-logo="http://1usd.tv/images/chIcons/668.png"   tvg-name="ch668" timeshift="7", Киносерия HD
+http://1.1usd.tv/ch668/mono.m3u8?token=1usdtv_klmnop.v2_obPOpCVUpVYA6Xg9vooNZLjU89SaonIEsX7k52az_hYIK04QQG0IdvZu0Qoqkg6L8zCB28n9na9keucT_F4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch460"  tvg-logo="http://1usd.tv/images/chIcons/460.png"   tvg-name="ch460" timeshift="7", Кинокомедия HD
+http://1.1usd.tv/ch460/mono.m3u8?token=1usdtv_klmnop.v2_qgjUwPmZkYe0uRaoJj6-gioM5jlaDn25fOU67cefrk8yFM7n_835iTEXNL9bIXWlO5Xls5c3z8kjLq599oM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch652"  tvg-logo="http://1usd.tv/images/chIcons/652.png"   tvg-name="ch652" timeshift="7", Киноужас HD
+http://1.1usd.tv/ch652/mono.m3u8?token=1usdtv_klmnop.v2_jh9XOqUs_1LehhtWxRsHFl5dAC_9gdeKw66pZIDaxjW7nNNzQds6aPmWPh7z3APrte_kQ4OPi5zulc_DW3A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch112"  tvg-logo="http://1usd.tv/images/chIcons/112.png"   tvg-name="ch112" timeshift="7", Мужское кино HD
+http://1.1usd.tv/ch112/mono.m3u8?token=1usdtv_klmnop.v2_Cb_iJ2W2GKuJdLd1Ozi3NqGoX3-PasGJ11HXvTnq6Av_nkYJJkyjWtqwN0i-A_X3N4H1KAjTmSee810Qxe4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch116"  tvg-logo="http://1usd.tv/images/chIcons/116.png"   tvg-name="ch116" timeshift="7", Родное кино
+http://1.1usd.tv/ch116/mono.m3u8?token=1usdtv_klmnop.v2_WETECcQ5lJhmtIUhpwDVzP5iqLFVMlmPaLAZGzhdOZ7-gZHha-gKLbxQSs4GKhJdojGmQ4jtnA8srqTQFj4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch461"  tvg-logo="http://1usd.tv/images/chIcons/461.png"   tvg-name="ch461" timeshift="7", Индийское кино
+http://1.1usd.tv/ch461/mono.m3u8?token=1usdtv_klmnop.v2_TC62vFIizuDHGTtc1YjCJKfxqJkkqEbDfFx2POUy4yOUBGCR-N9Mu5Pno1O3SG-RHZgYLuChDthy_rQlAwQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch495"  tvg-logo="http://1usd.tv/images/chIcons/495.png"   tvg-name="ch495" timeshift="7", Start World HD
+http://1.1usd.tv/ch495/mono.m3u8?token=1usdtv_klmnop.v2_p91EoKyrKu1EqBg9GQv0XEv_W8JYad9SARNVvCsF5P8zh9m6K6Qkks-aVKCLJLl2wiMFHS6Xy9i-GcIWR6Y
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch506"  tvg-logo="http://1usd.tv/images/chIcons/506.png"   tvg-name="ch506" timeshift="7", Start Air HD
+http://1.1usd.tv/ch506/mono.m3u8?token=1usdtv_klmnop.v2_DizroQp0nE9sc9-F9Wcwlf6vyE4a6SkIeXYgozSNryvQxUDb5Vb1foUDSzvukorSjrCmvTG8AEd31ZODlck
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch651"  tvg-logo="http://1usd.tv/images/chIcons/651.png"   tvg-name="ch651" timeshift="7", Viasat Kino World HD
+http://1.1usd.tv/ch651/mono.m3u8?token=1usdtv_klmnop.v2_hXqkwtTEc1LkySP4gwE-Y-FhaxlYyoaD2z2fewS67-qEy-WWKqhNK_p8ycI6YSuJCSIxwuF2C0GHrV87DbQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3079"  tvg-logo="http://1usd.tv/images/chIcons/3079.png"   tvg-name="ch3079" timeshift="7", Viasat Kino Action HD
+http://1.1usd.tv/ch3079/mono.m3u8?token=1usdtv_klmnop.v2_pE63ca-suuKMYIdbZ8fQR5IzG1WIN7iKUvAYDQEH1ABU7IesqxQs_J5x361EUPxILMhI06nIGhKC4ZCjjSqU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3080"  tvg-logo="http://1usd.tv/images/chIcons/3080.png"   tvg-name="ch3080" timeshift="7", Viasat Kino Comedy HD
+http://1.1usd.tv/ch3080/mono.m3u8?token=1usdtv_klmnop.v2_oH_PRTHa1cuw5ymbDJJwBX4R1IkYiw5MKw_IugTgL_pXMTsehLxcDUht-A2YNtLbrZnCrwQLDeNp70otOUfV
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3081"  tvg-logo="http://1usd.tv/images/chIcons/3081.png"   tvg-name="ch3081" timeshift="7", Viasat Kino HD
+http://1.1usd.tv/ch3081/mono.m3u8?token=1usdtv_klmnop.v2_tEbdS2D0ao8h4t9xEQtKoUP2orJiZKhJevB6Ozm_F9dBJqF-MSoy70VymHvKNA_TYElLW-o7gsqXrXs5GcbZ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch017"  tvg-logo="http://1usd.tv/images/chIcons/17.png"   tvg-name="ch017" timeshift="7", Viju TV 1000 HD
+http://1.1usd.tv/ch017/mono.m3u8?token=1usdtv_klmnop.v2_Hn-RWmBizIsct2-Ft3ZprcYiN8e7MJVUXFIlaycWQkvChNdkLHWnK9_quTRKlVYJb48_Aoz9nOB_T9_Ixg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch018"  tvg-logo="http://1usd.tv/images/chIcons/18.png"   tvg-name="ch018" timeshift="7", Viju TV 1000 Action HD
+http://1.1usd.tv/ch018/mono.m3u8?token=1usdtv_klmnop.v2_bkAO6pXSKPxBHILDdAGCBC5e2Z5J_RWPU76Hqx0MBomGt80_Eu-zanis4Zaf97C_zMxa4eYslf8FINLy4A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch013"  tvg-logo="http://1usd.tv/images/chIcons/13.png"   tvg-name="ch013" timeshift="7", Viju TV 1000 Русское HD
+http://1.1usd.tv/ch013/mono.m3u8?token=1usdtv_klmnop.v2_ekfZ1HoKLzk5nAj5WLRBiL_5roHQuKdPjh0GxiqlF7Oci_KS_RGVR3yMquCzarvUYqR1clIK2ofDhv-x6w
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch058"  tvg-logo="http://1usd.tv/images/chIcons/58.png"   tvg-name="ch058" timeshift="7", Viju+ Comedy HD
+http://1.1usd.tv/ch058/mono.m3u8?token=1usdtv_klmnop.v2_03-VkAOK7qDfjC1VU70j8lREKSClc0d6qY30n2q6h0WD98mWl7ZUAihrxc1byf1fQIudY3NQJE-9oW393g
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch060"  tvg-logo="http://1usd.tv/images/chIcons/60.png"   tvg-name="ch060" timeshift="7", Viju+ Premiere HD
+http://1.1usd.tv/ch060/mono.m3u8?token=1usdtv_klmnop.v2_KlZasGiN-tA4g1cU3SKkteGeV5VO-45nwIHVc72q9hnnwKDef49_2u2MPw00M592s_5w_Ez8gECOVHD2vw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch701"  tvg-logo="http://1usd.tv/images/chIcons/701.png"   tvg-name="ch701" timeshift="7", Viju+ Serial HD
+http://1.1usd.tv/ch701/mono.m3u8?token=1usdtv_klmnop.v2_-TayNu8iJldiRhKPWqjBm41s2g2FOW6fNB9rGAcV0mSQie5fjS0a4-77eNJLHG3fW4XLFMUxkulErCwnL9o
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch059"  tvg-logo="http://1usd.tv/images/chIcons/59.png"   tvg-name="ch059" timeshift="7", Viju+ Megahit HD
+http://1.1usd.tv/ch059/mono.m3u8?token=1usdtv_klmnop.v2_kgmG_aMc8tdamYzGI1RZMsUkmUglZtbNGDqEyiXlnkLzVUyWrgKWoCuez6knMy1QNp7Rm98Q_1sbvnRT_g
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch032"  tvg-logo="http://1usd.tv/images/chIcons/32.png"   tvg-name="ch032" timeshift="7", Amedia Hit HD
+http://1.1usd.tv/ch032/mono.m3u8?token=1usdtv_klmnop.v2_GDy2HtOftEkbiEsDkHmVWrv5j8kl4MsO98jRDnMwLSEQZEpxq4Kxu74aePzyUKexq-UOilhYZWoA4r5PFw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch421"  tvg-logo="http://1usd.tv/images/chIcons/421.png"   tvg-name="ch421" timeshift="7", Amedia 1 HD
+http://1.1usd.tv/ch421/mono.m3u8?token=1usdtv_klmnop.v2_wU14-3aW1NDmcGkZ_9lFOVUOt5lFGffAqBy5aNa1p5oyrUGFOS0VwQiKukLSa94CBCQ0SnvD3gJ1gOiEBeI
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch515"  tvg-logo="http://1usd.tv/images/chIcons/515.png"   tvg-name="ch515" timeshift="7", Amedia 2 HD
+http://1.1usd.tv/ch515/mono.m3u8?token=1usdtv_klmnop.v2_5qr4Q99QEgwHopaEUq0683li6UZkN4TtlXfWm0SYRTM1h-YY1IGjaO81OB09tnq_rb-fUECjZXMoHYowjvo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch065"  tvg-logo="http://1usd.tv/images/chIcons/65.png"   tvg-name="ch065" timeshift="7", Amedia Premium HD
+http://1.1usd.tv/ch065/mono.m3u8?token=1usdtv_klmnop.v2_zTOjKEdvtfaU0LjvUatnDBPe7b4Gy7Winy7ziUw9f7rqs-8AiLBnKe3fUXCoLkw0YdV0KkvE8dgWGapS3g
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch542"  tvg-logo="http://1usd.tv/images/chIcons/542.png"   tvg-name="ch542" timeshift="7", Киноджем 1 HD
+http://1.1usd.tv/ch542/mono.m3u8?token=1usdtv_klmnop.v2_22wPC-cqQpkp8xpj7Endz4Oy9Y_7xtkC-xEmSaAI-N0sBV7yOtShGITJbeV_h0VuPE0vDnUvdWoi2m0OQEs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch521"  tvg-logo="http://1usd.tv/images/chIcons/521.png"   tvg-name="ch521" timeshift="7", Киноджем 2 HD
+http://1.1usd.tv/ch521/mono.m3u8?token=1usdtv_klmnop.v2_0GYb7uHqZSOgnJ_NdMhEJFeiB7Rx1E9YrbIYYLLpfdnKwlSTMjolb8YgXD8ZsJd17DH4tdgP95A6mlMhsa8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch117"  tvg-logo="http://1usd.tv/images/chIcons/117.png"   tvg-name="ch117" timeshift="7", НСТ
+http://1.1usd.tv/ch117/mono.m3u8?token=1usdtv_klmnop.v2_J9-R5ZRqtU6LA7X-FaxDkB3JAUJ4ovyXMGub_xlD37T8Fjufb4A0u7Paj0HHLj9_GQwo6MPXG8O2XpRAuYE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch614"  tvg-logo="http://1usd.tv/images/chIcons/614.png"   tvg-name="ch614" timeshift="7", Арсенал HD
+http://1.1usd.tv/ch614/mono.m3u8?token=1usdtv_klmnop.v2_4vlvarjVL7CIR7Ip3m5QSzfpx-5cJPrMm3vYDGWgmr_7ccJJl2nn22jYY6i4aEe3PPINPdDr8wgVrw1LQ44
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch336"  tvg-logo="http://1usd.tv/images/chIcons/336.png"   tvg-name="ch336" timeshift="7", Мосфильм. Золотая коллекция HD
+http://1.1usd.tv/ch336/mono.m3u8?token=1usdtv_klmnop.v2_t57f0eRU5lozsMejb2vFV8C41kSZHheYOR_E6ZCx8fvFuxLBjrrzdvW3ev96HzMUG5Ff-qUlk_MW4K2y_Do
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch077"  tvg-logo="http://1usd.tv/images/chIcons/77.png"   tvg-name="ch077" timeshift="7", Кино ТВ HD
+http://1.1usd.tv/ch077/mono.m3u8?token=1usdtv_klmnop.v2_7M699ZH2U2K-NbipfnoDYfxNIKNm5XMz2AkD8gwgshrGI4ypyTeYNW8x0oTkADPwGlqXO61aijvkTbQ9GA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch072"  tvg-logo="http://1usd.tv/images/chIcons/72.png"   tvg-name="ch072" timeshift="7", Остросюжетное HD
+http://1.1usd.tv/ch072/mono.m3u8?token=1usdtv_klmnop.v2_DkP0CcJwzRfp2bdzdKQObMmekaXuY0AMNy2-KwToVb3pA2kYBLmSZswQQex2nuEIxbnIbR5HlbExy2wkkw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch078"  tvg-logo="http://1usd.tv/images/chIcons/78.png"   tvg-name="ch078" timeshift="7", Дом Кино HD
+http://1.1usd.tv/ch078/mono.m3u8?token=1usdtv_klmnop.v2_jfk9vJq_B1-YlFZbjmDydTjVzO2S9tItkVEw1x4mM8ZBwjnkMXDxsCg5iGVqzZI3VXdBRvd6zIxZLpHg8w
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch080"  tvg-logo="http://1usd.tv/images/chIcons/80.png"   tvg-name="ch080" timeshift="7", Дом Кино Премиум HD
+http://1.1usd.tv/ch080/mono.m3u8?token=1usdtv_klmnop.v2_Qc0qlqvS-lzV53LPVdvgobMlm9BSGY1CojQpwBKEPvxdpsl6QwRgegAEWAiAbVBrFt2jD06oCavxVsQX_A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch033"  tvg-logo="http://1usd.tv/images/chIcons/33.png"   tvg-name="ch033" timeshift="7", ЕвроКино HD
+http://1.1usd.tv/ch033/mono.m3u8?token=1usdtv_klmnop.v2_XDAR2aLIO7Y0zA-GHEgPFtFDpRgYjPybn-a5lYQ93oxuv6j_I8VHueMO8bjALDtsTMj_UMvL-7pBj96XFA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch024"  tvg-logo="http://1usd.tv/images/chIcons/24.png"   tvg-name="ch024" timeshift="7", ТВ 3 HD
+http://1.1usd.tv/ch024/mono.m3u8?token=1usdtv_klmnop.v2_-k7t1dMtB35T8IXMvVBTf2N6zYpDKlY8nByO-aNfNHul-yKLMK23Q1iSb_KKsRV3d19P0bu1RMRoeCt0qg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch409"  tvg-logo="http://1usd.tv/images/chIcons/409.png"   tvg-name="ch409" timeshift="7", ТВ 3 +2
+http://1.1usd.tv/ch409/mono.m3u8?token=1usdtv_klmnop.v2_rXA8M7VtDTi0cqomRB9Lpt4fus_j0eZaQHewE3KZB1M8nvERLhAC4u3eZoXXpYIRmPWVl2v7gdENjw00DL8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch410"  tvg-logo="http://1usd.tv/images/chIcons/410.png"   tvg-name="ch410" timeshift="7", ТВ 3 +4
+http://1.1usd.tv/ch410/mono.m3u8?token=1usdtv_klmnop.v2_a_0gL-QiFeuR_ETJF8M4tTwhwH5Y-fa_mF25ql68SrvmQJrx0w1aji0m4QECTrEjbTPuQ5PwWzrcpYqXDqA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch411"  tvg-logo="http://1usd.tv/images/chIcons/411.png"   tvg-name="ch411" timeshift="7", ТВ 3 +7
+http://1.1usd.tv/ch411/mono.m3u8?token=1usdtv_klmnop.v2_jKBqaV-xaekhXVPRKxB3ikKbUvQb9G-gnhmcU3oUuyaBU45iO8aosMq7Im7ZM0rNyzNf2UPeiU9h_Bj2JV8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch620"  tvg-logo="http://1usd.tv/images/chIcons/620.png"   tvg-name="ch620" timeshift="7", НТВ Сериал HD
+http://1.1usd.tv/ch620/mono.m3u8?token=1usdtv_klmnop.v2_oHEl_ddUBI-BZaOLVgYE1_QFXATBi76rhdlbW7SNHmQKMUGdmq5G67tZg9YdWPKqs9RKbSSHF_Ved8QYsV4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch568"  tvg-logo="http://1usd.tv/images/chIcons/568.png"   tvg-name="ch568" timeshift="7", НТВ Хит HD
+http://1.1usd.tv/ch568/mono.m3u8?token=1usdtv_klmnop.v2_U1XAkv-18woDIgcVdUpU6MwoMLx9nsRlMd-B3QPP130fnJqx67HGeFDvThNV3tOZwg12YE2BGR5yyx7_jh0
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch103"  tvg-logo="http://1usd.tv/images/chIcons/103.png"   tvg-name="ch103" timeshift="7", FX HD
+http://1.1usd.tv/ch103/mono.m3u8?token=1usdtv_klmnop.v2_3NQtViUMUTD6PaQ7dA9vqfnTbqch67YtgnZYRSfOybcAdde5jMDf4c0gJq5q57SAnzKwpHcx5OvxCdgPd6A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch104"  tvg-logo="http://1usd.tv/images/chIcons/104.png"   tvg-name="ch104" timeshift="7", FX Life HD
+http://1.1usd.tv/ch104/mono.m3u8?token=1usdtv_klmnop.v2_Wwsr8jh4GmZwgiZAiUKGmb8r687VQTPoaI95A4FY8dfp8g8F1_1dz5zgN08jmawIkLSybAH4sBEjwBwxxfc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch470"  tvg-logo="http://1usd.tv/images/chIcons/470.png"   tvg-name="ch470" timeshift="7", Scream HD
+http://1.1usd.tv/ch470/mono.m3u8?token=1usdtv_klmnop.v2_FJcgGC4Oj_pfUTY4N2oPhuCWvqqF1kf3zoJ5QnZq0RiP8etfAFmoLckM1-SOzuQnFoGCiNa2npzBpgim7lQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch084"  tvg-logo="http://1usd.tv/images/chIcons/84.png"   tvg-name="ch084" timeshift="7", Премиальное HD
+http://1.1usd.tv/ch084/mono.m3u8?token=1usdtv_klmnop.v2_25vxwxKB184sPS8Ny39WPk4C60X6ge1iD0-yKGj8g6Te_iA4xiEseghyCNwn-4721xJzqbnrusORQ0QwxQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch098"  tvg-logo="http://1usd.tv/images/chIcons/98.png"   tvg-name="ch098" timeshift="7", Романтичное HD
+http://1.1usd.tv/ch098/mono.m3u8?token=1usdtv_klmnop.v2_mWeTQxbxaTGuzjhmGvJswauXz3RVaU-brzTQjigHmVAbkli_Jkb4ySSI0Fl6urvvAaGMetFR5K6S16jgJA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch114"  tvg-logo="http://1usd.tv/images/chIcons/114.png"   tvg-name="ch114" timeshift="7", Иллюзион+ HD
+http://1.1usd.tv/ch114/mono.m3u8?token=1usdtv_klmnop.v2_boO5ggCzW-uxDnxVOV2RBUpWNS8-zJEtrpXyINvlkLuX4YFAys1xdCOv8a57g5rgIxOBvyoeeSlWupdiU_I
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch115"  tvg-logo="http://1usd.tv/images/chIcons/115.png"   tvg-name="ch115" timeshift="7", Русский бестселлер
+http://1.1usd.tv/ch115/mono.m3u8?token=1usdtv_klmnop.v2_V1VEmj-wgn5wiU6Ggc8_iuLhPVTdXeiK-0c4Or_y5Dd2CkmNvuCUGnMysT62XJIHdKRMOtC9xW_p6jew57g
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch101"  tvg-logo="http://1usd.tv/images/chIcons/101.png"   tvg-name="ch101" timeshift="7", Русский Иллюзион HD
+http://1.1usd.tv/ch101/mono.m3u8?token=1usdtv_klmnop.v2_Upwm-c0HoGMacTk9hUv4I9hXNaHdR-Kx329PWCZ3ArOJSSXPf4wtLGvE6G0JwSPApavbW7gug0Ony54f5rE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch132"  tvg-logo="http://1usd.tv/images/chIcons/132.png"   tvg-name="ch132" timeshift="7", Русский роман HD
+http://1.1usd.tv/ch132/mono.m3u8?token=1usdtv_klmnop.v2_dh-gn5dj6djP5vu4csq8q5dM-MzhCOSxm1xC43_xpr9EydkK0pnYqwq_EuDh57BFVbqQvKkAPofYiG_hW-E
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch462"  tvg-logo="http://1usd.tv/images/chIcons/462.png"   tvg-name="ch462" timeshift="7", Русский Детектив
+http://1.1usd.tv/ch462/mono.m3u8?token=1usdtv_klmnop.v2_oA3WUeRZZ898KQ0GrYhRwfJLsLzPbGzHFBtTcbw-sDACMvc-TAWCv6fnFOjUB7aCIQGSKq7-TONbOs7L7JY
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch105"  tvg-logo="http://1usd.tv/images/chIcons/105.png"   tvg-name="ch105" timeshift="7", Русская комедия
+http://1.1usd.tv/ch105/mono.m3u8?token=1usdtv_klmnop.v2_TmcBJko4C9gJ4S8oQ4NNXSASSYHtX0DJoS8YUj9-eSy6nxMEkLk5PqK3aM7Wc-OYT4fAqKQAGlHjNiM5xU0
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch463"  tvg-logo="http://1usd.tv/images/chIcons/463.png"   tvg-name="ch463" timeshift="7", Любимое Кино HD
+http://1.1usd.tv/ch463/mono.m3u8?token=1usdtv_klmnop.v2_bBhQn__pg8qz0GGJ5tgmBAgUmZwkXKj-1-7Q_caqW36xS-ewp0V7aI2pzPj40NrJ6lFeM3QsFHHbgUs4IOA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch134"  tvg-logo="http://1usd.tv/images/chIcons/134.png"   tvg-name="ch134" timeshift="7", Шокирующее HD
+http://1.1usd.tv/ch134/mono.m3u8?token=1usdtv_klmnop.v2_TFHB6g-KX1QAH2cWq9PuSuRg0a6370G75Dy6nBaFF3-4sNnyyBIgKbfyTp6oUoOze46GXXWUMITE6JHqnKg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch136"  tvg-logo="http://1usd.tv/images/chIcons/136.png"   tvg-name="ch136" timeshift="7", Комедийное HD
+http://1.1usd.tv/ch136/mono.m3u8?token=1usdtv_klmnop.v2_RL7bJNux6JMlS0TN7_q0X9l_lgMiyrBUQ2dvgkAVUBdmXJMK4aHfyRl6T91TFyZpYK0mit-wW5obLTKwnNo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2127"  tvg-logo="http://1usd.tv/images/chIcons/2127.png"   tvg-name="ch2127" timeshift="7", Криминальное HD
+http://1.1usd.tv/ch2127/mono.m3u8?token=1usdtv_klmnop.v2_PKtOUMXsqi9YRqQUkDcz8ATazRjlG4g1rjMztyoZdEM818UBUPo_m2tW3EHQGuV7o2WUAngXSAp4fmpHsreX
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch131"  tvg-logo="http://1usd.tv/images/chIcons/131.png"   tvg-name="ch131" timeshift="7", Наше HD
+http://1.1usd.tv/ch131/mono.m3u8?token=1usdtv_klmnop.v2_JAqyrQATP6bUfE_gNYTvy8qvWhopSvGn_JYgO4OAIuJo8OvFP9FFHJ-x2LbSUvWok-PwMxqi30Oyy85BmVc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch139"  tvg-logo="http://1usd.tv/images/chIcons/139.png"   tvg-name="ch139" timeshift="7", Наше любимое HD
+http://1.1usd.tv/ch139/mono.m3u8?token=1usdtv_klmnop.v2_ZSHjtRnJonXecnGBteZBGzvfdmFVHU_Pd_1ZvUjjLCQvfXnWaX2-4WTDEzFccNDGfheFSfKaLTqPwmiOa2U
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch140"  tvg-logo="http://1usd.tv/images/chIcons/140.png"   tvg-name="ch140" timeshift="7", Душевное HD
+http://1.1usd.tv/ch140/mono.m3u8?token=1usdtv_klmnop.v2_4fjuXt2D4DmLHTBm2v3BPfIOEOfrG8XuXD5j3mvJm86QsoAOf3a9XmPZten0rxOdBu_WnvnRqmoogH9S9g4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch714"  tvg-logo="http://1usd.tv/images/chIcons/714.png"   tvg-name="ch714" timeshift="7", Наш Кинопоказ HD
+http://1.1usd.tv/ch714/mono.m3u8?token=1usdtv_klmnop.v2_myQxxscGhgfEz9CQcHXmbIV2wpCmMnHIE5NO0fN5Ezqt_oMBi3C5sybeRq0ld59AcFNsMJ6gd7lRJxLXjbk
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch589"  tvg-logo="http://1usd.tv/images/chIcons/589.png"   tvg-name="ch589" timeshift="7", Наше Мужское HD
+http://1.1usd.tv/ch589/mono.m3u8?token=1usdtv_klmnop.v2_I2zXeMzY-VaWhvbAfthErFxM84VPGVkw53xOGRT697aqPGMkCIQxq84te1xioJhLEPFBBdLtPAIlXZDieu4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch326"  tvg-logo="http://1usd.tv/images/chIcons/326.png"   tvg-name="ch326" timeshift="7", Bollywood HD
+http://1.1usd.tv/ch326/mono.m3u8?token=1usdtv_klmnop.v2_YMyCdOVNAZ51syxOtvL1UXQHjQvSGooytf7rshu2QH6aWRGu-6eK7Bcmg1WWKDWwCbAqxO7P6gpDfWDXylQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch459"  tvg-logo="http://1usd.tv/images/chIcons/459.png"   tvg-name="ch459" timeshift="7", Plan B HD
+http://1.1usd.tv/ch459/mono.m3u8?token=1usdtv_klmnop.v2_tD7PcFBl2z_DPqXO_n4YyEXs6oVFhaVD9ZFLyCu3UoLMZVAjaj-_DgB4V0geVCHrjJ3seg73Bf7RE9y5x7k
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch464"  tvg-logo="http://1usd.tv/images/chIcons/464.png"   tvg-name="ch464" timeshift="7", .Sci-Fi HD
+http://1.1usd.tv/ch464/mono.m3u8?token=1usdtv_klmnop.v2_S5LQR3hNw7GMOgON0L8_ZWig-fytA-SmQ9pXm4oRO-mZ9MO8_LU5E-0TAYes26-15paXzc6DS3PudAw9G_E
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch465"  tvg-logo="http://1usd.tv/images/chIcons/465.png"   tvg-name="ch465" timeshift="7", .Black HD
+http://1.1usd.tv/ch465/mono.m3u8?token=1usdtv_klmnop.v2_k0l8H5k_FEurd1QZ20dJvsa5eJg7s5xofCMhuFFZJzwz4UhLdLfQQ326agr9ACjblBx3e5kSRjmwySz6tXg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch070"  tvg-logo="http://1usd.tv/images/chIcons/70.png"   tvg-name="ch070" timeshift="7", .Red HD
+http://1.1usd.tv/ch070/mono.m3u8?token=1usdtv_klmnop.v2_ZGzABEHOdRTUwq1qwKUjHvXk_r3Spt6SuPeF2sZjFnYhAkxSVtflSR5YSHylTJsGiBmHneHJtg05H-QScg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch466"  tvg-logo="http://1usd.tv/images/chIcons/466.png"   tvg-name="ch466" timeshift="7", Кинопоказ HD
+http://1.1usd.tv/ch466/mono.m3u8?token=1usdtv_klmnop.v2_AbmxFS_uiwF2I4O3AMes4N5lWyS9z28Tf9ADDmCuSo-KueTpqOMP6M2LMWityzkZ4bXJl3EJPoa4PJVN_bI
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch467"  tvg-logo="http://1usd.tv/images/chIcons/467.png"   tvg-name="ch467" timeshift="7", Синема HD
+http://1.1usd.tv/ch467/mono.m3u8?token=1usdtv_klmnop.v2_ondGxqhPVK0Ab9EpQM4lN8jzr4RK-O5TO-5i7H4AeP_ZbOeqnzVPkg74ASQ0F5PcLd9E1YT_ZY7Jp6jajUQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch468"  tvg-logo="http://1usd.tv/images/chIcons/468.png"   tvg-name="ch468" timeshift="7", Страшное HD
+http://1.1usd.tv/ch468/mono.m3u8?token=1usdtv_klmnop.v2_XKvf15KLkWI9VmiDk54l6rIm0HWtoePZipCuyS812ivF4usjzPCF9JD5-OH6S-eWszH0VXj0gp2FHDAIQCo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch469"  tvg-logo="http://1usd.tv/images/chIcons/469.png"   tvg-name="ch469" timeshift="7", TV 21
+http://1.1usd.tv/ch469/mono.m3u8?token=1usdtv_klmnop.v2_HipkxdghPhsOe8xIco_YEbKXU6t0rufiW51meK7n8ynxFxGfTXlMAKCYIbNi4SAA42B0U76DYih4uAOWFUA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch501"  tvg-logo="http://1usd.tv/images/chIcons/501.png"   tvg-name="ch501" timeshift="7", Fan HD
+http://1.1usd.tv/ch501/mono.m3u8?token=1usdtv_klmnop.v2_HKuzH_cci2T8BHOcmcm5nIkmKiw89EJG27YTVEc_5dN6LIfX1LGATEw_up27MakQXfehk9dpOQkebPNFQQw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch505"  tvg-logo="http://1usd.tv/images/chIcons/505.png"   tvg-name="ch505" timeshift="7", Феникс+ Кино HD
+http://1.1usd.tv/ch505/mono.m3u8?token=1usdtv_klmnop.v2_i77sDCSulR_Tki0oI39gqV7L6MNbIh90rLEje4vRUACDXgZ5HGEgUaZAlnONHbvOqAY4fGFCCXpkNOsHZoU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch508"  tvg-logo="http://1usd.tv/images/chIcons/508.png"   tvg-name="ch508" timeshift="7", Ретро
+http://1.1usd.tv/ch508/mono.m3u8?token=1usdtv_klmnop.v2_Cb5KG9ID0TAhG65gv9835rNClq4FycJ_Hlf7d8Osqc-OpZFz4_lEmPARzWynhQsENL3IlLbLB_vgEnFn-Mo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch525"  tvg-logo="http://1usd.tv/images/chIcons/525.png"   tvg-name="ch525" timeshift="7", Hollywood HD
+http://1.1usd.tv/ch525/mono.m3u8?token=1usdtv_klmnop.v2_7dSQnlY7NPoyOti9EnV7rP90neZFV_r_Bd0Ljt0rPmWaW9BWV9HY9UQPvc0xCkHSe_bT3Xfyi6KAMSlez18
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1675"  tvg-logo="http://1usd.tv/images/chIcons/1675.png"   tvg-name="ch1675" timeshift="7", Hollywood
+http://1.1usd.tv/ch1675/mono.m3u8?token=1usdtv_klmnop.v2_qLeq4VuMSGUONUc_0AwvxQnJ8KAGcn_Oagl4PHCiiwvdPGGEVahmhPh31bz9yvA4-pBP6yp1P4QkTEcj7Jx-
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch535"  tvg-logo="http://1usd.tv/images/chIcons/535.png"   tvg-name="ch535" timeshift="7", Дорама HD
+http://1.1usd.tv/ch535/mono.m3u8?token=1usdtv_klmnop.v2_a0ORIajH85UI_FEMrSyKG_FtJahsssPO2KYatc2gczWjP30blrXq0gkLbtev1mNXimNQ2Kbzh8pvzKgKbLU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch585"  tvg-logo="http://1usd.tv/images/chIcons/585.png"   tvg-name="ch585" timeshift="7", Star Family HD
+http://1.1usd.tv/ch585/mono.m3u8?token=1usdtv_klmnop.v2_Rsf9BeW-bQRwCBWhG0WbvE9inUNDlHOOLN4witQMENHP1id_rhzcmdqwJJoi-Js-kP1W9vLcHWO29ohAIHc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch560"  tvg-logo="http://1usd.tv/images/chIcons/560.png"   tvg-name="ch560" timeshift="7", Индия HD
+http://1.1usd.tv/ch560/mono.m3u8?token=1usdtv_klmnop.v2_aa3eK16VXSE7XeI8rONx4b7CGK86sJbIprKmhu1k3qti7TYubk1Suv0eWesmcP8jQOyxEfpfC9bw_WPKAYk
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch604"  tvg-logo="http://1usd.tv/images/chIcons/604.png"   tvg-name="ch604" timeshift="7", Болт HD
+http://1.1usd.tv/ch604/mono.m3u8?token=1usdtv_klmnop.v2_2bIOR6gSq4r6_a5Xi8U8Xa__1ML0BpSc6C8MjJEuHxR2312SIwLSj3PXwfBGY4Bkz_18_w1U9TuDbS34yb4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch636"  tvg-logo="http://1usd.tv/images/chIcons/636.png"   tvg-name="ch636" timeshift="7", Мир сериала HD
+http://1.1usd.tv/ch636/mono.m3u8?token=1usdtv_klmnop.v2__9RCOz5hzhyQ7rJr1cpnJ_vMIa75CYMab-NfbeGXGEPnPbvKCGdaECgkE8u27MxvhkEfg9x5Mc4CvnD2e28
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch623"  tvg-logo="http://1usd.tv/images/chIcons/623.png"   tvg-name="ch623" timeshift="7", AMC HD
+http://1.1usd.tv/ch623/mono.m3u8?token=1usdtv_klmnop.v2_QjIlWGIbEcIozWgrNA5yuWpm0l2gmK_EiFUKrVhS09BHwzHRsfvHZQqRBMSUBKd3aBxp1K9lxBmTWMbP8ew
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch619"  tvg-logo="http://1usd.tv/images/chIcons/619.png"   tvg-name="ch619" timeshift="7", Киноман
+http://1.1usd.tv/ch619/mono.m3u8?token=1usdtv_klmnop.v2_PBCPXOTxCgTnW0vpTkQxgLvVQAfxonVb5OiHy4AnNt6zA8WOAkTU5aZTGbgTn2APiLI_RbIGg68mBvqe8-A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch681"  tvg-logo="http://1usd.tv/images/chIcons/681.png"   tvg-name="ch681" timeshift="7", Viasat Epic Drama
+http://1.1usd.tv/ch681/mono.m3u8?token=1usdtv_klmnop.v2_Pqm0RvvNekrzTg6CgnK4K9sisiJaCqHcgLFMjTM5mBdMHYxW0iZcfbtjHIUSxoCKK_Ms-3Jjyn9z5nYYxcA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch684"  tvg-logo="http://1usd.tv/images/chIcons/684.png"   tvg-name="ch684" timeshift="7", FilmBox+ Festival HD
+http://1.1usd.tv/ch684/mono.m3u8?token=1usdtv_klmnop.v2_kwuYrw6QXGw9DWkkSaFp35pfPEE7gf7aCIaeyV9afWIhwVIZcQSC_1rezJlE81MSt1iOimbwfo3jBCjq928
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch689"  tvg-logo="http://1usd.tv/images/chIcons/689.png"   tvg-name="ch689" timeshift="7", Блокбастер HD
+http://1.1usd.tv/ch689/mono.m3u8?token=1usdtv_klmnop.v2__QM9MFN85MsarV2_-r7XzeXmNa1rJv9JaYAxIm34JDlGwpYJRXjUVZgLmZPX8GZPbDUfnfb75YuxELel48I
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch690"  tvg-logo="http://1usd.tv/images/chIcons/690.png"   tvg-name="ch690" timeshift="7", Про Любовь HD
+http://1.1usd.tv/ch690/mono.m3u8?token=1usdtv_klmnop.v2_BZNXFHWq7paZzmlgNqcQSh2DE9i1y1MJvVdPuj02rMgIVEDBUFusXNpNfOKNLrsJeu0HqeBxzOwZB2kaE80
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch691"  tvg-logo="http://1usd.tv/images/chIcons/691.png"   tvg-name="ch691" timeshift="7", Хит HD
+http://1.1usd.tv/ch691/mono.m3u8?token=1usdtv_klmnop.v2_q5HLJMmosvqoVqgz1GCZutCZAkUZ5sWoaewtvpMkS6auAG2D_SK4IBhj-oz_9knlzLXcbg9PfRk56kgJ-Uo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch692"  tvg-logo="http://1usd.tv/images/chIcons/692.png"   tvg-name="ch692" timeshift="7", Камеди HD
+http://1.1usd.tv/ch692/mono.m3u8?token=1usdtv_klmnop.v2_uVn6znikdmhwUDMhn0oLK-CT8IYkZuDVDd8iuvxAkJt2XF5gG9QnGIWKNdyn3s-j7OAyP2kYtAvka8G4v3A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch703"  tvg-logo="http://1usd.tv/images/chIcons/703.png"   tvg-name="ch703" timeshift="7", День Победы HD
+http://1.1usd.tv/ch703/mono.m3u8?token=1usdtv_klmnop.v2_QK2iay-jx9V31P7ccC3mkBUHg4hKzU0SnQt2N-4T3xqyRkkosVQU-lp3TgQM7YE9NzYVi1yuSWZwyv1I5SY
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2615"  tvg-logo="http://1usd.tv/images/chIcons/2615.png"   tvg-name="ch2615" timeshift="7", Патриот
+http://1.1usd.tv/ch2615/mono.m3u8?token=1usdtv_klmnop.v2_DVMqoZyhXl-U2Xp08G_ycJLJZ_Cw_tVFrv3D49H-sXvlQqiFDJ7_3NHk88iRexrmbXeZTuUVWuVuKXG2kXjz
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch709"  tvg-logo="http://1usd.tv/images/chIcons/709.png"   tvg-name="ch709" timeshift="7", FlixSnip HD
+http://1.1usd.tv/ch709/mono.m3u8?token=1usdtv_klmnop.v2_UNzVCx4XZ3ZkrekUn3K85k60_ROdNLymMHRL3yL8ICeYfSVGfVefnv-qcjvlrrBJw-dA2cx7P7Gal_MXc5A
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch712"  tvg-logo="http://1usd.tv/images/chIcons/712.png"   tvg-name="ch712" timeshift="7", Shot TV HD
+http://1.1usd.tv/ch712/mono.m3u8?token=1usdtv_klmnop.v2_LxwAty1v681JMMzzNO-T6SZdCeQaZGkrkdjPQdb9BhQBQuhK1Pv0tRz3UuFLbOTj8WfFvKtT9R-Bv1EYuFE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch730"  tvg-logo="http://1usd.tv/images/chIcons/730.png"   tvg-name="ch730" timeshift="7", Trash HD
+http://1.1usd.tv/ch730/mono.m3u8?token=1usdtv_klmnop.v2_ACtqAtc0QSnLYpKkQrYAdqgxjV2wtcLm13gQABhdw3rSLO64tgE_pOo4eWF4A5c5ta79U7dyifQ6ctjFpyw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2069"  tvg-logo="http://1usd.tv/images/chIcons/2069.png"   tvg-name="ch2069" timeshift="7", Киноливинг HD
+http://1.1usd.tv/ch2069/mono.m3u8?token=1usdtv_klmnop.v2_r9Q2NeKfGTbyPore1xK78V3iLS0rSnOgOaeo51FJdHdGndvVKzR06kxb2eEdKTQeofKUvIXMqLqwjymfsfCO
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2077"  tvg-logo="http://1usd.tv/images/chIcons/2077.png"   tvg-name="ch2077" timeshift="7", Сапфир HD
+http://1.1usd.tv/ch2077/mono.m3u8?token=1usdtv_klmnop.v2_-q1rzraRlQ1hlbEEksEm3TXMtAaQ0IKTIfy32jhBVaN_-fAN2W4i8lHSTkH0xlrFBfyWW_6wvhDPrg0x9c44
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2079"  tvg-logo="http://1usd.tv/images/chIcons/2079.png"   tvg-name="ch2079" timeshift="7", Кинеко HD
+http://1.1usd.tv/ch2079/mono.m3u8?token=1usdtv_klmnop.v2_bDkGPVjBQunmfxYg8z0vOEeu1ExXuGoI1-Czx6UXT18LiGL9rKZ_tvKpYTIaQx9aJoQUKtCr-iysVJgWk1sL
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1878"  tvg-logo="http://1usd.tv/images/chIcons/1878.png"   tvg-name="ch1878" timeshift="7", Dizi
+http://1.1usd.tv/ch1878/mono.m3u8?token=1usdtv_klmnop.v2_SSndDBsihquXCKkRrCFbr-rd_lWBeYDr1vz0NRH1oNj5-b0muCspv1aJ_Luk_PpI2r79ramhfwBjoc6nJe7s
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch382"  tvg-logo="http://1usd.tv/images/chIcons/382.png"   tvg-name="ch382" timeshift="7", KION Хит HD
+http://1.1usd.tv/ch382/mono.m3u8?token=1usdtv_klmnop.v2_oxwAjgz_znFWRyw6YRxi7MJf7RyuERoNrJZD7-YSChkGqxaksBC1ly3FHGJ1y66TUfSV-mqhJbLTdNlbSes
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch383"  tvg-logo="http://1usd.tv/images/chIcons/383.png"   tvg-name="ch383" timeshift="7", VHS-ка HD
+http://1.1usd.tv/ch383/mono.m3u8?token=1usdtv_klmnop.v2_EaCR3iU_qaB522bSN-doKJkeBteVv37QMZrJqdy9UWAI04YqrnmurkKvrIEPFImyRmZIMq8Rtnvwy5_sRTQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3082"  tvg-logo="http://1usd.tv/images/chIcons/3082.png"   tvg-name="ch3082" timeshift="7", VHS-ка Сериал HD
+http://1.1usd.tv/ch3082/mono.m3u8?token=1usdtv_klmnop.v2_R2R09Iz1G3dgX1Nr5DxZLiFYPPIbEs_huI-dww5Yr3qRkHEFAcHyu_vagSahVMySXBqk3jyo94Vkjqu7yeVf
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1116"  tvg-logo="http://1usd.tv/images/chIcons/1116.png"   tvg-name="ch1116" timeshift="7", 4Ever Cinema HD
+http://1.1usd.tv/ch1116/mono.m3u8?token=1usdtv_klmnop.v2_bu1UuMaaKDtwn46kjJqDGFrMoM1121wetgxogsvNIZ2NN5lotlrxTilTsIK-so2GWAeeyOJm3gvqMezovSA4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch384"  tvg-logo="http://1usd.tv/images/chIcons/384.png"   tvg-name="ch384" timeshift="7", 4ever Drama HD
+http://1.1usd.tv/ch384/mono.m3u8?token=1usdtv_klmnop.v2_6btr-Q87v-8AutkNFA2iNcPmdkRJQkFsMmlfuC9A3fK1PVW58uT4ryaEf1yQhc0OlZp8hBh0oODPRyBcXHQ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch385"  tvg-logo="http://1usd.tv/images/chIcons/385.png"   tvg-name="ch385" timeshift="7", 4ever Theater HD
+http://1.1usd.tv/ch385/mono.m3u8?token=1usdtv_klmnop.v2_bfoKUWDT86V4vIYmmAYD_Ssoi0sAzOpTJk4hPI6-0TZjyxt0bSJHB28Tw3ZX3JIY2FKmFfEAv4jKS7a9Edg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3310"  tvg-logo="http://1usd.tv/images/chIcons/3310.png"   tvg-name="ch3310" timeshift="7", 911 HD
+http://1.1usd.tv/ch3310/mono.m3u8?token=1usdtv_klmnop.v2_P-LGBFTgcc7pdtnRNXRCcXXYeB1pmJ95Vnf2wq25JG1YM4Yk-6-OmMVGgbfk-tjsI_eDSanjoiTL0eX9PWKe
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3311"  tvg-logo="http://1usd.tv/images/chIcons/3311.png"   tvg-name="ch3311" timeshift="7", Кино24
+http://1.1usd.tv/ch3311/mono.m3u8?token=1usdtv_klmnop.v2_4cTVdbBTyN3y4hUSyeAoxpZNG-IwH21h680AD97ZPGDnWsyWDjQZBwnT2yCVCjWWmOLHLezrP70oXTMqsqWX
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3312"  tvg-logo="http://1usd.tv/images/chIcons/3312.png"   tvg-name="ch3312" timeshift="7", Лавстори HD
+http://1.1usd.tv/ch3312/mono.m3u8?token=1usdtv_klmnop.v2_1BsUpPpB4xhudDt9G4rvdOp1yrD9n2ORuYVKQ2-5-F4HXWxOLQA5R0IF2ObHSjkPFiYnjLEUAId-guIUMpql
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3313"  tvg-logo="http://1usd.tv/images/chIcons/3313.png"   tvg-name="ch3313" timeshift="7", Sumiko HD
+http://1.1usd.tv/ch3313/mono.m3u8?token=1usdtv_klmnop.v2_OmRVE_n7y1107fkLGX0scLGe5aCKUOe_taVbKzEinGlHeAmakkNbdpknLk7eyvnds3A1warT6JgO9_HxFBVm
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3314"  tvg-logo="http://1usd.tv/images/chIcons/3314.png"   tvg-name="ch3314" timeshift="7", Silk Way Cinema HD
+http://1.1usd.tv/ch3314/mono.m3u8?token=1usdtv_klmnop.v2_wm2eNJ9V2ExSLz1-giDRR0G2iD7Bm1lY7aPyaI6WtUqGu5kuDBvqb_fMoaaJkq-2VNsgUWOXbUf3WL4zScar
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1000"  tvg-logo="http://1usd.tv/images/chIcons/1000.png"   tvg-name="ch1000" timeshift="3", BCU Comedy HD
+http://1.1usd.tv/ch1000/mono.m3u8?token=1usdtv_klmnop.v2_V40euyLmy_tEYrUq-Xchuf8sETiSO8l0-bfLFaqWl5s4vztQZuQ011r4RIaCFV1Js3O4oeMfIAqpFRdWuhh4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch773"  tvg-logo="http://1usd.tv/images/chIcons/773.png"   tvg-name="ch773" timeshift="3", BCU Fantastic HD
+http://1.1usd.tv/ch773/mono.m3u8?token=1usdtv_klmnop.v2_yHvsRSuBW9hnKtMA9W2MpeiIoUqNyHsrkoI49iL40hmaWozylxIedEfYT0jQGS7bkwYE9BL7MWxmymXfsAk
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch835"  tvg-logo="http://1usd.tv/images/chIcons/835.png"   tvg-name="ch835" timeshift="3", BCU Stars HD
+http://1.1usd.tv/ch835/mono.m3u8?token=1usdtv_klmnop.v2_o_63XDWl7rkSrshu1NbgB6HnI2oC4azALTm4jQ01d3T3UJ5vJQAFjQ30i71fF1017QPRWj1k6hlomWKJt7c
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch785"  tvg-logo="http://1usd.tv/images/chIcons/785.png"   tvg-name="ch785" timeshift="3", BCU Reality HD
+http://1.1usd.tv/ch785/mono.m3u8?token=1usdtv_klmnop.v2_I9HJ4OOsBIeCGQ0MkRv9ulhSYjz7fsgd5yAuYjOLjxoBlNwikeWkxVObzWcHVwrXnl5h5gE0yEK4RaWzDXU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2743"  tvg-logo="http://1usd.tv/images/chIcons/2743.png"   tvg-name="ch2743" timeshift="3", BCU Reality OLD HD
+http://1.1usd.tv/ch2743/mono.m3u8?token=1usdtv_klmnop.v2_g73AQ95aly21gCu81wQaNdCcoMnEF_ah170i9bOXqsDqsHVbVEdijE7urm3zrUWBp0T9A_w2fbxxTYSXZv7a
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch778"  tvg-logo="http://1usd.tv/images/chIcons/778.png"   tvg-name="ch778" timeshift="3", BCU Premiere HD
+http://1.1usd.tv/ch778/mono.m3u8?token=1usdtv_klmnop.v2_cwqObQsX1IBW_8ViQ5o8X_ypjeNVCXUbzEBjGrfbjN3Ej1oxQkEp93O6RX6ZpC_CSZ31Tw-twQabT4k-uF8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch782"  tvg-logo="http://1usd.tv/images/chIcons/782.png"   tvg-name="ch782" timeshift="3", BCU Premiere 1 HD
+http://1.1usd.tv/ch782/mono.m3u8?token=1usdtv_klmnop.v2_gkUj35_FsukP9RS19wTGKWIdjqUwnizhvxxluIihk8MfQHk8UXajtWDS8KK9lX4gL3akAVojlI5xsdG6yJU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch783"  tvg-logo="http://1usd.tv/images/chIcons/783.png"   tvg-name="ch783" timeshift="3", BCU Premiere 2 HD
+http://1.1usd.tv/ch783/mono.m3u8?token=1usdtv_klmnop.v2_paWUnFHPIsPtqyS_OCpkYeN2I_DSNFhxp2d-c796wwt-3Cr-2KUoQsJPZopIH_FvXcRfMkt71kEzMAL3gPs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch784"  tvg-logo="http://1usd.tv/images/chIcons/784.png"   tvg-name="ch784" timeshift="3", BCU Premiere 3 HD
+http://1.1usd.tv/ch784/mono.m3u8?token=1usdtv_klmnop.v2_CFSQyfzz_Txx6LId1afdzQkcxqyz9oQKYNPrqtm6FXj9d62ZdFVAgT2pKNK4hYamIuiEPXIMtaJ-3GSHOEE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2744"  tvg-logo="http://1usd.tv/images/chIcons/2744.png"   tvg-name="ch2744" timeshift="3", BCU Russia 90s HD
+http://1.1usd.tv/ch2744/mono.m3u8?token=1usdtv_klmnop.v2_G_zwtrmiOfZIUMJO5rH80Vld73pxKe8MTXTH5J4IWPMc2uLvBqxJh8_-Hrg0rAk4Px98JJvh-KsZ51ZJgDQ5
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch781"  tvg-logo="http://1usd.tv/images/chIcons/781.png"   tvg-name="ch781" timeshift="3", BCU VHS HD
+http://1.1usd.tv/ch781/mono.m3u8?token=1usdtv_klmnop.v2_vico3vkUtwstbev75y_v8RXJqJnW7yeVMJCaquV0JbjPBD9YMqiqdA4MgBdUTxCEmCUFfgXFUSzIGkCbKWo
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch788"  tvg-logo="http://1usd.tv/images/chIcons/788.png"   tvg-name="ch788" timeshift="3", BCU RUSerial HD
+http://1.1usd.tv/ch788/mono.m3u8?token=1usdtv_klmnop.v2_1wWSR_9WoBvDwkE2QARZSxfUTeX5vD2Sk4pN8fJ5GmjRyAODtTcm6_viAc0ydefUM5_O10IpH3eYn2O5y_8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch790"  tvg-logo="http://1usd.tv/images/chIcons/790.png"   tvg-name="ch790" timeshift="3", BCU Media HD
+http://1.1usd.tv/ch790/mono.m3u8?token=1usdtv_klmnop.v2_p8EBbyMiqVMd-xeMRpnrhjgAyEmL-n9E8Ya0EdTIqAgy0NaoWa-octcU20GT4JVz7phuSClfgQQGxM5Ne68
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch590"  tvg-logo="http://1usd.tv/images/chIcons/590.png"   tvg-name="ch590" timeshift="3", BCU Media OLD
+http://1.1usd.tv/ch590/mono.m3u8?token=1usdtv_klmnop.v2_fF1_RWhndwGqGzi83G0BKWcKj00Yk5c9ug6cF_nOzw12dZHiF1fAQ0dXD5aIdnyBCgvMM1zggYxFexvTtBg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1429"  tvg-logo="http://1usd.tv/images/chIcons/1429.png"   tvg-name="ch1429" timeshift="3", BCU TruMotion HD
+http://1.1usd.tv/ch1429/mono.m3u8?token=1usdtv_klmnop.v2_FdzsG5HanxLije_qtek3HkjCM7vrtFPrzqKFri2CkA61O6_1r1WtohUqh4Q-721gA-Tu8GkqlJotK-Yghdo8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1444"  tvg-logo="http://1usd.tv/images/chIcons/1444.png"   tvg-name="ch1444" timeshift="3", BCU Survival HD
+http://1.1usd.tv/ch1444/mono.m3u8?token=1usdtv_klmnop.v2_yukIKl9lOsf49Y_MRVcX9uycTjdumOLYvI9Si-P5pjICjRn3qOmO3_qTz2exTHK0HaxD3S_SuxvicgnJ4kaU
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1445"  tvg-logo="http://1usd.tv/images/chIcons/1445.png"   tvg-name="ch1445" timeshift="3", BCU Survival OLD
+http://1.1usd.tv/ch1445/mono.m3u8?token=1usdtv_klmnop.v2_BuhK9woM__a2klZ6cFZ7igprgbbW7Z8IbnDVgwNqgprmlUAL365RepBrEI3Qtsjv8Cx4tIArTMQC58I02JMp
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1030"  tvg-logo="http://1usd.tv/images/chIcons/1030.png"   tvg-name="ch1030" timeshift="3", CineMan
+http://1.1usd.tv/ch1030/mono.m3u8?token=1usdtv_klmnop.v2_QPEwB2J1qPqU9iuDIwrmIjMmpG-LNPqMrzqgPhDlVbs1WPB1nm5julcCa_1jcpcimnyqWHvAhgoUecNLr6k7
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2142"  tvg-logo="http://1usd.tv/images/chIcons/2142.png"   tvg-name="ch2142" timeshift="3", CineMan Premium
+http://1.1usd.tv/ch2142/mono.m3u8?token=1usdtv_klmnop.v2_SDCT7YbZV0Rli0SBdxybepBIYMDNo2V8Lj-1peiCjf4Ui84n66a2JeBlk9MzSoSzaNsdz31jEzqt8Ot3BqXh
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1031"  tvg-logo="http://1usd.tv/images/chIcons/1031.png"   tvg-name="ch1031" timeshift="3", CineMan Top
+http://1.1usd.tv/ch1031/mono.m3u8?token=1usdtv_klmnop.v2_8b5YJtE0ZWUVu7pXAQYqgNhmQ-wqTIyHTs02ud8hy6Cefrj5JdODKxH88hknS-fKlykap_G3oSDSxYmMwxFO
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1032"  tvg-logo="http://1usd.tv/images/chIcons/1032.png"   tvg-name="ch1032" timeshift="3", CineMan Action
+http://1.1usd.tv/ch1032/mono.m3u8?token=1usdtv_klmnop.v2_uncMODKiYX5pjbeKfZJIa-rP9VNvLw_A7M1riSQuKor2Xmry2Gu0JGx11J3MW-HcoH_Iw04dFJPPeurhlgFk
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1033"  tvg-logo="http://1usd.tv/images/chIcons/1033.png"   tvg-name="ch1033" timeshift="3", CineMan Thriller
+http://1.1usd.tv/ch1033/mono.m3u8?token=1usdtv_klmnop.v2_p-fq_oCAC8s4KP7xTdqsZYXDJNEx-DkhuEH-YvP4t2XJAhpvkp4pEE2jP_7pgPMNZdabM5ZdNBnADguy98ye
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1074"  tvg-logo="http://1usd.tv/images/chIcons/1074.png"   tvg-name="ch1074" timeshift="3", CineMan Катастрофы
+http://1.1usd.tv/ch1074/mono.m3u8?token=1usdtv_klmnop.v2_boOogMohxzvCPA1_AGrPiqTd9LExVbPWKPv5pIEA7zh9NyVKJsxRfCrlGSqkSYb3iJ0gWTK2TioSPsUx9zxS
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1034"  tvg-logo="http://1usd.tv/images/chIcons/1034.png"   tvg-name="ch1034" timeshift="3", CineMan Melodrama
+http://1.1usd.tv/ch1034/mono.m3u8?token=1usdtv_klmnop.v2_Svw4BqJNVPz57nG8jWPyHZ4_htZ7n9Mh6wKxtGqkbIfN2UHFRpNjcRiSOtvq6gwz_HaLy_m0_XRI7ekRoDyN
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1035"  tvg-logo="http://1usd.tv/images/chIcons/1035.png"   tvg-name="ch1035" timeshift="3", CineMan Marvel
+http://1.1usd.tv/ch1035/mono.m3u8?token=1usdtv_klmnop.v2_1wjk0ZZzSJAX-CtRPmI7cTCgBaNM6BbDZ7Oc40aeVdV-zOuIjOECTwaIs1o_IWU4Nx2LOA--MPICi4PXnYjN
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1036"  tvg-logo="http://1usd.tv/images/chIcons/1036.png"   tvg-name="ch1036" timeshift="3", CineMan Ужасы
+http://1.1usd.tv/ch1036/mono.m3u8?token=1usdtv_klmnop.v2_A6t3pODWT92aQnjOz5vy4srNJfVaBndSZumHpibHzrXoXHyo_c7WEEpfxkDyzjMwKFhVchXJufgKyiMMCyXx
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1037"  tvg-logo="http://1usd.tv/images/chIcons/1037.png"   tvg-name="ch1037" timeshift="3", CineMan Комедия
+http://1.1usd.tv/ch1037/mono.m3u8?token=1usdtv_klmnop.v2_nIETiDMdsrCYw5pDoqBN2KhKMdRc_qqxfptVpbfNqPl84f_Hij3u5GvLH7dFZEJQTMncWlojc3JT23IQ0Loh
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1038"  tvg-logo="http://1usd.tv/images/chIcons/1038.png"   tvg-name="ch1038" timeshift="3", CineMan VHS
+http://1.1usd.tv/ch1038/mono.m3u8?token=1usdtv_klmnop.v2_endLsGs9ejZOuFmxtZnIMWcHVszKlmSaezdQlUbCrrXIMUxn_P39q533wgPhNlaovc9PcWlxlyK6BSu5MH3k
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1039"  tvg-logo="http://1usd.tv/images/chIcons/1039.png"   tvg-name="ch1039" timeshift="3", CineMan РуКино
+http://1.1usd.tv/ch1039/mono.m3u8?token=1usdtv_klmnop.v2_6cvF4w5cGI7ViU6jANmC_wB7p7KUoktW31LYBncvAVwbWcCkv4FH-q039gbK-kPSozvPVqwd0QzIBdsJxX3w
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1040"  tvg-logo="http://1usd.tv/images/chIcons/1040.png"   tvg-name="ch1040" timeshift="3", CineMan Сваты
+http://1.1usd.tv/ch1040/mono.m3u8?token=1usdtv_klmnop.v2_XxZwlSTMXNPJz777quVUMV0hZTXThJwpqjO-9iK6px35uOvAC1Su5VhM_2O0hZa2tPMMAe5he4zrhykJPoI7
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1325"  tvg-logo="http://1usd.tv/images/chIcons/1325.png"   tvg-name="ch1325" timeshift="3", CineMan Ментовские войны
+http://1.1usd.tv/ch1325/mono.m3u8?token=1usdtv_klmnop.v2_kzZF9T_VzSSK3WfQ1K8Ef5OZ6zZKIMRVAX26JssmtO8ZjzHv_cr0jK9eIPKtSEPq8klteqlj6UbJ29UWyorb
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1326"  tvg-logo="http://1usd.tv/images/chIcons/1326.png"   tvg-name="ch1326" timeshift="3", CineMan ПёС
+http://1.1usd.tv/ch1326/mono.m3u8?token=1usdtv_klmnop.v2_wxX9cncDb10Z5SZcYCbTeaBS4UiaxkIRz0fsev9VIrjiZ3aXrA_sKMp0XxgD3rqa6uqTb-hWzcWIIpoxEbHR
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1327"  tvg-logo="http://1usd.tv/images/chIcons/1327.png"   tvg-name="ch1327" timeshift="3", CineMan Лесник
+http://1.1usd.tv/ch1327/mono.m3u8?token=1usdtv_klmnop.v2_W07t229CCz18m-DehdJ7ewnACHFLIaUMX0FglsQrDE3DOkbrplivrcDMWgy34g96hZazEJHAIb3z2SjgVx_V
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1622"  tvg-logo="http://1usd.tv/images/chIcons/1622.png"   tvg-name="ch1622" timeshift="3", CineMan Скорая помощь
+http://1.1usd.tv/ch1622/mono.m3u8?token=1usdtv_klmnop.v2_vfKGkWpZgtBhwcb73v7RDa_Gdodg1giri2blJC9-ILAMuDdQH3IHVe5Y5ztonwWmx976iw5HyaUExkGL1Ppe
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2067"  tvg-logo="http://1usd.tv/images/chIcons/2067.png"   tvg-name="ch2067" timeshift="3", CineMan Miniseries
+http://1.1usd.tv/ch2067/mono.m3u8?token=1usdtv_klmnop.v2_mfTLdK7lLJxIS9ijbrbj7w27k19GuD2sBe9FiOB1bKG-8ZX6qkPNg-JkorTqtFB0Ub5-Swq1cgVZNylIMlu4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2748"  tvg-logo="http://1usd.tv/images/chIcons/2748.png"   tvg-name="ch2748" timeshift="3", CineMan Криминальные Сериалы
+http://1.1usd.tv/ch2748/mono.m3u8?token=1usdtv_klmnop.v2_aYr_BREVOWf4RnJ2hXs8jxu4thUXiVOdr3QsJRyPnPXe1H2suxKlueuQk-TcDWZ8oFeS1kl7OaA7yeiS4cej
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2925"  tvg-logo="http://1usd.tv/images/chIcons/2925.png"   tvg-name="ch2925" timeshift="3", CineMan Комедийные сериалы
+http://1.1usd.tv/ch2925/mono.m3u8?token=1usdtv_klmnop.v2_wP7l2M7nuwfbfNTqN6wqcgZmXVcoFPZmUZLZvqjEVaclMLjYmyh4YuIloA-_l3U3fFklVKgCBNQ5kROQZ31M
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3131"  tvg-logo="http://1usd.tv/images/chIcons/3131.png"   tvg-name="ch3131" timeshift="3", CineMan Военные Сериалы
+http://1.1usd.tv/ch3131/mono.m3u8?token=1usdtv_klmnop.v2_-kRCy8nok5E50p1LqZ7kcSDpAoEJ3ICL3qyIadgH0FL1V_J9ctOblGy_uxi-1MImEnmY0tMwXcce93PEQjnw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2866"  tvg-logo="http://1usd.tv/images/chIcons/2866.png"   tvg-name="ch2866" timeshift="3", CineMan СССР
+http://1.1usd.tv/ch2866/mono.m3u8?token=1usdtv_klmnop.v2_cI7mIlm5zxPszvUKmfNCcQhp-ZsA_NL4DRu5N4I0mRAKMXZeRlYLuYAbCHlUHodOdGxLiCzI90dB7ostbXBc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1288"  tvg-logo="http://1usd.tv/images/chIcons/1288.png"   tvg-name="ch1288" timeshift="3", MS Crime HD
+http://1.1usd.tv/ch1288/mono.m3u8?token=1usdtv_klmnop.v2_w3PiOdd2sfz20hsEqjxpmOGA_L6mJvXrmXG5WuL_TpM121GjWqSlT3J3ZNYR8nfGUWW5vqrPZQMs1Grl_ux3
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1289"  tvg-logo="http://1usd.tv/images/chIcons/1289.png"   tvg-name="ch1289" timeshift="3", MS Prisons HD
+http://1.1usd.tv/ch1289/mono.m3u8?token=1usdtv_klmnop.v2_qJXZMjnLRwBdM06P3_0j3nrjPPqyR8gZSDBh5pFWfob5S3NXOccpX-9tEKkgFxKXcGoro2t1d0ry2d2O-ECc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1291"  tvg-logo="http://1usd.tv/images/chIcons/1291.png"   tvg-name="ch1291" timeshift="3", MS Young Blood HD
+http://1.1usd.tv/ch1291/mono.m3u8?token=1usdtv_klmnop.v2_03CjetHH7zty77SG7JpaC2KAdEzzlRqe_MHuqpiuFQg75lWgDUq2b-NdbEdTbO9sOjBU7bI2a5mY6ZvoTBAT
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1297"  tvg-logo="http://1usd.tv/images/chIcons/1297.png"   tvg-name="ch1297" timeshift="3", Yosso TV Grand
+http://1.1usd.tv/ch1297/mono.m3u8?token=1usdtv_klmnop.v2_B1tZUbJwdQCXwkl22e4LMMuycCoM2mA5gfn0LQGeYmRw1iNWLhiB4ypWBgruD7Q-ctdqhEg4Wwgs8CqBX2a8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1298"  tvg-logo="http://1usd.tv/images/chIcons/1298.png"   tvg-name="ch1298" timeshift="3", Yosso TV VHS
+http://1.1usd.tv/ch1298/mono.m3u8?token=1usdtv_klmnop.v2_pMt9P8nV4vI0MM3ciaOVilj5xPs4vlpJJKx9BzaAfKcRLgL3m5m_Cj5a6PahOoFr9OVv2x-uMYyxJUUwuU_p
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1300"  tvg-logo="http://1usd.tv/images/chIcons/1300.png"   tvg-name="ch1300" timeshift="3", Yosso TV Русские Фильмы
+http://1.1usd.tv/ch1300/mono.m3u8?token=1usdtv_klmnop.v2_sxYI7Ef5tK_50dXe1Oh_dHntQZHggKnn9JXn9vD_w8KaMVt-Q18QcBIMSQXBqO4m9YkQ--7FYf-qgdG4QUsf
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1301"  tvg-logo="http://1usd.tv/images/chIcons/1301.png"   tvg-name="ch1301" timeshift="3", Yosso TV Советские Фильмы
+http://1.1usd.tv/ch1301/mono.m3u8?token=1usdtv_klmnop.v2_i7XSjzdj6eD3TwQiHVqtuyoDucHnmNg_mIcGpooty31ZK0eG6iF_hrxvqlNvYnwWTyauCG6sb3GdnHqcUGjM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1303"  tvg-logo="http://1usd.tv/images/chIcons/1303.png"   tvg-name="ch1303" timeshift="3", Yosso TV New Кино
+http://1.1usd.tv/ch1303/mono.m3u8?token=1usdtv_klmnop.v2_tPMBcXzje5-exU9HFY-eK_qvPS7s8C0kVVHJSuWJnw53t1_jb3Jd8u36INonAhHjuOYRgCIIVMdkxT_NXrDs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1306"  tvg-logo="http://1usd.tv/images/chIcons/1306.png"   tvg-name="ch1306" timeshift="3", Yosso TV Трагичное
+http://1.1usd.tv/ch1306/mono.m3u8?token=1usdtv_klmnop.v2_Z7zElB9RbQnt8Ww0pAZmsK6ZpmkRa3v9M811NP3vm-hbZKlix5FSVB3NisxFFsrBk_3DTodFb7itLy-n3FHO
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1307"  tvg-logo="http://1usd.tv/images/chIcons/1307.png"   tvg-name="ch1307" timeshift="3", Yosso TV Забавное
+http://1.1usd.tv/ch1307/mono.m3u8?token=1usdtv_klmnop.v2_bomRRhL-aBLdwI7d2VHaGIUB4Ns8JkX8TTrl6Wnterple0dknDiASsWHyMGLYCrVVwbcrx_Nstc2BlddRbsO
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1308"  tvg-logo="http://1usd.tv/images/chIcons/1308.png"   tvg-name="ch1308" timeshift="3", Yosso TV Best
+http://1.1usd.tv/ch1308/mono.m3u8?token=1usdtv_klmnop.v2_nepxOmeyIVBnK-KZDdHOUdOyJQBI4Z-1dt0e4l7gLs-IZkQ5z6sXwvMtDw6qZullFiXGwT8A__xPXBe4Xy2p
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1309"  tvg-logo="http://1usd.tv/images/chIcons/1309.png"   tvg-name="ch1309" timeshift="3", Yosso TV Ковбойское
+http://1.1usd.tv/ch1309/mono.m3u8?token=1usdtv_klmnop.v2_mbTp-dU8lchpAZewKSlc8O77kTktNJZnS0hQ0vUVM6DW2E5xhF_f7VjsT1wyiVCRB3i-610HTnvmxFbvGj-l
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1310"  tvg-logo="http://1usd.tv/images/chIcons/1310.png"   tvg-name="ch1310" timeshift="3", Yosso TV Adrenaline
+http://1.1usd.tv/ch1310/mono.m3u8?token=1usdtv_klmnop.v2_mRqIHXqf8NG_2QGuRlEj-b-NJ3Ezjkw8q2Y3xs6A2TMNxaKo5FPlzrLjVCtanXjX_R36E9n-cq23qFYvZq46
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1311"  tvg-logo="http://1usd.tv/images/chIcons/1311.png"   tvg-name="ch1311" timeshift="3", Yosso TV Oblivion
+http://1.1usd.tv/ch1311/mono.m3u8?token=1usdtv_klmnop.v2_ybhbCBloY3FsiLghH1fn49qjVk2KFHs_XILtEpJn2bxXmXR20fwg835on0Yc0ecFOCnt6VHWg95irH_7kZS-
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1312"  tvg-logo="http://1usd.tv/images/chIcons/1312.png"   tvg-name="ch1312" timeshift="3", Yosso TV Adventure
+http://1.1usd.tv/ch1312/mono.m3u8?token=1usdtv_klmnop.v2_z_F19iQGnL5Xx4_LzWDUzTLMKxhFejaG_GpeGxsQplJhQcQ_IzhKM6y_iXWCCqfmMxJcESIQJ_48nGxdPtup
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1313"  tvg-logo="http://1usd.tv/images/chIcons/1313.png"   tvg-name="ch1313" timeshift="3", Yosso TV Thriller
+http://1.1usd.tv/ch1313/mono.m3u8?token=1usdtv_klmnop.v2_IkwThna6Lo0TfpU0GbIdKuTb5axm_amBGh1jmKom-jgaZfGL3l_EHHGWzjy-HQ_6FK4YN1cVt1gPwWHQDaf5
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2062"  tvg-logo="http://1usd.tv/images/chIcons/2062.png"   tvg-name="ch2062" timeshift="3", Yosso TV Мелодрама
+http://1.1usd.tv/ch2062/mono.m3u8?token=1usdtv_klmnop.v2_MueA3381AmMLMutQQ2koyE7misjrsmR4YPiRa6lWDqsS5K4BxagF-2zfjrJcNmz89VnPdMoUN8nmEzjL0psG
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2455"  tvg-logo="http://1usd.tv/images/chIcons/2455.png"   tvg-name="ch2455" timeshift="3", Yosso TV Netflix
+http://1.1usd.tv/ch2455/mono.m3u8?token=1usdtv_klmnop.v2_AAuR3A8qhRg-SA4CMDfFaVT7l8wHcUE8_VRfJbPxbRXrpWtZiYzPyO88r0GKD8l7YfrKO5r9AYO2uEy87K4Z
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2457"  tvg-logo="http://1usd.tv/images/chIcons/2457.png"   tvg-name="ch2457" timeshift="3", Yosso TV Best 60fps
+http://1.1usd.tv/ch2457/mono.m3u8?token=1usdtv_klmnop.v2_fMyAH8WrlyHQSrDRndW4eh1PUVtxJxOfytXjhH06mY72Lba3adit2dqAYsDw3aCR4onJpSsf8dMOSkY5YXlD
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3182"  tvg-logo="http://1usd.tv/images/chIcons/3182.png"   tvg-name="ch3182" timeshift="3", Yosso TV Best Box 60fps
+http://1.1usd.tv/ch3182/mono.m3u8?token=1usdtv_klmnop.v2_gQ3kzhDFgtpwiOC8OpNtIfU_-CA0YwMBhM0CbdJftVYTY3Q0N896tbo0yaXjmoOsEb_CiUk47cjJxOxpIeN2
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1315"  tvg-logo="http://1usd.tv/images/chIcons/1315.png"   tvg-name="ch1315" timeshift="3", Yosso TV C-Marvel
+http://1.1usd.tv/ch1315/mono.m3u8?token=1usdtv_klmnop.v2_vsw95OGfYe_2ylsJOFZ6BxJgRMgteucSk52NVjBfDfr99OdDNffd3F4QM7dgTzMXk_tbb2ld3Iw7F4bzst3V
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1001"  tvg-logo="http://1usd.tv/images/chIcons/1001.png"   tvg-name="ch1001" timeshift="3", Yosso TV C-Inquest
+http://1.1usd.tv/ch1001/mono.m3u8?token=1usdtv_klmnop.v2_X1oCC3_xg56CJj5cHqsBvoc1Bfh6xskgiFyJXJQ95OWMtxp9pkh48tuv56EG609PVIrBwhoqS98LY5NHtRFZ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1002"  tvg-logo="http://1usd.tv/images/chIcons/1002.png"   tvg-name="ch1002" timeshift="3", Yosso TV C-Comedy
+http://1.1usd.tv/ch1002/mono.m3u8?token=1usdtv_klmnop.v2_kzHJ_RQTwojdGZaatfvfcd1gvA2F90hHRg36iU-inLM8uu3lpgGbcGTrygUWxIwjB6Eg0YqxTsbDN2GIcS9C
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1575"  tvg-logo="http://1usd.tv/images/chIcons/1575.png"   tvg-name="ch1575" timeshift="3", Yosso TV C-History HD
+http://1.1usd.tv/ch1575/mono.m3u8?token=1usdtv_klmnop.v2_ACdIRcDu9OT-x6yhUMuXoX1j3NP491DY9jWBda0CZI66SfWIWxdpHU2YO-3IZI1qCwARtyBkLAcwMubUwbo_
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch394"  tvg-logo="http://1usd.tv/images/chIcons/394.png"   tvg-name="ch394" timeshift="3", Yosso TV C-Holiday
+http://1.1usd.tv/ch394/mono.m3u8?token=1usdtv_klmnop.v2_J9WXMNwowXfhinE6CeH6LzQbtARFktMnn4sxryiDT-7Hk7XWne-oyeDvMux9xb5F-6-Rdgge4JbsZCDNCqA
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1556"  tvg-logo="http://1usd.tv/images/chIcons/1556.png"   tvg-name="ch1556" timeshift="3", Magic Action
+http://1.1usd.tv/ch1556/mono.m3u8?token=1usdtv_klmnop.v2_hbVAsPGrbhExbYodP8kame4I9W9kuMPkXLr2gF7Ne0xZghUs2yxyLt3YoacdFcKnZdaII7lA77uu9wr9OSJ2
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2203"  tvg-logo="http://1usd.tv/images/chIcons/2203.png"   tvg-name="ch2203" timeshift="3", Magic Adventure
+http://1.1usd.tv/ch2203/mono.m3u8?token=1usdtv_klmnop.v2_KdpspWreeZiAFb6cK1SelRWZHXD9x0RPXcwg26C5Swuqe-95K7kNQ_fvYrDym9XBFHlQsJd7jrNV750WbK51
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1557"  tvg-logo="http://1usd.tv/images/chIcons/1557.png"   tvg-name="ch1557" timeshift="3", Magic Comedy
+http://1.1usd.tv/ch1557/mono.m3u8?token=1usdtv_klmnop.v2_brCkTX-kNbt8HEeDxe6_Zeyspwu1ZCmCPx7M_xhgy0x-aTAxE1LO2bWmrvGZ5Au-1hDcMuOZRbkZb-yQlyIw
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1559"  tvg-logo="http://1usd.tv/images/chIcons/1559.png"   tvg-name="ch1559" timeshift="3", Magic Galaxy
+http://1.1usd.tv/ch1559/mono.m3u8?token=1usdtv_klmnop.v2_CccDwE_6kUHKRSDPQdP75vT7b3fy6ZDQPukzTm611-F7WargicXRWe4eQN6eBU9cPUtGILRuDIXlL8K-zmti
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1560"  tvg-logo="http://1usd.tv/images/chIcons/1560.png"   tvg-name="ch1560" timeshift="3", Magic Horror
+http://1.1usd.tv/ch1560/mono.m3u8?token=1usdtv_klmnop.v2_bhQ6ajR2KGMh68uOrobxCX-KWWJLKiqBUxfUhGuQLUfJ8B0QVq2LmxK3eJA4XtSjzH9SezYuDi1q7z4jDchK
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch992"  tvg-logo="http://1usd.tv/images/chIcons/992.png"   tvg-name="ch992" timeshift="3", Magic Russian
+http://1.1usd.tv/ch992/mono.m3u8?token=1usdtv_klmnop.v2_KmgNw2oTejxPzBc3mu_4-X1cWgUil-4FpTMcGkLBTIo2OO7jcq-7PUKFDf5EHP16baLcD6AhR1r6WDg4DiE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1561"  tvg-logo="http://1usd.tv/images/chIcons/1561.png"   tvg-name="ch1561" timeshift="3", Magic Karate
+http://1.1usd.tv/ch1561/mono.m3u8?token=1usdtv_klmnop.v2_2GPIvIJZFoc8xw6NC7pTLam2YN-WyVvQhNk_y3u1ZV3vBpRguT1Iv1fsYAnStc-Rs9fLAjLiE9P77z7jOQDT
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1562"  tvg-logo="http://1usd.tv/images/chIcons/1562.png"   tvg-name="ch1562" timeshift="3", Magic Thriller
+http://1.1usd.tv/ch1562/mono.m3u8?token=1usdtv_klmnop.v2_qSVzZwZpI3I3O2zB-iRrLhybMB-eZKDJHrdf_W1SbKcVKoC9gn4wZVpfuEF3inyThiu3cCLJsTozBYn_4WNb
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1563"  tvg-logo="http://1usd.tv/images/chIcons/1563.png"   tvg-name="ch1563" timeshift="3", Magic VHS
+http://1.1usd.tv/ch1563/mono.m3u8?token=1usdtv_klmnop.v2_iaLfv4hxjnp8mtC3nqxU50FcV5gwhx2lPdqurqGNLGdKcMyZvLHKfloLsMtPXC5Ykhdp0JFUUc58pY86rM3y
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1581"  tvg-logo="http://1usd.tv/images/chIcons/1581.png"   tvg-name="ch1581" timeshift="3", Magic Love
+http://1.1usd.tv/ch1581/mono.m3u8?token=1usdtv_klmnop.v2_S3x9lbPXsFlLBV0BVWZwIZxTBBkYW7sYO1j_TjIrnK3xVMsRv_fKoCS4P_wSTx-t_VgqVE7YGZU3TMb7iGAp
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1582"  tvg-logo="http://1usd.tv/images/chIcons/1582.png"   tvg-name="ch1582" timeshift="3", Magic Family
+http://1.1usd.tv/ch1582/mono.m3u8?token=1usdtv_klmnop.v2_P237ke1miWESPenR2sgXnWYoyrRUII1wOdmmFTURyQcK44jSJ67TDjNToJlWjYYGBoIcEykXi8FuKdv2BJNp
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3223"  tvg-logo="http://1usd.tv/images/chIcons/3223.png"   tvg-name="ch3223" timeshift="3", Magic Premiere
+http://1.1usd.tv/ch3223/mono.m3u8?token=1usdtv_klmnop.v2_H-jpdeerlON4wyd0S7X1sRbkwqMMNP-isZ2rkFhDxoWMI3mmDDBaeFE-bVUshMuScdVAW5hk32677JgfWFTZ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1721"  tvg-logo="http://1usd.tv/images/chIcons/1721.png"   tvg-name="ch1721" timeshift="3", Fresh Adventure
+http://1.1usd.tv/ch1721/mono.m3u8?token=1usdtv_klmnop.v2_s11HMkFFns5ktIj_mckraN_eAXn_UjNAbEpxyhXkwuJefF9N4HytJVOLGWFsQSL16dNsq9is5crDPYnLIPWu
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1722"  tvg-logo="http://1usd.tv/images/chIcons/1722.png"   tvg-name="ch1722" timeshift="3", Fresh Cinema
+http://1.1usd.tv/ch1722/mono.m3u8?token=1usdtv_klmnop.v2_gnnRAp_vRNxsbQtLiuHM8cbTrLMEaDP_013HLcmRQi593cQPA3wj5QHsR_zO2hnwp81xWx35toAwTkTfJT4W
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1723"  tvg-logo="http://1usd.tv/images/chIcons/1723.png"   tvg-name="ch1723" timeshift="3", Fresh Comedy
+http://1.1usd.tv/ch1723/mono.m3u8?token=1usdtv_klmnop.v2_QLvPINWv1a4g6L2k7jLbP2EdKWQbZuAGFvfBIfBgzSLKjEW7s0DSn8RePDIpkIlTIZ5s_O8joAYenlr5ATif
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1724"  tvg-logo="http://1usd.tv/images/chIcons/1724.png"   tvg-name="ch1724" timeshift="3", Fresh Family
+http://1.1usd.tv/ch1724/mono.m3u8?token=1usdtv_klmnop.v2_HLfiO3uWyCNgks1bnxy4ad2x4v2aDg5ex1nL6N_ot2WzRiW-63ZUi2nkNQ7L8_0sUzySn-aWnTDTdhnLFd7c
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1725"  tvg-logo="http://1usd.tv/images/chIcons/1725.png"   tvg-name="ch1725" timeshift="3", Fresh Fantastic
+http://1.1usd.tv/ch1725/mono.m3u8?token=1usdtv_klmnop.v2_RI1dreOOijqn31yCgzNo9QY5mR7WKwuFNKV1Bq2AY5sPIRmIa5USShXBclMPYAz5qwf5Po5UrTsE9c3A2fzs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1726"  tvg-logo="http://1usd.tv/images/chIcons/1726.png"   tvg-name="ch1726" timeshift="3", Fresh Horror
+http://1.1usd.tv/ch1726/mono.m3u8?token=1usdtv_klmnop.v2_TFqD62d0Hh4d3zGHz6N9AomxSLrpgg02cIhx5zWuBpiGCq9zK4K5XcmYmU-xbxc4AaFZGWdNk2yE5v3b5a-S
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1727"  tvg-logo="http://1usd.tv/images/chIcons/1727.png"   tvg-name="ch1727" timeshift="3", Fresh Premiere
+http://1.1usd.tv/ch1727/mono.m3u8?token=1usdtv_klmnop.v2_5JUgmVmlzi94ujYKaYDswIerRsccpToy-KSOjzROBCUy2ppEINFzD8-9m3ARK0L2WbLUXsHGz98v7VDE371p
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1728"  tvg-logo="http://1usd.tv/images/chIcons/1728.png"   tvg-name="ch1728" timeshift="3", Fresh Rating
+http://1.1usd.tv/ch1728/mono.m3u8?token=1usdtv_klmnop.v2_D51hLK2P3qT9f8F0wABt_c9bK7543erh998BiysQp4G9myoxefUl1j5BNhOEC8fmFFHbQIHy94IyMDdtIYI3
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1729"  tvg-logo="http://1usd.tv/images/chIcons/1729.png"   tvg-name="ch1729" timeshift="3", Fresh Romantic
+http://1.1usd.tv/ch1729/mono.m3u8?token=1usdtv_klmnop.v2_zMH1-xXXaF9JXnTqm4a9IBZ5szTwlp1-QQ7SqaIaqk9FAbZNJasBq28dzhZl6OGnV7Nht-UpXwHQmuV0C_Qb
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1730"  tvg-logo="http://1usd.tv/images/chIcons/1730.png"   tvg-name="ch1730" timeshift="3", Fresh Russian
+http://1.1usd.tv/ch1730/mono.m3u8?token=1usdtv_klmnop.v2_uzwYKjckixXiWk-Rc3lXGf8PaJ8Y5pS9jWbQr_o4XZhO6g3MvGn12jfdmEslnRsLWpbZWb-LBUWYskuGTowg
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1731"  tvg-logo="http://1usd.tv/images/chIcons/1731.png"   tvg-name="ch1731" timeshift="3", Fresh Series
+http://1.1usd.tv/ch1731/mono.m3u8?token=1usdtv_klmnop.v2_RPDviBD_MtVAL47kc9ikyr9hyXGgAAaUzHFK6rAo3hBgGg5blUWfBy0T81HOleL7_9I5X-7zFNKo5XKOoMj8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1732"  tvg-logo="http://1usd.tv/images/chIcons/1732.png"   tvg-name="ch1732" timeshift="3", Fresh Soviet
+http://1.1usd.tv/ch1732/mono.m3u8?token=1usdtv_klmnop.v2_qJn-VsbxH6rJ_er6rfdgjnEeb2udY2dSoQEGFCFOn0cksWMu_MwTxy6gfK0fjAhmI--mYZMXOJMvH-RHT0Mu
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1733"  tvg-logo="http://1usd.tv/images/chIcons/1733.png"   tvg-name="ch1733" timeshift="3", Fresh Thriller
+http://1.1usd.tv/ch1733/mono.m3u8?token=1usdtv_klmnop.v2_bvWQKcgy-_LlQCSv0Wj8GF7WKZ67APASZ1toK08iT-vs3KLG_OHQnFiVqVIyhLBlqCC0VQCs0TUmWMyWpNwH
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1734"  tvg-logo="http://1usd.tv/images/chIcons/1734.png"   tvg-name="ch1734" timeshift="3", Fresh Vhs
+http://1.1usd.tv/ch1734/mono.m3u8?token=1usdtv_klmnop.v2_iL9QuGumo_NSjxYexB9iY8naKR__wjz8h3jSERepmFdoEcVeGpjo0LQZVrRpiTFz8vdGmS0tDDmPlx0D-QDc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1741"  tvg-logo="http://1usd.tv/images/chIcons/1741.png"   tvg-name="ch1741" timeshift="3", Liberty DC FHD
+http://1.1usd.tv/ch1741/mono.m3u8?token=1usdtv_klmnop.v2_2fFJbqLAQVpDRzjjoOZv75rhdZHts0W4oIcwcLC4RBQ2EKXygaOur2tA-mIGXhNzkXrLuvhpzkuTt8qYqtlF
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1745"  tvg-logo="http://1usd.tv/images/chIcons/1745.png"   tvg-name="ch1745" timeshift="3", Liberty Короткометражный FHD
+http://1.1usd.tv/ch1745/mono.m3u8?token=1usdtv_klmnop.v2_1COsxU2JrutounwMaXspK_Cj-MPODM_PXmtez0TPwOzI_CzpsVpWEa9Zn9XVghXptxF7iGygVAM3QfM2oPnP
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1748"  tvg-logo="http://1usd.tv/images/chIcons/1748.png"   tvg-name="ch1748" timeshift="3", Liberty Мелодрамы FHD
+http://1.1usd.tv/ch1748/mono.m3u8?token=1usdtv_klmnop.v2_sMT0hGX4_J-VQOMYSlvRpzKnnGzCgD2rlb369y4ep03oY1EQWhGh-vbpsF6GG0itHJu8AWhdwPOITf64LEKs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1749"  tvg-logo="http://1usd.tv/images/chIcons/1749.png"   tvg-name="ch1749" timeshift="3", Liberty Боевики FHD
+http://1.1usd.tv/ch1749/mono.m3u8?token=1usdtv_klmnop.v2__e1PkEKMX5LyfjlU-mOdKKgGzOM62StCW3b8F5i6iqBBXjVLYI4q82-Z5VZRm8PZu_bva1e_C5738Xp3QpA4
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1752"  tvg-logo="http://1usd.tv/images/chIcons/1752.png"   tvg-name="ch1752" timeshift="3", Liberty Сваты FHD
+http://1.1usd.tv/ch1752/mono.m3u8?token=1usdtv_klmnop.v2_Dcc1ZmdSfIZ4uNwQMz5ssjjQK4jwPiXuVfxeOED3npySkmYhjEKdRMBdpd5PXghIIMrHpFyCxvbUjKhKWWWP
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1754"  tvg-logo="http://1usd.tv/images/chIcons/1754.png"   tvg-name="ch1754" timeshift="3", Liberty Комедии FHD
+http://1.1usd.tv/ch1754/mono.m3u8?token=1usdtv_klmnop.v2_QrC4G38tganf8EcZtC8HHirbBANiWvhEwvVI5Bw3k76LCY4qAUJ8gphVKlscFVUSA4Hb-haQvjE2RC1JIjtV
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1755"  tvg-logo="http://1usd.tv/images/chIcons/1755.png"   tvg-name="ch1755" timeshift="3", Liberty Сериалы FHD
+http://1.1usd.tv/ch1755/mono.m3u8?token=1usdtv_klmnop.v2_yfwcsCccqjWrzzsq43TEcR337vphwpo65EMdAcs6qHFkpFt50U2OHxcMF6RiBji39IdmYAHFUg3jyjNMjypV
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1760"  tvg-logo="http://1usd.tv/images/chIcons/1760.png"   tvg-name="ch1760" timeshift="3", Liberty Занавес FHD
+http://1.1usd.tv/ch1760/mono.m3u8?token=1usdtv_klmnop.v2_VCyLhCUvlE7VmDzPAkDmkbDbPO2-q7Brt02qZ5QvnZgsYYatPLuWXCw0LW6Cb1JUWSbm4ivnF7LbU0KH1KsJ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1761"  tvg-logo="http://1usd.tv/images/chIcons/1761.png"   tvg-name="ch1761" timeshift="3", Liberty Аниме FHD
+http://1.1usd.tv/ch1761/mono.m3u8?token=1usdtv_klmnop.v2_a9_DkofKNhjoBU5ONTKBnHr8IcekPAFj1V-angS8m1jEdrBgriQA96_HlWYsJLoXPoVMSDNP6wBlfk-Qv2MK
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1762"  tvg-logo="http://1usd.tv/images/chIcons/1762.png"   tvg-name="ch1762" timeshift="3", Liberty Шоу FHD
+http://1.1usd.tv/ch1762/mono.m3u8?token=1usdtv_klmnop.v2_0xTOOW2lydWzdceIIVQ3mNm7qhQMsDTc4B0c1r2EULXffk1t-iYO6VWCyodlgT4lnJBK9UgHIE_ARKn9DROs
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1574"  tvg-logo="http://1usd.tv/images/chIcons/1574.png"   tvg-name="ch1574" timeshift="3", Liberty Fan FHD
+http://1.1usd.tv/ch1574/mono.m3u8?token=1usdtv_klmnop.v2_LTF8qJ3NA2oi92elavsA6s3PaqxYHMrQJ7Xve5RLNyOQLTThWRRemWEv_Mw2d7JA9FMhmkTlCdGU0fj2YCt9
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1744"  tvg-logo="http://1usd.tv/images/chIcons/1744.png"   tvg-name="ch1744" timeshift="3", Liberty Marvel FHD
+http://1.1usd.tv/ch1744/mono.m3u8?token=1usdtv_klmnop.v2_erULcesQ-f-hKdCQSmO2zsSgCCe9RCG5lf6z6J_o-Crmchbr02YMhsAQhtw1oXhydP7_WNmvFuJbz6lJHvMc
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2341"  tvg-logo="http://1usd.tv/images/chIcons/2341.png"   tvg-name="ch2341" timeshift="3", Liberty Plankton FHD
+http://1.1usd.tv/ch2341/mono.m3u8?token=1usdtv_klmnop.v2_9Ef9M-UGKb54zBFqQ-EwgjsOC4cLu7zdVxWhplxNB2Le4Y4yzBOcU-uC6FYY5NEXaEa6vfahxd8KpuXHXR0C
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1753"  tvg-logo="http://1usd.tv/images/chIcons/1753.png"   tvg-name="ch1753" timeshift="3", Liberty South Park FHD
+http://1.1usd.tv/ch1753/mono.m3u8?token=1usdtv_klmnop.v2_f3mwwTOBckCXS9KIxWGZ5KQd6Oz2S67rZ1135dLzKqSiZZdXUDhpP1uXhqz8SZnuy4K9StXyppl-l7BSX6He
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1068"  tvg-logo="http://1usd.tv/images/chIcons/1068.png"   tvg-name="ch1068" timeshift="3", Sky High Medy VHS HD
+http://1.1usd.tv/ch1068/mono.m3u8?token=1usdtv_klmnop.v2_hQxBg5NYwamDh9dP2xDXhJesactIylT9Xc7MXfwoyKh2BBfHJlnpXFdT2ILEb1pR5XmWK3RegvJKvPsVHlXZ
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1069"  tvg-logo="http://1usd.tv/images/chIcons/1069.png"   tvg-name="ch1069" timeshift="3", Sky High Romix HD
+http://1.1usd.tv/ch1069/mono.m3u8?token=1usdtv_klmnop.v2_ryd9IMwvpUpY1ZGHnAAmdEpTCjITBdfxnSt5cZoiMBZftWRdZ-ytS6-R1wZHglh4Fk0JR80dpKHhtpTuqOdR
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1070"  tvg-logo="http://1usd.tv/images/chIcons/1070.png"   tvg-name="ch1070" timeshift="3", Sky High RED S HD
+http://1.1usd.tv/ch1070/mono.m3u8?token=1usdtv_klmnop.v2_xYK90saPOTDmRm2dSE0hadHx9EZ-3GyBvtmICOaS4RLyhwXT6n5QgIyVQRAGbLFKnJHFF3Fp2zwM5onXZWMK
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1071"  tvg-logo="http://1usd.tv/images/chIcons/1071.png"   tvg-name="ch1071" timeshift="3", Sky High Ring S HD
+http://1.1usd.tv/ch1071/mono.m3u8?token=1usdtv_klmnop.v2_CcwOBt-SI25SCFeUpEQ-WHjKm5SKd1S8om1hzames1P1mrB-S5b3MtujcODalCQcWhSyvmua_a5Hz3PQBCus
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1072"  tvg-logo="http://1usd.tv/images/chIcons/1072.png"   tvg-name="ch1072" timeshift="3", Sky High Wizz VHS HD
+http://1.1usd.tv/ch1072/mono.m3u8?token=1usdtv_klmnop.v2_yNLA0KyZ7n5cRA941cBhmfZEPOyj93ANAYJloS9sB__HxBBLaUuXcCuSdO1dfpaI8ePdt7z0rHhPkEEDa5PI
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch777"  tvg-logo="http://1usd.tv/images/chIcons/777.png"   tvg-name="ch777" timeshift="3", Sky High Woonder HD
+http://1.1usd.tv/ch777/mono.m3u8?token=1usdtv_klmnop.v2_8b9HqwX3gwwdlJniW4IgfvuPo7tSBB7tAZ04Vc6ESPtR7AK41E_HiyVEpf9-l-dDin1voa417JI1bNp5tR8
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1073"  tvg-logo="http://1usd.tv/images/chIcons/1073.png"   tvg-name="ch1073" timeshift="3", Sky High Dragon HD
+http://1.1usd.tv/ch1073/mono.m3u8?token=1usdtv_klmnop.v2_jHAZL38qe-Y6huwdKMzJoIGN_072EqpwGFzN6Lvk8eACZ5MnvDf_D_tnOoSt09Y82Q1IzxHuoh3RBk_0z_l1
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3056"  tvg-logo="http://1usd.tv/images/chIcons/3056.png"   tvg-name="ch3056" timeshift="3", BOX Franchise HD
+http://1.1usd.tv/ch3056/mono.m3u8?token=1usdtv_klmnop.v2_A-h4a3zRvgwS4-GtuwQnchtJDZ1TzNwuTTtIcYNeyYnWUS7MSuY7FshQJoXue9nrniMpGRz-JJsaXdlQRwDx
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2591"  tvg-logo="http://1usd.tv/images/chIcons/2591.png"   tvg-name="ch2591" timeshift="3", VeleS 60FPS
+http://1.1usd.tv/ch2591/mono.m3u8?token=1usdtv_klmnop.v2_Ma6iSaTI-vBRfSR7z9lxBCZS1cDQs1H1H2z9WyBTg3pu-ZsN7yhNxPcv4oXl7blDang5TZtnCkowYCphcjif
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2592"  tvg-logo="http://1usd.tv/images/chIcons/2592.png"   tvg-name="ch2592" timeshift="3", VeleS Кинопленка
+http://1.1usd.tv/ch2592/mono.m3u8?token=1usdtv_klmnop.v2_20qNs7AAXQu7JtHp9nacLnCZ1rxGRVdqau0s7lFjEN7VFhvDPTTHf4LlXVL9aATufVw7bjdlju6MUYeewSeP
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2594"  tvg-logo="http://1usd.tv/images/chIcons/2594.png"   tvg-name="ch2594" timeshift="3", VeleS Киносерия
+http://1.1usd.tv/ch2594/mono.m3u8?token=1usdtv_klmnop.v2_8v9CT7qIzYHnKpMCPnWfuUE_1lq5dUqIBzWTpJrJfidLFq0KwIsAXApe4DW65xCy3_rbxOPT_faa8B4Bnbc0
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2595"  tvg-logo="http://1usd.tv/images/chIcons/2595.png"   tvg-name="ch2595" timeshift="3", VeleS Premiere
+http://1.1usd.tv/ch2595/mono.m3u8?token=1usdtv_klmnop.v2_xAgpXKQwYLG9hsxFYGivwpOPeF5GRA2diyShceIh_HJJ6_AorKYGvrYI_a52gAmRi5AbXjdyJHphDF2Lkb9k
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2596"  tvg-logo="http://1usd.tv/images/chIcons/2596.png"   tvg-name="ch2596" timeshift="3", VeleS Страшное
+http://1.1usd.tv/ch2596/mono.m3u8?token=1usdtv_klmnop.v2_3FychQMCAA8U2JJooWbeNOiQjwh1KzdjvGmOdySxU2AK67B4ovf7Bm5yDV4l0wIuxlp5qm7Wei9Dz-0AXdJ-
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2597"  tvg-logo="http://1usd.tv/images/chIcons/2597.png"   tvg-name="ch2597" timeshift="3", VeleS СССР
+http://1.1usd.tv/ch2597/mono.m3u8?token=1usdtv_klmnop.v2_Mh0oq3hxOvsCoH317DF_zW_ynkP0lnZqj4rdFC7YrIr62h4_D6qKOO1YO97ioup6Bd0wlQu1RkXcLbIMGb1F
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2598"  tvg-logo="http://1usd.tv/images/chIcons/2598.png"   tvg-name="ch2598" timeshift="3", VeleS Movie Hits
+http://1.1usd.tv/ch2598/mono.m3u8?token=1usdtv_klmnop.v2_aFLlxqSr0D4Cl-DbQSyp4tyO-z8dPHNW6ZUlZVH2zF75FRHuq7iuF_TWHc1ZsKnUW-u4KD04tDm9IOGkX1ML
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2696"  tvg-logo="http://1usd.tv/images/chIcons/2696.png"   tvg-name="ch2696" timeshift="3", Veles Криминальный
+http://1.1usd.tv/ch2696/mono.m3u8?token=1usdtv_klmnop.v2_tCXW9O0lFlzuKwCYtY-v9LKnyv7Unw75Us1tMwbF7oo770nrFNUxTzxP6VWmXHg3_CTUXGSFXUviHxAp7h3J
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2314"  tvg-logo="http://1usd.tv/images/chIcons/2314.png"   tvg-name="ch2314" timeshift="3", VeleS Комедия
+http://1.1usd.tv/ch2314/mono.m3u8?token=1usdtv_klmnop.v2_O9Y-A7kZuv8Wsv9vciy585Dj5-V8-XDT7cBA4KTNMGk5Q2RJacqZF6z5sxjiQAzrvt5ccptV_a_NPb5HCBYM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2612"  tvg-logo="http://1usd.tv/images/chIcons/2612.png"   tvg-name="ch2612" timeshift="3", VeleS Аниме
+http://1.1usd.tv/ch2612/mono.m3u8?token=1usdtv_klmnop.v2_kNCgegOffDVOKuUXgWoYh2xfqcwlr9ZqpxVr7UeR_X5pbI1MHVKE7QCznXWuh-c3mnGbawc4E_xeHJVaRFrW
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2799"  tvg-logo="http://1usd.tv/images/chIcons/2799.png"   tvg-name="ch2799" timeshift="3", VeleS Триллер
+http://1.1usd.tv/ch2799/mono.m3u8?token=1usdtv_klmnop.v2_ukG_ICeEYipMphgDdwGIjW6MhyPt6Prxw7gLezM4cEegkQk_OA8F3MJczsMHGRTtO5fQyci4SSlwebieE_aL
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2800"  tvg-logo="http://1usd.tv/images/chIcons/2800.png"   tvg-name="ch2800" timeshift="3", VeleS Семейный
+http://1.1usd.tv/ch2800/mono.m3u8?token=1usdtv_klmnop.v2_HCAL96C1FMnhGQdydn1frYpTDMnlJ1b3DLfEWaZF_-a2nFDhCJ7uYRsBdMypVvwd9GY2P04-OaU084Bx2ZQF
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2801"  tvg-logo="http://1usd.tv/images/chIcons/2801.png"   tvg-name="ch2801" timeshift="3", VeleS Вестерн
+http://1.1usd.tv/ch2801/mono.m3u8?token=1usdtv_klmnop.v2_w8RceqZXC3HSXbJ46nCgqBrBH1WpcIBVtNu8B64gzrevxVHTaCRP5pnmkkc5mMDBpZbQjN5WM49NSijV9cIM
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch2802"  tvg-logo="http://1usd.tv/images/chIcons/2802.png"   tvg-name="ch2802" timeshift="3", VeleS Наше Кино
+http://1.1usd.tv/ch2802/mono.m3u8?token=1usdtv_klmnop.v2_DXsHy6ny_NXKFNe0r-0FdDYsy7KERq9pQ2Z5qjJuUyL8P75UFk3BBuBJGr673ReddopwhNuh7VSqIXUvbSTv
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3078"  tvg-logo="http://1usd.tv/images/chIcons/3078.png"   tvg-name="ch3078" timeshift="3", Veles Новогодний
+http://1.1usd.tv/ch3078/mono.m3u8?token=1usdtv_klmnop.v2_cOKRuQVoy_fnyEVOtFp8qsT5XdruZBMfpp6qtyLLCkw-FY28o7AYtb7tE8xvI40bB_Y2eT9roXY1GEsO4RU7
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3231"  tvg-logo="http://1usd.tv/images/chIcons/3231.png"   tvg-name="ch3231" timeshift="3", Kernel TV Бумажный дом
+http://1.1usd.tv/ch3231/mono.m3u8?token=1usdtv_klmnop.v2_9Pe7StSl4GMngf_BgGrQQ4ZQUDCZltJP_dxEpLI0b1BM61O6LzlwbJd51__QGb07EHQexjLlVQCq6SOn2cKf
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3235"  tvg-logo="http://1usd.tv/images/chIcons/3235.png"   tvg-name="ch3235" timeshift="3", Kernel TV Комедия
+http://1.1usd.tv/ch3235/mono.m3u8?token=1usdtv_klmnop.v2_ZRTyl2yw_UwXODO1SsvFkoO5qki8p7HocdBXkhCgcOD_LyaZqxUbf3RDjeeHtdq_b522MvnEo4bsfN2wzllE
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3236"  tvg-logo="http://1usd.tv/images/chIcons/3236.png"   tvg-name="ch3236" timeshift="3", Kernel TV Доктор
+http://1.1usd.tv/ch3236/mono.m3u8?token=1usdtv_klmnop.v2_kkW_dgM2CvbsBC1spN3KaNsIBiFHYI3KUsXd8xIPBqOk1ATgCkxD7VCHvDd0ZH-xnVISo-qPTn530FVd66kB
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3242"  tvg-logo="http://1usd.tv/images/chIcons/3242.png"   tvg-name="ch3242" timeshift="3", Kernel TV Герой
+http://1.1usd.tv/ch3242/mono.m3u8?token=1usdtv_klmnop.v2_Thl-kz8xMtMyV6koQk3b-mtAllJVCa0IB5PzKZpULxfRCa850q6cBFe-X6CWc1j2bMBc3Z9I56C2f_48IGag
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3247"  tvg-logo="http://1usd.tv/images/chIcons/3247.png"   tvg-name="ch3247" timeshift="3", Kernel TV Счастливого Нового Года
+http://1.1usd.tv/ch3247/mono.m3u8?token=1usdtv_klmnop.v2_e5nmyunzYu8OYjV9FWo3A0xZyLKxyBYOvk8dP70x2V1r3z6eaFIM_EKIvErfDT92Qnz7isOO4iTYWA1lmjeV
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3248"  tvg-logo="http://1usd.tv/images/chIcons/3248.png"   tvg-name="ch3248" timeshift="3", Kernel TV Интерны
+http://1.1usd.tv/ch3248/mono.m3u8?token=1usdtv_klmnop.v2_kGCY55EKWI7Mzw4Izv5y54LNT7GjlrZ_1qeCQ8Hl_23HM-Ko4F7NxPI9J9lB8TmMzu8yc2Awkw62W9nG2TmB
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3249"  tvg-logo="http://1usd.tv/images/chIcons/3249.png"   tvg-name="ch3249" timeshift="3", Kernel TV Космос
+http://1.1usd.tv/ch3249/mono.m3u8?token=1usdtv_klmnop.v2_FgMfCHPSc86B_8JJasyPqEIwDagj3tS__UQYUt3Wuc9p2AauVbjTfVqa8sDv3idsmShXAiDBIhnVDjcl6GIl
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3255"  tvg-logo="http://1usd.tv/images/chIcons/3255.png"   tvg-name="ch3255" timeshift="3", Kernel TV Магия
+http://1.1usd.tv/ch3255/mono.m3u8?token=1usdtv_klmnop.v2_b_CBTSYk0bqh2AoegFoyCzmgYlo5D8T1w2BeCsOs6oKD5qAOZOKH34T0DNNlsWokNzT6uf3qzu_Ea_FdJCAb
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3257"  tvg-logo="http://1usd.tv/images/chIcons/3257.png"   tvg-name="ch3257" timeshift="3", Kernel TV Марвел vs DC
+http://1.1usd.tv/ch3257/mono.m3u8?token=1usdtv_klmnop.v2_fjZjcwp5fzc8AD7YkYQlbE6q9kD5EA2d1DT6unUof58W0psVggs_ZZVBTTZ6ODtEU1UzMtWZz15869nM1Uml
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3258"  tvg-logo="http://1usd.tv/images/chIcons/3258.png"   tvg-name="ch3258" timeshift="3", Kernel TV Марвел Сериалы
+http://1.1usd.tv/ch3258/mono.m3u8?token=1usdtv_klmnop.v2_jBxR6YevhVd6lZYlfm1uHbvrg6AFZzN2ujZxORNQxl5QGkeUm--jfyxw-XkUzpUHE4loo9-EUfyMzCpddHLp
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3263"  tvg-logo="http://1usd.tv/images/chIcons/3263.png"   tvg-name="ch3263" timeshift="3", Kernel TV Новинки
+http://1.1usd.tv/ch3263/mono.m3u8?token=1usdtv_klmnop.v2_9l36S3qZCcQtXs2DSwq8aUP4T_u5OXexWJmkAYz3Dm6RvyQvgYMEBHOkssedhqHqmD4WmdVQcK-UbEF33RHP
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3272"  tvg-logo="http://1usd.tv/images/chIcons/3272.png"   tvg-name="ch3272" timeshift="3", Kernel TV Сваты
+http://1.1usd.tv/ch3272/mono.m3u8?token=1usdtv_klmnop.v2_jFwgx3U080Qbv4rcjJqrYBp9IYU7KAQS9rD-G_yA_Dry9FB3RAF6g2sfzmi4ZCScoeLvMcMgJHFYeLA4uz_1
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch3273"  tvg-logo="http://1usd.tv/images/chIcons/3273.png"   tvg-name="ch3273" timeshift="3", Kernel TV Время
+http://1.1usd.tv/ch3273/mono.m3u8?token=1usdtv_klmnop.v2_bazyW5V14xCFxxw1BAHVdYH8aFoRsoDGiO9oz8cY2q_1J4uGVW6OSIPHxdZwiSAEwEMF74oJkLjC9LgGX4Ky
+#EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1825"  tvg-logo="http://1usd.tv/images/chIcons/1825.png"   tvg-name="ch1825" timeshift="0", MM Holidays HD
+http://1.1usd.tv/ch1825/mono.m3u8?token=1usdtv_klmnop.v2_uyPEOxzTZNfaPEBgcQgtRrBT8O1XHQfZuTA-s-YpX65CZJXRNd8pqUtFL_X1CjdkoyEQvBdDjZdF8dSJBrA8
 #EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl7" ,Мир +7
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
 #EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl2" ,Мир +2
