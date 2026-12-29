@@ -1,5 +1,5 @@
 #EXTM3U 
-#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 28.12.26
+#EXTINF:-1  group-title="Инфо"  tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAV4xVkQXvADRObGP7.png"   tvg-name="Обновление от ", Обновление от 29.12.26
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 #EXTINF:-1  group-title="Эфирные"  tvg-id="pervy"  tvg-logo="https://krasnovosti.ru/online_tv/img/logo_channels/pervyi-kanal.jpg"   tvg-name="Первый канал", Первый канал
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
@@ -6917,7 +6917,186 @@ http://1.1usd.tv/ch3272/mono.m3u8?token=1usdtv_klmnop.v2_jFwgx3U080Qbv4rcjJqrYBp
 http://1.1usd.tv/ch3273/mono.m3u8?token=1usdtv_klmnop.v2_bazyW5V14xCFxxw1BAHVdYH8aFoRsoDGiO9oz8cY2q_1J4uGVW6OSIPHxdZwiSAEwEMF74oJkLjC9LgGX4Ky
 #EXTINF:-1  group-title="Тестовые 2"  tvg-id="ch1825"  tvg-logo="http://1usd.tv/images/chIcons/1825.png"   tvg-name="ch1825" timeshift="0", MM Holidays HD
 http://1.1usd.tv/ch1825/mono.m3u8?token=1usdtv_klmnop.v2_uyPEOxzTZNfaPEBgcQgtRrBT8O1XHQfZuTA-s-YpX65CZJXRNd8pqUtFL_X1CjdkoyEQvBdDjZdF8dSJBrA8
-
+#EXTINF:-1  group-title="Тестовые 3" ,Анатомия страсти 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/hJ7Q3WneonQjSUeo.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Бандитский Петербург 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/WSoNy3JfUgFm3san.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Биографии 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/FKojTUxCF4_hR3PL.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Боевики 90-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/JyVbI3qjxjOmH3Hx.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Бригада 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/P6vmN-cWiVEpq_-h.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Британское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/w1agkYAcQmP_enK_.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Великолепный век 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/XB8bfjyWe2wifwDx.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Во все тяжкие 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/PGD3hz6O1oZTiRRx.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Документальное 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Tr_EoAp_INAeKUpI.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Драма 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/9t3fFqQURjfkH1gY.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Друзья 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/ATEgseh1c9NAmt1K.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Европа 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/RR18vArL3yKRi_vC.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Интерны 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/UwFjR8BWBCaY4dhU.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Испания и Латинская Америка 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/MDYpq8LO8H9SSnOd.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Итальянское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/SZ7C4SIGO9F5aenh.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Как я встретил вашу маму
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Ps3d9p51saeE_4v6.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Каменская
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/J9caM-gx-IovDIS2.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Касл 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/w6f9aekj4glDMWKl.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Кино 2010-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/q9npqitmjNPJaEup.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Кино 90-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/S7L0x8e8cObLi0yc.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Клиника 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/TU5pTK_ONmWjs5rH.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Кости
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/-IY_R1oMCnGpW9C8.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Кухня
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/i9rzikRXtw-9PuBL.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Менталист 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Xx0-ieuGp7za1-ZB.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Ментовские войны 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/TWYtdjoscp5jTd37.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Мыслить как преступник 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/l_-ePrSYkrOGRsKL.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Нуар 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/y3RP4IEqqJ6qWnFT.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Отчаянные домохозяйки 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/3OrSwXBHTDxGvuFN.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Постучись в мою дверь
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/muB9A9wQjSNoS5PA.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Пёс 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/vag-cggwXOXKubst.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Реальные пацаны
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/1-Iz-opObGiomZOp.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Роуд-муви 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/jazkWsPIL4G4UxpF.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Русские мелодрамы 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/6Zk_Joeb-oC-kIJG.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Склифосовский 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/rNIVbXWWH4KqDKH5.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,След 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/kHDdaoMX1bvNB3Cv.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Солдаты 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/o0-EuaX8copdI47K.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Спорт-кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Ixu35orzmA1Xqybn.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Судебные драмы 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/LyCIeCz19_iLBSSk.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Тайны следствия 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/4hFYHSP0r1yPmN2h.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Теория большого взрыва 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/wtfc-cZGzecH1NFg.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Улицы разбитых фонарей 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/VI6ElcWfUI9lWqC5.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Универ 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/hRkylz7ZlQfUbXu0.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Физрук 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/CfAld7nLPtZQ5uTC.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Французское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Gh2HD_A2PHn8jAMs.m3u8
+#EXTINF:-1  group-title="Тестовые 3" ,Чёрная любовь 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/C_jdf1kCgU0oxF4W.m3u8
 #EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl7" ,Мир +7
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
 #EXTINF:-1  group-title="Халявка"  tvg-id="mir-pl2" ,Мир +2
